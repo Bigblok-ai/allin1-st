@@ -1779,40 +1779,6 @@
                               "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
                             }
                           ]
-                        },
-                        {
-                          "id": "lnk-30546710d8",
-                          "name": "BLV Xôi Gấc 1",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_5e3f2549e4/index.m3u8?token=pCk_XLBJTDboKaC3LME17XPjU4pgaPXEOkc_CroCj0U&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-f6cba213a8",
-                          "name": "BLV Xôi Gấc 2",
-                          "type": "httpflv",
-                          "default": false,
-                          "url": "https://live.khoga.space/live/livehub11.flv",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
                         }
                       ]
                     }
@@ -1829,7 +1795,7 @@
             "logo_b": "https://apiv3.apifootball.com/badges/7258_athletic-club.jpg",
             "time": "22:15",
             "date": "28/11",
-            "blv": "BLV Khô Cay, BLV Xôi Gấc",
+            "blv": "BLV Khô Cay",
             "is_live": true,
             "cate_type": "football",
             "status": "live",
@@ -1942,7 +1908,7 @@
             "blv": "BLV Tam Mao",
             "is_live": true,
             "cate_type": "football",
-            "status": "scheduled",
+            "status": "live",
             "home_score": 0,
             "away_score": 0
           },
@@ -4019,6 +3985,98 @@
           }
         },
         {
+          "id": "xc-9a2269ce9a",
+          "name": "Lyon vs Monaco | 02:45 30/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-9a2269ce9a",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-9a2269ce9a",
+                  "name": "Lyon vs Monaco",
+                  "streams": [
+                    {
+                      "id": "st-9a2269ce9a",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-30546710d8",
+                          "name": "BLV Xôi Gấc 1",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_5e3f2549e4/index.m3u8?token=pCk_XLBJTDboKaC3LME17XPjU4pgaPXEOkc_CroCj0U&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "lnk-f6cba213a8",
+                          "name": "BLV Xôi Gấc 2",
+                          "type": "httpflv",
+                          "default": false,
+                          "url": "https://live.khoga.space/live/livehub11.flv",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Ligue 1",
+            "team_a": "Lyon",
+            "team_b": "Monaco",
+            "logo_a": "https://apiv3.apifootball.com/badges/3815_olympique-lyonnais.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/3817_monaco.jpg",
+            "time": "02:45",
+            "date": "30/11",
+            "blv": "BLV Xôi Gấc",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/91235_f0fa88dc_20261129.png?v=f0fa88dc",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "xc-6f0f4d2000",
           "name": "Palmeiras vs Estudiantes L.P. | 03:00 29/11",
           "type": "single",
@@ -4164,6 +4222,81 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/91278_ca55356c_20261129.png?v=ca55356c",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "xc-fc762d38af",
+          "name": "Club America vs Monterrey | 10:10 29/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-fc762d38af",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-fc762d38af",
+                  "name": "Club America vs Monterrey",
+                  "streams": [
+                    {
+                      "id": "st-fc762d38af",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-bf1530e1ae",
+                          "name": "BLV Tam Mao",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Liga MX",
+            "team_a": "Club America",
+            "team_b": "Monterrey",
+            "logo_a": "https://apiv3.apifootball.com/badges/284_club-america.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/308_monterrey.jpg",
+            "time": "10:10",
+            "date": "29/11",
+            "blv": "BLV Tam Mao",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/90361_24f8c52b_20261129.png?v=24f8c52b",
             "width": 1600,
             "height": 1200
           }
@@ -5982,155 +6115,11 @@
     },
     {
       "id": "grp-billiards",
-      "name": "🎱 Billiards (3 LIVE)",
+      "name": "🎱 Billiards (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "chtv-52d67d910e",
-          "name": "quang con va uỷen nhi vs tung kêu hoa vit | Thập Cẩm",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-52d67d910e",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-52d67d910e",
-                  "name": "quang con va uỷen nhi vs tung kêu hoa vit",
-                  "streams": [
-                    {
-                      "id": "st-52d67d910e",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-52d67d910e",
-                          "name": "Thập Cẩm",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10720/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "top top",
-            "team_a": "quang con va uỷen nhi",
-            "team_b": "tung kêu hoa vit",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1795879769921_Screenshot%202026-11-19%20180418.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1795879772588_Screenshot%202026-11-19%20180418.png",
-            "time": "22:23 28/11",
-            "blv": "Thập Cẩm",
-            "is_live": true,
-            "time_sort": 1795879380,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-52d67d910e_0825d04a_20261129.png?v=0825d04a",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-a0629eee7f",
-          "name": "ALEXIS FERRER/JAN NARVAEZ vs MUNO/MARK RYAN HIDALGO | Kèn Kèn",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-a0629eee7f",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-a0629eee7f",
-                  "name": "ALEXIS FERRER/JAN NARVAEZ vs MUNO/MARK RYAN HIDALGO",
-                  "streams": [
-                    {
-                      "id": "st-a0629eee7f",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-a0629eee7f",
-                          "name": "Kèn Kèn",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10721/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "phi bịp",
-            "team_a": "ALEXIS FERRER/JAN NARVAEZ",
-            "team_b": "MUNO/MARK RYAN HIDALGO",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1795880954473_Screenshot%202026-11-24%20165734.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1795880956609_Screenshot%202026-11-24%20165734.png",
-            "time": "22:48 28/11",
-            "blv": "Kèn Kèn",
-            "is_live": true,
-            "time_sort": 1795880880,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-a0629eee7f_74388745_20261129.png?v=74388745",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "chtv-1cc34f4da4",
           "name": "Xin-Yu Hong vs Pia Filler | BÚN CHÓ",
@@ -6564,78 +6553,6 @@
           }
         },
         {
-          "id": "chtv-307aa40f6c",
-          "name": "Gorst/styer vs Joshua Filler/David Alcaide | 03:00 29/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-307aa40f6c",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-307aa40f6c",
-                  "name": "Gorst/styer vs Joshua Filler/David Alcaide",
-                  "streams": [
-                    {
-                      "id": "st-307aa40f6c",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-307aa40f6c",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10725/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Mosconi CUP",
-            "team_a": "Gorst/styer",
-            "team_b": "Joshua Filler/David Alcaide",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1795884064309_Screenshot%202026-11-24%20211823.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1795884113468_Screenshot%202026-11-28%20234146.png",
-            "time": "03:00 29/11",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1795896000,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-307aa40f6c_f9c55edf_20261129.png?v=f9c55edf",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "chtv-34f98a7d0f",
           "name": "Real Madrid vs Alaves | 03:00 29/11",
           "type": "single",
@@ -6703,6 +6620,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-34f98a7d0f_fe927d75_20261129.png?v=fe927d75",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-307aa40f6c",
+          "name": "Gorst/styer vs Joshua Filler/David Alcaide | 03:00 29/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-307aa40f6c",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-307aa40f6c",
+                  "name": "Gorst/styer vs Joshua Filler/David Alcaide",
+                  "streams": [
+                    {
+                      "id": "st-307aa40f6c",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-307aa40f6c",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10725/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Mosconi CUP",
+            "team_a": "Gorst/styer",
+            "team_b": "Joshua Filler/David Alcaide",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1795884064309_Screenshot%202026-11-24%20211823.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1795884113468_Screenshot%202026-11-28%20234146.png",
+            "time": "03:00 29/11",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1795896000,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-307aa40f6c_f9c55edf_20261129.png?v=f9c55edf",
             "width": 1600,
             "height": 1200
           }
