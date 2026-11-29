@@ -959,7 +959,7 @@
     },
     {
       "id": "grp-bóng-đá",
-      "name": "⚽ Bóng Đá (6 LIVE)",
+      "name": "⚽ Bóng Đá (7 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -1858,6 +1858,77 @@
           }
         },
         {
+          "id": "gv-7331ebe2ea",
+          "name": "FC Porto vs Sporting CP | 03:30 30/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-7331ebe2ea",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-7331ebe2ea",
+                  "name": "FC Porto vs Sporting CP",
+                  "streams": [
+                    {
+                      "id": "st-7331ebe2ea",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-d99c7a8ad5",
+                          "name": "Bee",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795842798_hd/1795842798_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG Bồ Đào Nha",
+            "team_a": "FC Porto",
+            "team_b": "Sporting CP",
+            "logo_a": "https://images.keovip88.net/images/teams/fc-porto.png",
+            "logo_b": "https://images.keovip88.net/images/teams/sporting-cp.png",
+            "time": "03:30 30/11",
+            "blv": "Bee",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b0230bb24d46db8704ba655_a8fafe14_20261130.png?v=a8fafe14",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "xc-7ee98f0f30",
           "name": "Vitoria vs Santos | 02:00 30/11",
           "type": "single",
@@ -1928,77 +1999,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/91222_b90d49ef_20261130.png?v=b90d49ef",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-7331ebe2ea",
-          "name": "FC Porto vs Sporting CP | 03:30 30/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-7331ebe2ea",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-7331ebe2ea",
-                  "name": "FC Porto vs Sporting CP",
-                  "streams": [
-                    {
-                      "id": "st-7331ebe2ea",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-d99c7a8ad5",
-                          "name": "Bee",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795842798_hd/1795842798_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Bồ Đào Nha",
-            "team_a": "FC Porto",
-            "team_b": "Sporting CP",
-            "logo_a": "https://images.keovip88.net/images/teams/fc-porto.png",
-            "logo_b": "https://images.keovip88.net/images/teams/sporting-cp.png",
-            "time": "03:30 30/11",
-            "blv": "Bee",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b0230bb24d46db8704ba655_a8fafe14_20261130.png?v=a8fafe14",
             "width": 1600,
             "height": 1200
           }
@@ -3604,6 +3604,75 @@
                   ]
                 }
               ]
+            },
+            {
+              "id": "src-2b554b8f36",
+              "name": "ChuoiChienTV",
+              "contents": [
+                {
+                  "id": "ct-2b554b8f36",
+                  "name": "Benfica vs Famalicao",
+                  "streams": [
+                    {
+                      "id": "st-2b554b8f36",
+                      "name": "CCport - Chuối Tây",
+                      "stream_links": [
+                        {
+                          "id": "lnk-aa79648022",
+                          "name": "Chuối Tây HD1",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://fhd-01.cctvsignal.xyz/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "lnk-36aaed7dd9",
+                          "name": "Chuối Tây HD2",
+                          "type": "hls",
+                          "default": false,
+                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoitayhd/playlist.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://fhd-01.cctvsignal.xyz/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "lnk-70e532cde3",
+                          "name": "Chuối Tây FHD",
+                          "type": "hls",
+                          "default": false,
+                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://fhd-01.cctvsignal.xyz/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
             }
           ],
           "org_metadata": {
@@ -4535,7 +4604,7 @@
     },
     {
       "id": "grp-bóng-rổ",
-      "name": "🏀 Bóng Rổ (1 LIVE)",
+      "name": "🏀 Bóng Rổ (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -4619,10 +4688,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -4670,7 +4739,7 @@
             "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/43ebb4d6ad3ea5b68e9b1c969dff055b.png",
             "time": "03:30 30/11",
             "blv": "Cầy",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "basketball"
           },
           "image": {
@@ -6108,78 +6177,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-1b9d1265ec_82251497_20261130.png?v=82251497",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-ea66f47235",
-          "name": "Como 1907 vs Juventus | 02:45 30/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-ea66f47235",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-ea66f47235",
-                  "name": "Como 1907 vs Juventus",
-                  "streams": [
-                    {
-                      "id": "st-ea66f47235",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-ea66f47235",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10747/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "bóng bánh",
-            "team_a": "Como 1907",
-            "team_b": "Juventus",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1795944393267_Screenshot%202026-11-29%20162625.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1795944427501_Screenshot%202026-11-29%20162659.png",
-            "time": "02:45 30/11",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1795981500,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-ea66f47235_f8c3c32b_20261130.png?v=f8c3c32b",
             "width": 1600,
             "height": 1200
           }
