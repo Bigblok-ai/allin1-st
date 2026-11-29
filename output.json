@@ -959,82 +959,11 @@
     },
     {
       "id": "grp-bóng-đá",
-      "name": "⚽ Bóng Đá (9 LIVE)",
+      "name": "⚽ Bóng Đá (8 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-811378d3ea",
-          "name": "SC Freiburg vs RB Leipzig | 21:30 29/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-811378d3ea",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-811378d3ea",
-                  "name": "SC Freiburg vs RB Leipzig",
-                  "streams": [
-                    {
-                      "id": "st-811378d3ea",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-8b239aeaea",
-                          "name": "Trĩ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795575098_hd/1795575098_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Bundesliga",
-            "team_a": "SC Freiburg",
-            "team_b": "RB Leipzig",
-            "logo_a": "https://images.keovip88.net/images/teams/sc-freiburg.png",
-            "logo_b": "https://images.keovip88.net/images/teams/rb-leipzig.png",
-            "time": "21:30 29/11",
-            "blv": "Trĩ",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b00df4824d46db87041dad4_6cad1bb6_20261129.png?v=6cad1bb6",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-42d546d818",
           "name": "Deportivo La Coruna vs Barcelona | 22:15 29/11",
@@ -1274,27 +1203,10 @@
                       "name": "GV",
                       "stream_links": [
                         {
-                          "id": "lnk-66cda9308c",
-                          "name": "Fan Arsenal: Ngọng + Cận",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795842599_hd/1795842599_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
                           "id": "lnk-4032694b71",
                           "name": "Trung lập: Hấu + Chồn",
                           "type": "hls",
-                          "default": false,
+                          "default": true,
                           "url": "https://pzhgifbkllliv.vcdn.cloud/1795842582_hd/1795842582_hd@720p.m3u8",
                           "request_headers": [
                             {
@@ -1308,8 +1220,25 @@
                           ]
                         },
                         {
+                          "id": "lnk-66cda9308c",
+                          "name": "Fan Arsenal: Ngọng + Cận",
+                          "type": "hls",
+                          "default": false,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795842599_hd/1795842599_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        },
+                        {
                           "id": "lnk-b6b8d024f0",
-                          "name": "Ben",
+                          "name": "MC: Ben",
                           "type": "hls",
                           "default": false,
                           "url": "https://pzhgifbkllliv.vcdn.cloud/1795842591_hd/1795842591_hd@720p.m3u8",
@@ -1476,7 +1405,7 @@
             "logo_a": "https://images.keovip88.net/images/teams/arsenal.png",
             "logo_b": "https://images.keovip88.net/images/teams/manchester-city.png",
             "time": "23:30 29/11",
-            "blv": "Fan Arsenal: Ngọng + Cận, Trung lập: Hấu + Chồn, Ben",
+            "blv": "Trung lập: Hấu + Chồn, Fan Arsenal: Ngọng + Cận, MC: Ben",
             "is_live": true,
             "cate_type": "football"
           },
@@ -5383,7 +5312,7 @@
                       "stream_links": [
                         {
                           "id": "lnk-7477845b77",
-                          "name": "Ben",
+                          "name": "MC: Ben",
                           "type": "hls",
                           "default": true,
                           "url": "https://pzhgifbkllliv.vcdn.cloud/1795843128_hd/1795843128_hd@720p.m3u8",
@@ -5412,7 +5341,7 @@
             "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/908efbb5ed053f61540cca47cc36e7ec.png",
             "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/ef37e5c1c853e5b689b6791b00e8bc58.png",
             "time": "04:00 30/11",
-            "blv": "Ben",
+            "blv": "MC: Ben",
             "is_live": false,
             "cate_type": "basketball"
           },
@@ -5855,7 +5784,7 @@
     },
     {
       "id": "grp-billiards",
-      "name": "🎱 Billiards (1 LIVE)",
+      "name": "🎱 Billiards (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -5934,16 +5863,16 @@
         },
         {
           "id": "chtv-fd655f8573",
-          "name": "EDWIN GAMAS vs BUNSO 8-10 | 23:24 29/11 | Kèn Kèn",
+          "name": "EDWIN GAMAS vs BUNSO 8-10 | Kèn Kèn",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -5991,7 +5920,7 @@
             "logo_b": "https://cdn-choangtv.com/img/logo/1795969477462_Screenshot%202026-11-24%20165734.png",
             "time": "23:24 29/11",
             "blv": "Kèn Kèn",
-            "is_live": false,
+            "is_live": true,
             "time_sort": 1795969440,
             "cate_type": "billiards"
           },
@@ -6000,6 +5929,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-fd655f8573_3f272bf7_20261129.png?v=3f272bf7",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-0365990177",
+          "name": "MARK RYAN HIDALGO vs HENRICK DOGUELIS | BÚN CHÓ",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-0365990177",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-0365990177",
+                  "name": "MARK RYAN HIDALGO vs HENRICK DOGUELIS",
+                  "streams": [
+                    {
+                      "id": "st-0365990177",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-0365990177",
+                          "name": "BÚN CHÓ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10763/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "phi bịp",
+            "team_a": "MARK RYAN HIDALGO",
+            "team_b": "HENRICK DOGUELIS",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1795970027366_Screenshot%202026-11-24%20165734.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1795970029409_Screenshot%202026-11-24%20165734.png",
+            "time": "23:33 29/11",
+            "blv": "BÚN CHÓ",
+            "is_live": true,
+            "time_sort": 1795969980,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-0365990177_25a96a01_20261129.png?v=25a96a01",
             "width": 1600,
             "height": 1200
           }
@@ -6584,7 +6585,7 @@
     },
     {
       "id": "grp-bóng-chuyền",
-      "name": "🏐 Bóng Chuyền (2 LIVE)",
+      "name": "🏐 Bóng Chuyền (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -6656,77 +6657,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/tkpvbx9cqfd0_6326dc7f_20261129.png?v=6326dc7f",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "pl-c58cceaadd",
-          "name": "Eczacibasi Women vs Galatasaray Women | 22:00 29/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-c58cceaadd",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-c58cceaadd",
-                  "name": "Eczacibasi Women vs Galatasaray Women",
-                  "streams": [
-                    {
-                      "id": "st-c58cceaadd",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-e7ed86a14a",
-                          "name": "LÝ LIỀU LĨNH",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/956a6164f03649598c27ea9de638b214/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Sultanlar Ligi Women",
-            "team_a": "Eczacibasi Women",
-            "team_b": "Galatasaray Women",
-            "logo_a": "https://static.flashscore.com/res/image/data/6wWfI3zB-jm1g2SD5.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/x417hkDa-GdosgdYA.png",
-            "time": "22:00 29/11",
-            "blv": "LÝ LIỀU LĨNH",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/6d3b46aa142e4914b0158c568020a249_e0482645_20261129.png?v=e0482645",
             "width": 1600,
             "height": 1200
           }
