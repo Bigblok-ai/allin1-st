@@ -959,7 +959,7 @@
     },
     {
       "id": "grp-bóng-đá",
-      "name": "⚽ Bóng Đá (7 LIVE)",
+      "name": "⚽ Bóng Đá (8 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -1880,8 +1880,8 @@
           }
         },
         {
-          "id": "pl-72bbab9dcc",
-          "name": "SD Huesca vs Girona | 01:30 02/12",
+          "id": "cc-c7cdaad378",
+          "name": "Bayern München vs Hertha BSC | 02:45 02/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -1891,77 +1891,6 @@
               "position": "top-left",
               "color": "#00000080",
               "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-72bbab9dcc",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-72bbab9dcc",
-                  "name": "SD Huesca vs Girona",
-                  "streams": [
-                    {
-                      "id": "st-72bbab9dcc",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-95df0d8522",
-                          "name": "LÝ LẠNH LÙNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/06295222edd845558e4b9818ca807414/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Copa del Rey",
-            "team_a": "SD Huesca",
-            "team_b": "Girona",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/1l4rjnh6z3gm7vx/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/p3glrw7h550qdyj/image/small",
-            "time": "01:30 02/12",
-            "blv": "LÝ LẠNH LÙNG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/x7lm7phxok7dm2w_e3123934_20261202.png?v=e3123934",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "cc-c7cdaad378",
-          "name": "Bayern München vs Hertha BSC | 02:45 02/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
             }
           ],
           "sources": [
@@ -2043,7 +1972,7 @@
             "logo_b": "https://media.chuoichientv.net/media/uploads/20250623_130259_7b7cc6ff.png",
             "time": "02:45 02/12",
             "blv": "Chuối Nhỏ",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -2051,6 +1980,77 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1648352_f8001531_20261202.png?v=f8001531",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-72bbab9dcc",
+          "name": "SD Huesca vs Girona | 01:30 02/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-72bbab9dcc",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-72bbab9dcc",
+                  "name": "SD Huesca vs Girona",
+                  "streams": [
+                    {
+                      "id": "st-72bbab9dcc",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-95df0d8522",
+                          "name": "LÝ LẠNH LÙNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/06295222edd845558e4b9818ca807414/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Copa del Rey",
+            "team_a": "SD Huesca",
+            "team_b": "Girona",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/1l4rjnh6z3gm7vx/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/p3glrw7h550qdyj/image/small",
+            "time": "01:30 02/12",
+            "blv": "LÝ LẠNH LÙNG",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/x7lm7phxok7dm2w_e3123934_20261202.png?v=e3123934",
             "width": 1600,
             "height": 1200
           }
@@ -2936,98 +2936,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/965mkyh84l0nr1g_6e73c0df_20261202.png?v=6e73c0df",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "xc-3fe52c4c74",
-          "name": "Chelsea vs Crystal Palace | 02:30 03/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-3fe52c4c74",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-3fe52c4c74",
-                  "name": "Chelsea vs Crystal Palace",
-                  "streams": [
-                    {
-                      "id": "st-3fe52c4c74",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-30546710d8",
-                          "name": "BLV Xôi Gấc 1",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_5e3f2549e4/index.m3u8?token=pCk_XLBJTDboKaC3LME17XPjU4pgaPXEOkc_CroCj0U&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-f6cba213a8",
-                          "name": "BLV Xôi Gấc 2",
-                          "type": "httpflv",
-                          "default": false,
-                          "url": "https://live.khoga.space/live/livehub11.flv",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Premier League",
-            "team_a": "Chelsea",
-            "team_b": "Crystal Palace",
-            "logo_a": "https://apiv3.apifootball.com/badges/88_chelsea.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/3429_crystal-palace.jpg",
-            "time": "02:30",
-            "date": "03/12",
-            "blv": "BLV Xôi Gấc",
-            "is_live": false,
-            "cate_type": "football",
-            "status": "scheduled",
-            "home_score": 0,
-            "away_score": 0
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/92391_db405734_20261202.png?v=db405734",
             "width": 1600,
             "height": 1200
           }
