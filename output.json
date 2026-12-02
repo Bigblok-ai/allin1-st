@@ -959,7 +959,7 @@
     },
     {
       "id": "grp-bóng-đá",
-      "name": "⚽ Bóng Đá (7 LIVE)",
+      "name": "⚽ Bóng Đá (8 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -1964,8 +1964,8 @@
           }
         },
         {
-          "id": "pl-03d9280637",
-          "name": "Man City vs Leeds United | 02:30 03/12",
+          "id": "cc-5e664d483f",
+          "name": "Eintracht Frankfurt vs Borussia Dortmund | 02:45 03/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -1975,77 +1975,6 @@
               "position": "top-left",
               "color": "#00000080",
               "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-03d9280637",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-03d9280637",
-                  "name": "Man City vs Leeds United",
-                  "streams": [
-                    {
-                      "id": "st-03d9280637",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-3b8d7e8c35",
-                          "name": "LÝ LONG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/e4f5ca3e505147a4877ce5ea99de2c02/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "English Premier League",
-            "team_a": "Man City",
-            "team_b": "Leeds United",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/p4jwq2ghd57m0ve/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/gx7lm7phdv4m2wd/image/small",
-            "time": "02:30 03/12",
-            "blv": "LÝ LONG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/ednm9whwl4v6ryo_ebb9554a_20261203.png?v=ebb9554a",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "cc-5e664d483f",
-          "name": "Eintracht Frankfurt vs Borussia Dortmund | 02:45 03/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
             }
           ],
           "sources": [
@@ -2127,7 +2056,7 @@
             "logo_b": "https://media.chuoichientv.net/media/uploads/20250623_125555_332e69fe.png",
             "time": "02:45 03/12",
             "blv": "Chuối Kem",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -2135,6 +2064,77 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1648355_9d2590ea_20261203.png?v=9d2590ea",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-03d9280637",
+          "name": "Man City vs Leeds United | 02:30 03/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-03d9280637",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-03d9280637",
+                  "name": "Man City vs Leeds United",
+                  "streams": [
+                    {
+                      "id": "st-03d9280637",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-3b8d7e8c35",
+                          "name": "LÝ LONG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/e4f5ca3e505147a4877ce5ea99de2c02/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "English Premier League",
+            "team_a": "Man City",
+            "team_b": "Leeds United",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/p4jwq2ghd57m0ve/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/gx7lm7phdv4m2wd/image/small",
+            "time": "02:30 03/12",
+            "blv": "LÝ LONG",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/ednm9whwl4v6ryo_ebb9554a_20261203.png?v=ebb9554a",
             "width": 1600,
             "height": 1200
           }
