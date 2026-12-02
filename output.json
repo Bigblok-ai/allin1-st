@@ -959,7 +959,7 @@
     },
     {
       "id": "grp-bóng-đá",
-      "name": "⚽ Bóng Đá (11 LIVE)",
+      "name": "⚽ Bóng Đá (12 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -2296,8 +2296,8 @@
           }
         },
         {
-          "id": "xc-5396f73303",
-          "name": "Real Sociedad vs Real Madrid | 01:00 03/12",
+          "id": "gv-a868dfefbf",
+          "name": "Barcelona vs Atletico Madrid | 03:30 03/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -2311,15 +2311,155 @@
           ],
           "sources": [
             {
-              "id": "src-5396f73303",
+              "id": "src-a868dfefbf",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-a868dfefbf",
+                  "name": "Barcelona vs Atletico Madrid",
+                  "streams": [
+                    {
+                      "id": "st-a868dfefbf",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-98238d3173",
+                          "name": "Đầu cầu Bà Xã: Mason + Mù",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796224029_hd/1796224029_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "src-6dda31a317",
+              "name": "ChuoiChienTV",
+              "contents": [
+                {
+                  "id": "ct-6dda31a317",
+                  "name": "Barcelona vs Atletico Madrid",
+                  "streams": [
+                    {
+                      "id": "st-6dda31a317",
+                      "name": "CCport - Chuối Chao",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e27b03ef2f",
+                          "name": "Chuối Chao HD1",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://fhd-01.cctvsignal.xyz/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "lnk-e97f9e8cee",
+                          "name": "Chuối Chao HD2",
+                          "type": "hls",
+                          "default": false,
+                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoichaohd/playlist.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://fhd-01.cctvsignal.xyz/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "lnk-582600ada5",
+                          "name": "Chuối Chao FHD",
+                          "type": "hls",
+                          "default": false,
+                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://fhd-01.cctvsignal.xyz/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "La Liga",
+            "team_a": "Barcelona",
+            "team_b": "Atletico Madrid",
+            "logo_a": "https://images.keovip88.net/images/teams/fc-barcelona.png",
+            "logo_b": "https://images.keovip88.net/images/teams/atletico-madrid.png",
+            "time": "03:30 03/12",
+            "blv": "Đầu cầu Bà Xã: Mason + Mù",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6ab1e5bde5e6975d550f0768_f74c9958_20261203.png?v=f74c9958",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "xc-72e8bab37a",
+          "name": "Newcastle vs Manchester Utd | 03:15 03/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-72e8bab37a",
               "name": "XoiChe TV",
               "contents": [
                 {
-                  "id": "ct-5396f73303",
-                  "name": "Real Sociedad vs Real Madrid",
+                  "id": "ct-72e8bab37a",
+                  "name": "Newcastle vs Manchester Utd",
                   "streams": [
                     {
-                      "id": "st-5396f73303",
+                      "id": "st-72e8bab37a",
                       "name": "XoiChe TV",
                       "stream_links": [
                         {
@@ -2347,25 +2487,25 @@
             }
           ],
           "org_metadata": {
-            "league": "La Liga",
-            "team_a": "Real Sociedad",
-            "team_b": "Real Madrid",
-            "logo_a": "https://apiv3.apifootball.com/badges/153_real-sociedad.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/76_real-madrid.jpg",
-            "time": "01:00",
+            "league": "Premier League",
+            "team_a": "Newcastle",
+            "team_b": "Manchester Utd",
+            "logo_a": "https://apiv3.apifootball.com/badges/3100_newcastle-united.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/102_manchester-united.jpg",
+            "time": "03:15",
             "date": "03/12",
             "blv": "BLV Khô Cóc",
             "is_live": true,
             "cate_type": "football",
             "status": "live",
             "home_score": 0,
-            "away_score": 4
+            "away_score": 0
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/92366_d1b7428a_20261203.png?v=d1b7428a",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/92419_1f1d3a9f_20261203.png?v=1f1d3a9f",
             "width": 1600,
             "height": 1200
           }
@@ -2542,146 +2682,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/ednm9whwl4v6ryo_ebb9554a_20261203.png?v=ebb9554a",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-a868dfefbf",
-          "name": "Barcelona vs Atletico Madrid | 03:30 03/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-a868dfefbf",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-a868dfefbf",
-                  "name": "Barcelona vs Atletico Madrid",
-                  "streams": [
-                    {
-                      "id": "st-a868dfefbf",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-98238d3173",
-                          "name": "Đầu cầu Bà Xã: Mason + Mù",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796224029_hd/1796224029_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "src-6dda31a317",
-              "name": "ChuoiChienTV",
-              "contents": [
-                {
-                  "id": "ct-6dda31a317",
-                  "name": "Barcelona vs Atletico Madrid",
-                  "streams": [
-                    {
-                      "id": "st-6dda31a317",
-                      "name": "CCport - Chuối Chao",
-                      "stream_links": [
-                        {
-                          "id": "lnk-e27b03ef2f",
-                          "name": "Chuối Chao HD1",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-e97f9e8cee",
-                          "name": "Chuối Chao HD2",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoichaohd/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-582600ada5",
-                          "name": "Chuối Chao FHD",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "La Liga",
-            "team_a": "Barcelona",
-            "team_b": "Atletico Madrid",
-            "logo_a": "https://images.keovip88.net/images/teams/fc-barcelona.png",
-            "logo_b": "https://images.keovip88.net/images/teams/atletico-madrid.png",
-            "time": "03:30 03/12",
-            "blv": "Đầu cầu Bà Xã: Mason + Mù",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6ab1e5bde5e6975d550f0768_f74c9958_20261203.png?v=f74c9958",
             "width": 1600,
             "height": 1200
           }
@@ -3873,156 +3873,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/92715_ec42f42d_20261203.png?v=ec42f42d",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "xc-dc5e34adad",
-          "name": "Tottenham vs Fulham | 03:00 04/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-dc5e34adad",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-dc5e34adad",
-                  "name": "Tottenham vs Fulham",
-                  "streams": [
-                    {
-                      "id": "st-dc5e34adad",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-484b46424a",
-                          "name": "BLV Khô Cóc",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_22ba35ebaa/index.m3u8?token=rnGiAKd7Ef-B1Q39PpqAGJSIrNI8dj2Sz-3IRtLMfUs",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Premier League",
-            "team_a": "Tottenham",
-            "team_b": "Fulham",
-            "logo_a": "https://apiv3.apifootball.com/badges/164_tottenham-hotspur.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/3085_fulham.jpg",
-            "time": "03:00",
-            "date": "04/12",
-            "blv": "BLV Khô Cóc",
-            "is_live": false,
-            "cate_type": "football",
-            "status": "scheduled",
-            "home_score": 0,
-            "away_score": 0
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/92729_9ed2f18e_20261203.png?v=9ed2f18e",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "xc-72e8bab37a",
-          "name": "Newcastle vs Manchester Utd | 03:15 03/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-72e8bab37a",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-72e8bab37a",
-                  "name": "Newcastle vs Manchester Utd",
-                  "streams": [
-                    {
-                      "id": "st-72e8bab37a",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-484b46424a",
-                          "name": "BLV Khô Cóc",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_22ba35ebaa/index.m3u8?token=rnGiAKd7Ef-B1Q39PpqAGJSIrNI8dj2Sz-3IRtLMfUs",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Premier League",
-            "team_a": "Newcastle",
-            "team_b": "Manchester Utd",
-            "logo_a": "https://apiv3.apifootball.com/badges/3100_newcastle-united.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/102_manchester-united.jpg",
-            "time": "03:15",
-            "date": "03/12",
-            "blv": "BLV Khô Cóc",
-            "is_live": false,
-            "cate_type": "football",
-            "status": "scheduled",
-            "home_score": 0,
-            "away_score": 0
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/92419_1f1d3a9f_20261203.png?v=1f1d3a9f",
             "width": 1600,
             "height": 1200
           }
@@ -5877,222 +5727,6 @@
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "chtv-8fc13783f2",
-          "name": "Chelsea vs Crystal Palace | 02:30 03/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-8fc13783f2",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-8fc13783f2",
-                  "name": "Chelsea vs Crystal Palace",
-                  "streams": [
-                    {
-                      "id": "st-8fc13783f2",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-8fc13783f2",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10818/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "bóng bánh",
-            "team_a": "Chelsea",
-            "team_b": "Crystal Palace",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796203797459_Screenshot%202026-12-02%20162950.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796203832048_Screenshot%202026-12-02%20163025.png",
-            "time": "02:30 03/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1796239800,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-8fc13783f2_6832a6fb_20261203.png?v=6832a6fb",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-a3723948b2",
-          "name": "Liverpool vs Sunderland | 02:30 03/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-a3723948b2",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-a3723948b2",
-                  "name": "Liverpool vs Sunderland",
-                  "streams": [
-                    {
-                      "id": "st-a3723948b2",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-a3723948b2",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10819/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Bóng bánh",
-            "team_a": "Liverpool",
-            "team_b": "Sunderland",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796203899685_Screenshot%202026-12-02%20163133.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796203935501_Screenshot%202026-12-02%20163209.png",
-            "time": "02:30 03/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1796239800,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-a3723948b2_5c5b1309_20261203.png?v=5c5b1309",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-3d4ce279e0",
-          "name": "Man City vs Leeds United | 02:30 03/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-3d4ce279e0",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-3d4ce279e0",
-                  "name": "Man City vs Leeds United",
-                  "streams": [
-                    {
-                      "id": "st-3d4ce279e0",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-3d4ce279e0",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10820/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "bóng bánh",
-            "team_a": "Man City",
-            "team_b": "Leeds United",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796204013158_Screenshot%202026-12-02%20163326.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796204042838_Screenshot%202026-12-02%20163356.png",
-            "time": "02:30 03/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1796239800,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-3d4ce279e0_89e4bdce_20261203.png?v=89e4bdce",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "chtv-5e4b56f0d0",
           "name": "Newcastle vs Manchester United | 03:15 03/12 | VÁNG",
