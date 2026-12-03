@@ -959,7 +959,7 @@
     },
     {
       "id": "grp-bóng-đá",
-      "name": "⚽ Bóng Đá (4 LIVE)",
+      "name": "⚽ Bóng Đá (5 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -1263,6 +1263,77 @@
           }
         },
         {
+          "id": "gv-ff3282fa8a",
+          "name": "Ý U17 vs U17 Bỉ | 20:00 03/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-ff3282fa8a",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-ff3282fa8a",
+                  "name": "Ý U17 vs U17 Bỉ",
+                  "streams": [
+                    {
+                      "id": "st-ff3282fa8a",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-43e9bab1d6",
+                          "name": "Cận",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796278308_hd/1796278308_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "World Cup U17",
+            "team_a": "Ý U17",
+            "team_b": "U17 Bỉ",
+            "logo_a": "https://images.keovip88.net/images/teams/italy-u17.png",
+            "logo_b": "https://images.keovip88.net/images/teams/belgium-u17.png",
+            "time": "20:00 03/12",
+            "blv": "Cận",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b0f5f8924d46db87056afc2_823b604d_20261203.png?v=823b604d",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "xc-029c387ac1",
           "name": "Italy U17 vs Belgium U17 | 20:00 03/12",
           "type": "single",
@@ -1410,7 +1481,7 @@
             "blv": "BLV Khô Mật",
             "is_live": true,
             "cate_type": "football",
-            "status": "scheduled",
+            "status": "live",
             "home_score": 0,
             "away_score": 0
           },
@@ -1490,77 +1561,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/3glrw7h41j6xqdy_b45d5c98_20261203.png?v=b45d5c98",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-ff3282fa8a",
-          "name": "Ý U17 vs U17 Bỉ | 20:00 03/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-ff3282fa8a",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-ff3282fa8a",
-                  "name": "Ý U17 vs U17 Bỉ",
-                  "streams": [
-                    {
-                      "id": "st-ff3282fa8a",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-43e9bab1d6",
-                          "name": "Cận",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796278308_hd/1796278308_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "World Cup U17",
-            "team_a": "Ý U17",
-            "team_b": "U17 Bỉ",
-            "logo_a": "https://images.keovip88.net/images/teams/italy-u17.png",
-            "logo_b": "https://images.keovip88.net/images/teams/belgium-u17.png",
-            "time": "20:00 03/12",
-            "blv": "Cận",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b0f5f8924d46db87056afc2_823b604d_20261203.png?v=823b604d",
             "width": 1600,
             "height": 1200
           }
@@ -5512,83 +5512,11 @@
     },
     {
       "id": "grp-billiards",
-      "name": "🎱 Billiards (4 LIVE)",
+      "name": "🎱 Billiards (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "chtv-67c158c109",
-          "name": "Eddie Rodrigo Geronimo vs Aivhan Maluto | Thập Cẩm",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-67c158c109",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-67c158c109",
-                  "name": "Eddie Rodrigo Geronimo vs Aivhan Maluto",
-                  "streams": [
-                    {
-                      "id": "st-67c158c109",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-67c158c109",
-                          "name": "Thập Cẩm",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10872/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "🔥 𝗔𝗼 𝗟𝗮̀𝗻𝗴 𝗖𝗵𝗼𝗮́𝗻𝗴 𝗧𝗩 🔥 𝗩𝟰 - 𝟵𝟵 𝗔𝗟𝗟𝗜𝗡𝗖𝗨𝗘",
-            "team_a": "Eddie Rodrigo Geronimo",
-            "team_b": "Aivhan Maluto",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796290220958_Screenshot%202026-11-24%20165734.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796290223140_Screenshot%202026-11-24%20165734.png",
-            "time": "18:00 03/12",
-            "blv": "Thập Cẩm",
-            "is_live": true,
-            "time_sort": 1796295600,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-67c158c109_c5871bb2_20261203.png?v=c5871bb2",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "chtv-233100d8e8",
           "name": "JERICO BANARES vs MICHAEL FELICIANO | Bỉm Sữa",
@@ -5809,82 +5737,11 @@
     },
     {
       "id": "grp-bóng-chuyền",
-      "name": "🏐 Bóng Chuyền (2 LIVE)",
+      "name": "🏐 Bóng Chuyền (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-4b9e70084b",
-          "name": "GS Caltex Nữ vs IBK Nữ | 17:00 03/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-4b9e70084b",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-4b9e70084b",
-                  "name": "GS Caltex Nữ vs IBK Nữ",
-                  "streams": [
-                    {
-                      "id": "st-4b9e70084b",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-287aa165fb",
-                          "name": "Sún",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796279089_hd/1796279089_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Hàn Quốc Volleyball League Nữ",
-            "team_a": "GS Caltex Nữ",
-            "team_b": "IBK Nữ",
-            "logo_a": "https://static.flashscore.com/res/image/data/EXtx7sXg-EL2iNWK6.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/GCVCfeyS-8pDUfQGg.png",
-            "time": "17:00 03/12",
-            "blv": "Sún",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/lqkqfdxck755_7c72069d_20261203.png?v=7c72069d",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-223753092d",
           "name": "Công an Nhân dân vs Vĩnh Long | 19:00 03/12",
