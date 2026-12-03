@@ -959,14 +959,14 @@
     },
     {
       "id": "grp-bóng-đá",
-      "name": "⚽ Bóng Đá (4 LIVE)",
+      "name": "⚽ Bóng Đá (5 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
         {
-          "id": "gv-0479f61bde",
-          "name": "Kitchee vs Kuching FA | 19:15 03/12",
+          "id": "gv-47ca6aa0c1",
+          "name": "Shanghai Shenhua vs Svay Rieng FC | 17:00 03/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -980,23 +980,23 @@
           ],
           "sources": [
             {
-              "id": "src-0479f61bde",
+              "id": "src-47ca6aa0c1",
               "name": "GiovangTV",
               "contents": [
                 {
-                  "id": "ct-0479f61bde",
-                  "name": "Kitchee vs Kuching FA",
+                  "id": "ct-47ca6aa0c1",
+                  "name": "Shanghai Shenhua vs Svay Rieng FC",
                   "streams": [
                     {
-                      "id": "st-0479f61bde",
+                      "id": "st-47ca6aa0c1",
                       "name": "GV",
                       "stream_links": [
                         {
-                          "id": "lnk-420322f2f3",
-                          "name": "Trĩ",
+                          "id": "lnk-e7649be6bd",
+                          "name": "Bee",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796278243_hd/1796278243_hd@720p.m3u8",
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796278206_hd/1796278206_hd@720p.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -1015,23 +1015,58 @@
               ]
             },
             {
-              "id": "src-3f0ab5122a",
+              "id": "src-15a5afe055",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-15a5afe055",
+                  "name": "Shanghai Shenhua vs Svay Rieng",
+                  "streams": [
+                    {
+                      "id": "st-15a5afe055",
+                      "name": "PhaoHoa - BLV Khô Cay",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e3b4108ed2",
+                          "name": "BLV Khô Cay",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "src-1d6650e138",
               "name": "ChuoiChienTV",
               "contents": [
                 {
-                  "id": "ct-3f0ab5122a",
-                  "name": "Kitchee vs Kuching FA",
+                  "id": "ct-1d6650e138",
+                  "name": "Shanghai Shenhua vs Svay Rieng",
                   "streams": [
                     {
-                      "id": "st-3f0ab5122a",
-                      "name": "CCport - Chuối Nhỏ",
+                      "id": "st-1d6650e138",
+                      "name": "CCport - Chuối Lá",
                       "stream_links": [
                         {
-                          "id": "lnk-96219b047b",
-                          "name": "Chuối Nhỏ HD1",
+                          "id": "lnk-15d5e70700",
+                          "name": "Chuối Lá HD1",
                           "type": "hls",
                           "default": true,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8",
+                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -1044,11 +1079,11 @@
                           ]
                         },
                         {
-                          "id": "lnk-706932a60e",
-                          "name": "Chuối Nhỏ HD2",
+                          "id": "lnk-0001f270a8",
+                          "name": "Chuối Lá HD2",
                           "type": "hls",
                           "default": false,
-                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8",
+                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilahd/playlist.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -1061,11 +1096,11 @@
                           ]
                         },
                         {
-                          "id": "lnk-ceeb11f873",
-                          "name": "Chuối Nhỏ FHD",
+                          "id": "lnk-e91447f6ff",
+                          "name": "Chuối Lá FHD",
                           "type": "hls",
                           "default": false,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8",
+                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoilahd/playlist.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -1086,12 +1121,12 @@
           ],
           "org_metadata": {
             "league": "AFC Cup",
-            "team_a": "Kitchee",
-            "team_b": "Kuching FA",
-            "logo_a": "https://images.keovip88.net/images/teams/kitchee.png",
-            "logo_b": "https://images.keovip88.net/images/teams/kuching-fa.png",
-            "time": "19:15 03/12",
-            "blv": "Trĩ",
+            "team_a": "Shanghai Shenhua",
+            "team_b": "Svay Rieng FC",
+            "logo_a": "https://images.keovip88.net/images/teams/shanghai-shenhua.png",
+            "logo_b": "https://images.keovip88.net/images/teams/svay-rieng-fc.png",
+            "time": "17:00 03/12",
+            "blv": "Bee",
             "is_live": true,
             "cate_type": "football"
           },
@@ -1099,7 +1134,149 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6a8cdd88e1fec58f640b451d_e0f17c01_20261203.png?v=e0f17c01",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6a88e7955d02aeccba0052a1_2498f439_20261203.png?v=2498f439",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-eb106e6de2",
+          "name": "Adelaide United FC vs Bangkok Glass | 17:00 03/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-eb106e6de2",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-eb106e6de2",
+                  "name": "Adelaide United FC vs Bangkok Glass",
+                  "streams": [
+                    {
+                      "id": "st-eb106e6de2",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-ddbad52f3f",
+                          "name": "Hấu",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796278091_hd/1796278091_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "AFC Cup",
+            "team_a": "Adelaide United FC",
+            "team_b": "Bangkok Glass",
+            "logo_a": "https://images.keovip88.net/images/teams/adelaide-united.png",
+            "logo_b": "https://images.keovip88.net/images/teams/bg-pathum-united.png",
+            "time": "17:00 03/12",
+            "blv": "Hấu",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6a8a38e5eb269e70040bbd97_a99a1fd9_20261203.png?v=a99a1fd9",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-66667dfd08",
+          "name": "Lion City Sailors vs Wofoo Tai Po | 17:00 03/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-66667dfd08",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-66667dfd08",
+                  "name": "Lion City Sailors vs Wofoo Tai Po",
+                  "streams": [
+                    {
+                      "id": "st-66667dfd08",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-d449425bd6",
+                          "name": "Hứa",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796278140_hd/1796278140_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "AFC Cup",
+            "team_a": "Lion City Sailors",
+            "team_b": "Wofoo Tai Po",
+            "logo_a": "https://images.keovip88.net/images/teams/lion-city-sailors.png",
+            "logo_b": "https://images.keovip88.net/images/teams/wofoo-tai-po.png",
+            "time": "17:00 03/12",
+            "blv": "Hứa",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6a8b8a724d3de1ad3e0d956c_5e58a466_20261203.png?v=5e58a466",
             "width": 1600,
             "height": 1200
           }
@@ -1338,42 +1515,111 @@
           }
         },
         {
-          "id": "xc-15a5afe055",
-          "name": "Shanghai Shenhua vs Svay Rieng | 17:00 03/12",
+          "id": "gv-0479f61bde",
+          "name": "Kitchee vs Kuching FA | 19:15 03/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "● LIVE",
+              "text": "🕐 Sắp",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#ff4444"
+              "text_color": "#aaaaaa"
             }
           ],
           "sources": [
             {
-              "id": "src-15a5afe055",
-              "name": "XoiChe TV",
+              "id": "src-0479f61bde",
+              "name": "GiovangTV",
               "contents": [
                 {
-                  "id": "ct-15a5afe055",
-                  "name": "Shanghai Shenhua vs Svay Rieng",
+                  "id": "ct-0479f61bde",
+                  "name": "Kitchee vs Kuching FA",
                   "streams": [
                     {
-                      "id": "st-15a5afe055",
-                      "name": "XoiChe TV",
+                      "id": "st-0479f61bde",
+                      "name": "GV",
                       "stream_links": [
                         {
-                          "id": "lnk-e3b4108ed2",
-                          "name": "BLV Khô Cay",
+                          "id": "lnk-420322f2f3",
+                          "name": "Trĩ",
                           "type": "hls",
                           "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796278243_hd/1796278243_hd@720p.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
-                              "value": "https://xoiche.live/"
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "src-3f0ab5122a",
+              "name": "ChuoiChienTV",
+              "contents": [
+                {
+                  "id": "ct-3f0ab5122a",
+                  "name": "Kitchee vs Kuching FA",
+                  "streams": [
+                    {
+                      "id": "st-3f0ab5122a",
+                      "name": "CCport - Chuối Nhỏ",
+                      "stream_links": [
+                        {
+                          "id": "lnk-96219b047b",
+                          "name": "Chuối Nhỏ HD1",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://fhd-01.cctvsignal.xyz/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "lnk-706932a60e",
+                          "name": "Chuối Nhỏ HD2",
+                          "type": "hls",
+                          "default": false,
+                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://fhd-01.cctvsignal.xyz/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "lnk-ceeb11f873",
+                          "name": "Chuối Nhỏ FHD",
+                          "type": "hls",
+                          "default": false,
+                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://fhd-01.cctvsignal.xyz/"
                             },
                             {
                               "key": "User-Agent",
@@ -1389,25 +1635,21 @@
             }
           ],
           "org_metadata": {
-            "league": "AFC Champions League Two",
-            "team_a": "Shanghai Shenhua",
-            "team_b": "Svay Rieng",
-            "logo_a": "https://apiv3.apifootball.com/badges/381_shanghai-shenhua.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/443_svay-rieng.jpg",
-            "time": "17:00",
-            "date": "03/12",
-            "blv": "BLV Khô Cay",
-            "is_live": true,
-            "cate_type": "football",
-            "status": "live",
-            "home_score": 1,
-            "away_score": 0
+            "league": "AFC Cup",
+            "team_a": "Kitchee",
+            "team_b": "Kuching FA",
+            "logo_a": "https://images.keovip88.net/images/teams/kitchee.png",
+            "logo_b": "https://images.keovip88.net/images/teams/kuching-fa.png",
+            "time": "19:15 03/12",
+            "blv": "Trĩ",
+            "is_live": false,
+            "cate_type": "football"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/92459_38cf8644_20261203.png?v=38cf8644",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6a8cdd88e1fec58f640b451d_e0f17c01_20261203.png?v=e0f17c01",
             "width": 1600,
             "height": 1200
           }
