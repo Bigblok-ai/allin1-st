@@ -959,7 +959,7 @@
     },
     {
       "id": "grp-bóng-đá",
-      "name": "⚽ Bóng Đá (5 LIVE)",
+      "name": "⚽ Bóng Đá (6 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -1509,8 +1509,8 @@
           }
         },
         {
-          "id": "pl-2c58056831",
-          "name": "Hy Lạp U17 vs Senegal U17 | 21:00 04/12",
+          "id": "cc-9b28d527c3",
+          "name": "Al Nasr vs Shabab Al Ahli Dubai | 22:25 04/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -1520,77 +1520,6 @@
               "position": "top-left",
               "color": "#00000080",
               "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-2c58056831",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-2c58056831",
-                  "name": "Hy Lạp U17 vs Senegal U17",
-                  "streams": [
-                    {
-                      "id": "st-2c58056831",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-d6fc3c886a",
-                          "name": "LÝ LONG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/1dc9e4573b4b4e6893fe5ed6fdd7babc/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "FIFA U17 World Cup",
-            "team_a": "Hy Lạp U17",
-            "team_b": "Senegal U17",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/vjxm8gh4586r6od/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/2y8m4zhj416ql07/image/small",
-            "time": "21:00 04/12",
-            "blv": "LÝ LONG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/965mkyh84e7er1g_46aae604_20261204.png?v=46aae604",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "cc-9b28d527c3",
-          "name": "Al Nasr vs Shabab Al Ahli Dubai | 22:25 04/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
             }
           ],
           "sources": [
@@ -1672,7 +1601,7 @@
             "logo_b": "https://media.chuoichientv.net/media/uploads/20250623_125815_07a155b3.png",
             "time": "22:25 04/12",
             "blv": "Chuối Già",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -1680,6 +1609,77 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1643072_de6e1036_20261204.png?v=de6e1036",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-2c58056831",
+          "name": "Hy Lạp U17 vs Senegal U17 | 21:00 04/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-2c58056831",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-2c58056831",
+                  "name": "Hy Lạp U17 vs Senegal U17",
+                  "streams": [
+                    {
+                      "id": "st-2c58056831",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-d6fc3c886a",
+                          "name": "LÝ LONG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/1dc9e4573b4b4e6893fe5ed6fdd7babc/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "FIFA U17 World Cup",
+            "team_a": "Hy Lạp U17",
+            "team_b": "Senegal U17",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/vjxm8gh4586r6od/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/2y8m4zhj416ql07/image/small",
+            "time": "21:00 04/12",
+            "blv": "LÝ LONG",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/965mkyh84e7er1g_46aae604_20261204.png?v=46aae604",
             "width": 1600,
             "height": 1200
           }
@@ -5244,7 +5244,7 @@
         },
         {
           "id": "chtv-9bb96f98c7",
-          "name": "JAYBEE SUCAL vs JUN-JUN CORELLA7-10 | 21:57 04/12 | Tào A Man",
+          "name": "JAYBEE SUCAL vs JUN-JUN CORELLA7-10 | 21:57 04/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -5271,7 +5271,7 @@
                       "stream_links": [
                         {
                           "id": "lnk-9bb96f98c7",
-                          "name": "Tào A Man",
+                          "name": "Stream",
                           "type": "hls",
                           "default": true,
                           "url": "https://cdn.sports-cas889abxfileposo.site/live/live10946/index.m3u8",
@@ -5300,7 +5300,7 @@
             "logo_a": "https://cdn-choangtv.com/img/logo/1796390352334_Screenshot%202026-12-03%20001209.png",
             "logo_b": "https://cdn-choangtv.com/img/logo/1796390363496_Screenshot%202026-11-24%20165734.png",
             "time": "21:57 04/12",
-            "blv": "Tào A Man",
+            "blv": "",
             "is_live": false,
             "time_sort": 1796396220,
             "cate_type": "billiards"
