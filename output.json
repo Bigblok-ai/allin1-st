@@ -1415,7 +1415,7 @@
             "is_live": true,
             "cate_type": "football",
             "status": "live",
-            "home_score": 0,
+            "home_score": 1,
             "away_score": 0
           },
           "image": {
@@ -1581,7 +1581,7 @@
             "blv": "BLV Khô Mật",
             "is_live": true,
             "cate_type": "football",
-            "status": "live",
+            "status": "half_time",
             "home_score": 0,
             "away_score": 1
           },
@@ -3525,6 +3525,41 @@
               ]
             },
             {
+              "id": "src-636b23b07b",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-636b23b07b",
+                  "name": "Bologna vs AS Roma",
+                  "streams": [
+                    {
+                      "id": "st-636b23b07b",
+                      "name": "PhaoHoa - BLV Tam Mao",
+                      "stream_links": [
+                        {
+                          "id": "lnk-bf1530e1ae",
+                          "name": "BLV Tam Mao",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
               "id": "src-d37abe15cc",
               "name": "ChuoiChienTV",
               "contents": [
@@ -3709,7 +3744,7 @@
                   "streams": [
                     {
                       "id": "st-c45a4a02fc",
-                      "name": "PhaoHoa - Khầy Lương Khô, BLV Tam Mao",
+                      "name": "PhaoHoa - Khầy Lương Khô",
                       "stream_links": [
                         {
                           "id": "lnk-245e47f94f",
@@ -3717,23 +3752,6 @@
                           "type": "hls",
                           "default": true,
                           "url": "https://livecdn321.cdnfastter.xyz/live/live_f64016ed85/index.m3u8?token=2zFHBLZ7ZQ-fbhTLWfwNITX5zZlxj49JwHBeBRcyALM&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-bf1530e1ae",
-                          "name": "BLV Tam Mao",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -5816,53 +5834,44 @@
             "width": 1600,
             "height": 1200
           }
-        }
-      ]
-    },
-    {
-      "id": "grp-bóng-chuyền",
-      "name": "🏐 Bóng Chuyền (1 LIVE)",
-      "display": "vertical",
-      "grid_number": 2,
-      "enable_detail": false,
-      "channels": [
+        },
         {
-          "id": "pl-fb4953b7d1",
-          "name": "Thanh Hóa vs Hưng Yên | 19:00 04/12",
+          "id": "chtv-3dece3a1ee",
+          "name": "Bayern Munich vs Paderborn | 02:30 05/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "● LIVE",
+              "text": "🕐 Sắp",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#ff4444"
+              "text_color": "#aaaaaa"
             }
           ],
           "sources": [
             {
-              "id": "src-fb4953b7d1",
-              "name": "PhaLangTV",
+              "id": "src-3dece3a1ee",
+              "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-fb4953b7d1",
-                  "name": "Thanh Hóa vs Hưng Yên",
+                  "id": "ct-3dece3a1ee",
+                  "name": "Bayern Munich vs Paderborn",
                   "streams": [
                     {
-                      "id": "st-fb4953b7d1",
-                      "name": "PL",
+                      "id": "st-3dece3a1ee",
+                      "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-4ed5b173e6",
-                          "name": "LÃM LÀNG",
+                          "id": "lnk-3dece3a1ee",
+                          "name": "Stream",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pull.digitalcdn.net/live/9a41e14e811f4306a0050aca72cf995d/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10936/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
-                              "value": "https://phalang.live/"
+                              "value": "https://choangtv25.com/"
                             },
                             {
                               "key": "User-Agent",
@@ -5878,25 +5887,35 @@
             }
           ],
           "org_metadata": {
-            "league": "Nữ Đại hội TDTT",
-            "team_a": "Thanh Hóa",
-            "team_b": "Hưng Yên",
-            "logo_a": "https://thumb.wikimedia.org/wikipedia/vi/thumb/6/6c/Logo_t%E1%BB%89nh_Thanh_H%C3%B3a.svg/250px-Logo_t%E1%BB%89nh_Thanh_H%C3%B3a.svg.png",
-            "logo_b": "https://thumb.wikimedia.org/wikipedia/vi/thumb/7/72/Logo_H%C6%B0ng_Y%C3%AAn.svg/250px-Logo_H%C6%B0ng_Y%C3%AAn.svg.png",
-            "time": "19:00 04/12",
-            "blv": "LÃM LÀNG",
-            "is_live": true,
-            "cate_type": "bongchuyen"
+            "league": "bóng bánh",
+            "team_a": "Bayern Munich",
+            "team_b": "Paderborn",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796376582683_Screenshot%202026-12-04%20162935.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796376559889_Screenshot%202026-12-04%20162911.png",
+            "time": "02:30 05/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1796412600,
+            "cate_type": "billiards"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/af0210aff0424504924b57fe43920dae_5cdcc259_20261204.png?v=5cdcc259",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-3dece3a1ee_97d8284f_20261204.png?v=97d8284f",
             "width": 1600,
             "height": 1200
           }
-        },
+        }
+      ]
+    },
+    {
+      "id": "grp-bóng-chuyền",
+      "name": "🏐 Bóng Chuyền",
+      "display": "vertical",
+      "grid_number": 2,
+      "enable_detail": false,
+      "channels": [
         {
           "id": "gv-74c92a5498",
           "name": "Lublin vs ChKS Chelm | 23:30 04/12",
