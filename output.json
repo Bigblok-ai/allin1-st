@@ -959,7 +959,7 @@
     },
     {
       "id": "grp-bóng-đá",
-      "name": "⚽ Bóng Đá (5 LIVE)",
+      "name": "⚽ Bóng Đá (6 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -1177,8 +1177,8 @@
           }
         },
         {
-          "id": "xc-56163596ec",
-          "name": "Galatasaray vs Rizespor | 00:00 05/12",
+          "id": "gv-bf5f1779cc",
+          "name": "Bologna vs AS Roma | 02:45 05/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -1192,23 +1192,58 @@
           ],
           "sources": [
             {
-              "id": "src-56163596ec",
+              "id": "src-bf5f1779cc",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-bf5f1779cc",
+                  "name": "Bologna vs AS Roma",
+                  "streams": [
+                    {
+                      "id": "st-bf5f1779cc",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-b01d483868",
+                          "name": "Tèo",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796195505_hd/1796195505_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "src-636b23b07b",
               "name": "XoiChe TV",
               "contents": [
                 {
-                  "id": "ct-56163596ec",
-                  "name": "Galatasaray vs Rizespor",
+                  "id": "ct-636b23b07b",
+                  "name": "Bologna vs AS Roma",
                   "streams": [
                     {
-                      "id": "st-56163596ec",
-                      "name": "XoiChe TV",
+                      "id": "st-636b23b07b",
+                      "name": "PhaoHoa - BLV Tam Mao",
                       "stream_links": [
                         {
-                          "id": "lnk-982b8d1a7c",
-                          "name": "BLV Xôi Xoài",
+                          "id": "lnk-bf1530e1ae",
+                          "name": "BLV Tam Mao",
                           "type": "hls",
                           "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_09982ecf49/index.m3u8?token=5VclvTpM2E-bfUL2cfww643kT_KZYDbKiUUT4C8ng8o&expires=1852800615",
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -1227,15 +1262,15 @@
               ]
             },
             {
-              "id": "src-0aa8a5a6c1",
+              "id": "src-d37abe15cc",
               "name": "ChuoiChienTV",
               "contents": [
                 {
-                  "id": "ct-0aa8a5a6c1",
-                  "name": "Galatasaray vs Rizespor",
+                  "id": "ct-d37abe15cc",
+                  "name": "Bologna vs AS Roma",
                   "streams": [
                     {
-                      "id": "st-0aa8a5a6c1",
+                      "id": "st-d37abe15cc",
                       "name": "CCport - Chuối Sấy",
                       "stream_links": [
                         {
@@ -1296,23 +1331,23 @@
               ]
             },
             {
-              "id": "src-2871b03f35",
+              "id": "src-25c068dedc",
               "name": "PhaLangTV",
               "contents": [
                 {
-                  "id": "ct-2871b03f35",
-                  "name": "Galatasaray vs Caykur Rizespor",
+                  "id": "ct-25c068dedc",
+                  "name": "Bologna vs AS Roma",
                   "streams": [
                     {
-                      "id": "st-2871b03f35",
-                      "name": "Phalang - LÝ LẠNH LÙNG",
+                      "id": "st-25c068dedc",
+                      "name": "Phalang - LÝ LẦY LỘI",
                       "stream_links": [
                         {
-                          "id": "lnk-55f802eeae",
-                          "name": "LÝ LẠNH LÙNG",
+                          "id": "lnk-4ec70c0b14",
+                          "name": "LÝ LẦY LỘI",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pull.digitalcdn.net/live/0ea99fe0710e4ae6b00545e3666e6672/index.m3u8",
+                          "url": "https://pull.digitalcdn.net/live/0dbd9e72d4974cb6992acb97ba361274/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -1332,25 +1367,231 @@
             }
           ],
           "org_metadata": {
-            "league": "Süper Lig",
-            "team_a": "Galatasaray",
-            "team_b": "Rizespor",
-            "logo_a": "https://apiv3.apifootball.com/badges/192_galatasaray.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/7685_rizespor.jpg",
-            "time": "00:00",
-            "date": "05/12",
-            "blv": "BLV Xôi Xoài",
+            "league": "Seria A",
+            "team_a": "Bologna",
+            "team_b": "AS Roma",
+            "logo_a": "https://images.keovip88.net/images/teams/bologna.png",
+            "logo_b": "https://images.keovip88.net/images/teams/as-roma.png",
+            "time": "02:45 05/12",
+            "blv": "Tèo",
             "is_live": true,
-            "cate_type": "football",
-            "status": "live",
-            "home_score": 3,
-            "away_score": 2
+            "cate_type": "football"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/93192_8133d58b_20261205.png?v=8133d58b",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b08c84524d46db870e11560_c6c64146_20261205.png?v=c6c64146",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-7b1100161c",
+          "name": "Toulouse vs Paris Saint Germain | 02:45 05/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-7b1100161c",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-7b1100161c",
+                  "name": "Toulouse vs Paris Saint Germain",
+                  "streams": [
+                    {
+                      "id": "st-7b1100161c",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-8b3b709da4",
+                          "name": "Ngọng",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796195527_hd/1796195527_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "src-c45a4a02fc",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-c45a4a02fc",
+                  "name": "Toulouse vs PSG",
+                  "streams": [
+                    {
+                      "id": "st-c45a4a02fc",
+                      "name": "PhaoHoa - Khầy Lương Khô",
+                      "stream_links": [
+                        {
+                          "id": "lnk-245e47f94f",
+                          "name": "Khầy Lương Khô",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_f64016ed85/index.m3u8?token=2zFHBLZ7ZQ-fbhTLWfwNITX5zZlxj49JwHBeBRcyALM&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "src-1a5e89f3db",
+              "name": "ChuoiChienTV",
+              "contents": [
+                {
+                  "id": "ct-1a5e89f3db",
+                  "name": "Toulouse vs Paris Saint Germain",
+                  "streams": [
+                    {
+                      "id": "st-1a5e89f3db",
+                      "name": "CCport - Chuối Lửa",
+                      "stream_links": [
+                        {
+                          "id": "lnk-0b70f9c446",
+                          "name": "Chuối Lửa HD1",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoilua/playlist.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://fhd-01.cctvsignal.xyz/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "lnk-61c9b0c462",
+                          "name": "Chuối Lửa HD2",
+                          "type": "hls",
+                          "default": false,
+                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilua/playlist.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://fhd-01.cctvsignal.xyz/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "lnk-84c6ebfd3b",
+                          "name": "Chuối Lửa FHD",
+                          "type": "hls",
+                          "default": false,
+                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://fhd-01.cctvsignal.xyz/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "src-b8744c7623",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-b8744c7623",
+                  "name": "Toulouse vs PSG",
+                  "streams": [
+                    {
+                      "id": "st-b8744c7623",
+                      "name": "Phalang - LÝ LONG",
+                      "stream_links": [
+                        {
+                          "id": "lnk-4278beba92",
+                          "name": "LÝ LONG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/d3f2af3b8dca4a89b75493d2cbc56c89/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Ligue 1",
+            "team_a": "Toulouse",
+            "team_b": "Paris Saint Germain",
+            "logo_a": "https://images.keovip88.net/images/teams/toulouse.png",
+            "logo_b": "https://images.keovip88.net/images/teams/paris-saint-germain-psg.png",
+            "time": "02:45 05/12",
+            "blv": "Ngọng",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b08c84524d46db870e11568_02a9973f_20261205.png?v=02a9973f",
             "width": 1600,
             "height": 1200
           }
@@ -1671,426 +1912,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1575239_f1398d5b_20261205.png?v=f1398d5b",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-bf5f1779cc",
-          "name": "Bologna vs AS Roma | 02:45 05/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-bf5f1779cc",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-bf5f1779cc",
-                  "name": "Bologna vs AS Roma",
-                  "streams": [
-                    {
-                      "id": "st-bf5f1779cc",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-b01d483868",
-                          "name": "Tèo",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796195505_hd/1796195505_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "src-636b23b07b",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-636b23b07b",
-                  "name": "Bologna vs AS Roma",
-                  "streams": [
-                    {
-                      "id": "st-636b23b07b",
-                      "name": "PhaoHoa - BLV Tam Mao",
-                      "stream_links": [
-                        {
-                          "id": "lnk-bf1530e1ae",
-                          "name": "BLV Tam Mao",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "src-d37abe15cc",
-              "name": "ChuoiChienTV",
-              "contents": [
-                {
-                  "id": "ct-d37abe15cc",
-                  "name": "Bologna vs AS Roma",
-                  "streams": [
-                    {
-                      "id": "st-d37abe15cc",
-                      "name": "CCport - Chuối Sấy",
-                      "stream_links": [
-                        {
-                          "id": "lnk-a8999ff4a3",
-                          "name": "Chuối Sấy HD1",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoisay/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-9193bcd57f",
-                          "name": "Chuối Sấy HD2",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoisayhd/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-ec9dab93cc",
-                          "name": "Chuối Sấy FHD",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoisayhd/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "src-25c068dedc",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-25c068dedc",
-                  "name": "Bologna vs AS Roma",
-                  "streams": [
-                    {
-                      "id": "st-25c068dedc",
-                      "name": "Phalang - LÝ LẦY LỘI",
-                      "stream_links": [
-                        {
-                          "id": "lnk-4ec70c0b14",
-                          "name": "LÝ LẦY LỘI",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/0dbd9e72d4974cb6992acb97ba361274/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Seria A",
-            "team_a": "Bologna",
-            "team_b": "AS Roma",
-            "logo_a": "https://images.keovip88.net/images/teams/bologna.png",
-            "logo_b": "https://images.keovip88.net/images/teams/as-roma.png",
-            "time": "02:45 05/12",
-            "blv": "Tèo",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b08c84524d46db870e11560_c6c64146_20261205.png?v=c6c64146",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-7b1100161c",
-          "name": "Toulouse vs Paris Saint Germain | 02:45 05/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-7b1100161c",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-7b1100161c",
-                  "name": "Toulouse vs Paris Saint Germain",
-                  "streams": [
-                    {
-                      "id": "st-7b1100161c",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-8b3b709da4",
-                          "name": "Ngọng",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796195527_hd/1796195527_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "src-c45a4a02fc",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-c45a4a02fc",
-                  "name": "Toulouse vs PSG",
-                  "streams": [
-                    {
-                      "id": "st-c45a4a02fc",
-                      "name": "PhaoHoa - Khầy Lương Khô",
-                      "stream_links": [
-                        {
-                          "id": "lnk-245e47f94f",
-                          "name": "Khầy Lương Khô",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_f64016ed85/index.m3u8?token=2zFHBLZ7ZQ-fbhTLWfwNITX5zZlxj49JwHBeBRcyALM&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "src-1a5e89f3db",
-              "name": "ChuoiChienTV",
-              "contents": [
-                {
-                  "id": "ct-1a5e89f3db",
-                  "name": "Toulouse vs Paris Saint Germain",
-                  "streams": [
-                    {
-                      "id": "st-1a5e89f3db",
-                      "name": "CCport - Chuối Lửa",
-                      "stream_links": [
-                        {
-                          "id": "lnk-0b70f9c446",
-                          "name": "Chuối Lửa HD1",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoilua/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-61c9b0c462",
-                          "name": "Chuối Lửa HD2",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilua/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-84c6ebfd3b",
-                          "name": "Chuối Lửa FHD",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "src-b8744c7623",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-b8744c7623",
-                  "name": "Toulouse vs PSG",
-                  "streams": [
-                    {
-                      "id": "st-b8744c7623",
-                      "name": "Phalang - LÝ LONG",
-                      "stream_links": [
-                        {
-                          "id": "lnk-4278beba92",
-                          "name": "LÝ LONG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/d3f2af3b8dca4a89b75493d2cbc56c89/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Ligue 1",
-            "team_a": "Toulouse",
-            "team_b": "Paris Saint Germain",
-            "logo_a": "https://images.keovip88.net/images/teams/toulouse.png",
-            "logo_b": "https://images.keovip88.net/images/teams/paris-saint-germain-psg.png",
-            "time": "02:45 05/12",
-            "blv": "Ngọng",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b08c84524d46db870e11568_02a9973f_20261205.png?v=02a9973f",
             "width": 1600,
             "height": 1200
           }
