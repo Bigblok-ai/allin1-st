@@ -3750,30 +3750,13 @@
                   "streams": [
                     {
                       "id": "st-0abc2b90cc",
-                      "name": "PhaoHoa - BLV Khô Cá, BLV Tam Mao",
+                      "name": "PhaoHoa - BLV Tam Mao",
                       "stream_links": [
-                        {
-                          "id": "lnk-c8987d572f",
-                          "name": "BLV Khô Cá",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
                         {
                           "id": "lnk-bf1530e1ae",
                           "name": "BLV Tam Mao",
                           "type": "hls",
-                          "default": false,
+                          "default": true,
                           "url": "https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615",
                           "request_headers": [
                             {
@@ -4412,6 +4395,41 @@
                             {
                               "key": "Referer",
                               "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "src-e13234c275",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-e13234c275",
+                  "name": "Nottingham vs Brighton",
+                  "streams": [
+                    {
+                      "id": "st-e13234c275",
+                      "name": "PhaoHoa - BLV Khô Cá",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c8987d572f",
+                          "name": "BLV Khô Cá",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
                             },
                             {
                               "key": "User-Agent",
@@ -5748,6 +5766,81 @@
           }
         },
         {
+          "id": "xc-5baf2b6ac6",
+          "name": "Cruz Azul vs Toluca | 10:00 06/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-5baf2b6ac6",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-5baf2b6ac6",
+                  "name": "Cruz Azul vs Toluca",
+                  "streams": [
+                    {
+                      "id": "st-5baf2b6ac6",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c8987d572f",
+                          "name": "BLV Khô Cá",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Liga MX",
+            "team_a": "Cruz Azul",
+            "team_b": "Toluca",
+            "logo_a": "https://apiv3.apifootball.com/badges/301_cruz-azul.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/5347_toluca.jpg",
+            "time": "10:00",
+            "date": "06/12",
+            "blv": "BLV Khô Cá",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/94677_c7fe61b7_20261205.png?v=c7fe61b7",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "xc-3148f98d3c",
           "name": "Urawa Reds vs Nagoya Grampus | 12:00 05/12",
           "type": "single",
@@ -6856,6 +6949,23 @@
                               "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
                             }
                           ]
+                        },
+                        {
+                          "id": "lnk-c8987d572f",
+                          "name": "BLV Khô Cá",
+                          "type": "hls",
+                          "default": false,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
                         }
                       ]
                     }
@@ -6872,7 +6982,7 @@
             "logo_b": "https://apiv3.apifootball.com/badges/3094_coventry-city.jpg",
             "time": "22:00",
             "date": "05/12",
-            "blv": "BLV Khô Cóc",
+            "blv": "BLV Khô Cóc, BLV Khô Cá",
             "is_live": false,
             "cate_type": "football",
             "status": "scheduled",
@@ -6908,82 +7018,11 @@
     },
     {
       "id": "grp-bóng-rổ",
-      "name": "🏀 Bóng Rổ (2 LIVE)",
+      "name": "🏀 Bóng Rổ (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-446cdf5b46",
-          "name": "Atlanta Hawks vs Philadelphia 76ers | 07:00 05/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-446cdf5b46",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-446cdf5b46",
-                  "name": "Atlanta Hawks vs Philadelphia 76ers",
-                  "streams": [
-                    {
-                      "id": "st-446cdf5b46",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-22c927de06",
-                          "name": "Nem",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796399205_hd/1796399205_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "National Basketball Association",
-            "team_a": "Atlanta Hawks",
-            "team_b": "Philadelphia 76ers",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/57bd383cc8c9b3d4f92a5d1c371e38e9.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/7f086c864d1e283b7862a756f0b88373.png",
-            "time": "07:00 05/12",
-            "blv": "Nem",
-            "is_live": true,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/30686572_827224cf_20261205.png?v=827224cf",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-47cf2061c9",
           "name": "Dallas Mavericks vs San Antonio Spurs | 09:30 05/12",
@@ -7840,11 +7879,83 @@
     },
     {
       "id": "grp-billiards",
-      "name": "🎱 Billiards",
+      "name": "🎱 Billiards (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
+        {
+          "id": "chtv-4356e4d59d",
+          "name": "AJ Manas vs Hoàng Sao | SÊ KÔÔ",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-4356e4d59d",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-4356e4d59d",
+                  "name": "AJ Manas vs Hoàng Sao",
+                  "streams": [
+                    {
+                      "id": "st-4356e4d59d",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-4356e4d59d",
+                          "name": "SÊ KÔÔ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10956/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗖𝗵𝗼𝗮́𝗻𝗴 𝗧𝗩 𝗕𝗲̂𝗻 𝗕𝗼̛̀ 𝗩𝘂̃ 𝗧𝗿𝘂̣",
+            "team_a": "AJ Manas",
+            "team_b": "Hoàng Sao",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796433129203_AJ%20MANAS.jpg",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1777147534048_Screenshot%202026-04-26%20030527.png",
+            "time": "10:00 05/12",
+            "blv": "SÊ KÔÔ",
+            "is_live": true,
+            "time_sort": 1796439600,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-4356e4d59d_15621c56_20261205.png?v=15621c56",
+            "width": 1600,
+            "height": 1200
+          }
+        },
         {
           "id": "chtv-119de65f94",
           "name": "Trung Gia Lâm vs Bảo Châu | 10:00 05/12",
@@ -7913,78 +8024,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-119de65f94_128a1d27_20261205.png?v=128a1d27",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-4356e4d59d",
-          "name": "AJ Manas vs Hoàng Sao | 10:00 05/12 | SÊ KÔÔ",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-4356e4d59d",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-4356e4d59d",
-                  "name": "AJ Manas vs Hoàng Sao",
-                  "streams": [
-                    {
-                      "id": "st-4356e4d59d",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-4356e4d59d",
-                          "name": "SÊ KÔÔ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10956/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "𝗖𝗵𝗼𝗮́𝗻𝗴 𝗧𝗩 𝗕𝗲̂𝗻 𝗕𝗼̛̀ 𝗩𝘂̃ 𝗧𝗿𝘂̣",
-            "team_a": "AJ Manas",
-            "team_b": "Hoàng Sao",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796433129203_AJ%20MANAS.jpg",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1777147534048_Screenshot%202026-04-26%20030527.png",
-            "time": "10:00 05/12",
-            "blv": "SÊ KÔÔ",
-            "is_live": false,
-            "time_sort": 1796439600,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-4356e4d59d_15621c56_20261205.png?v=15621c56",
             "width": 1600,
             "height": 1200
           }
