@@ -959,117 +959,11 @@
     },
     {
       "id": "grp-bóng-đá",
-      "name": "⚽ Bóng Đá (7 LIVE)",
+      "name": "⚽ Bóng Đá (8 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-f1c6c16ee2",
-          "name": "Lâm Đồng FC vs Hung Yen | 15:30 05/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-f1c6c16ee2",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-f1c6c16ee2",
-                  "name": "Lâm Đồng FC vs Hung Yen",
-                  "streams": [
-                    {
-                      "id": "st-f1c6c16ee2",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-e6073d76b2",
-                          "name": "Mason",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796388652_hd/1796388652_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "src-ac24d198c7",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-ac24d198c7",
-                  "name": "Lâm Đồng vs Hung Yen",
-                  "streams": [
-                    {
-                      "id": "st-ac24d198c7",
-                      "name": "Phalang - LÝ LẠNH LÙNG",
-                      "stream_links": [
-                        {
-                          "id": "lnk-df43929947",
-                          "name": "LÝ LẠNH LÙNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/8032252d04d74877986a14160749fbdc/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Hạng Nhất Việt Nam",
-            "team_a": "Lâm Đồng FC",
-            "team_b": "Hung Yen",
-            "logo_a": "https://images.keovip88.net/images/teams/lam-dong.png",
-            "logo_b": "https://images.keovip88.net/images/teams/hung-yen.png",
-            "time": "15:30 05/12",
-            "blv": "Mason",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b08c84524d46db870e11668_40cf951d_20261205.png?v=40cf951d",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-b825124f2a",
           "name": "Western Sydney Wanderers vs Perth Glory FC | 15:40 05/12",
@@ -1712,6 +1606,148 @@
           }
         },
         {
+          "id": "pl-ac24d198c7",
+          "name": "Lâm Đồng vs Hung Yen | 15:30 05/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-ac24d198c7",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-ac24d198c7",
+                  "name": "Lâm Đồng vs Hung Yen",
+                  "streams": [
+                    {
+                      "id": "st-ac24d198c7",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-df43929947",
+                          "name": "LÝ LẠNH LÙNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/8032252d04d74877986a14160749fbdc/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Vietnam National First Class League",
+            "team_a": "Lâm Đồng",
+            "team_b": "Hung Yen",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/vjxm8ghg9nkr6od/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/4wyrn4h9k60q86p/image/small",
+            "time": "15:30 05/12",
+            "blv": "LÝ LẠNH LÙNG",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/l5ergph4gdy2r8k_2f1f62ca_20261205.png?v=2f1f62ca",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-956b3550da",
+          "name": "TDTT Bắc Ninh vs HL Hà Tĩnh | 18:00 05/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-956b3550da",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-956b3550da",
+                  "name": "TDTT Bắc Ninh vs HL Hà Tĩnh",
+                  "streams": [
+                    {
+                      "id": "st-956b3550da",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-22e43435f4",
+                          "name": "LÝ LẦY LỘI",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/4ecb1f6ab3e8443b931b4d0c23d2fb2e/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Vietnam National Champion League",
+            "team_a": "TDTT Bắc Ninh",
+            "team_b": "HL Hà Tĩnh",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/1l4rjnhz9yxm7vx/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/318q66h06dgqo9j/image/small",
+            "time": "18:00 05/12",
+            "blv": "LÝ LẦY LỘI",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/4wyrn4h6g25wq86_f982d49b_20261205.png?v=f982d49b",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-602cedc1e2",
           "name": "TDTT Bac Ninh vs Hồng Lĩnh Hà Tĩnh | 18:00 05/12",
           "type": "single",
@@ -2041,77 +2077,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b08c84724d46db870e117fc_e6ffc13e_20261205.png?v=e6ffc13e",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "pl-956b3550da",
-          "name": "TDTT Bắc Ninh vs HL Hà Tĩnh | 18:00 05/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-956b3550da",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-956b3550da",
-                  "name": "TDTT Bắc Ninh vs HL Hà Tĩnh",
-                  "streams": [
-                    {
-                      "id": "st-956b3550da",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-22e43435f4",
-                          "name": "LÝ LẦY LỘI",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/4ecb1f6ab3e8443b931b4d0c23d2fb2e/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Vietnam National Champion League",
-            "team_a": "TDTT Bắc Ninh",
-            "team_b": "HL Hà Tĩnh",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/1l4rjnhz9yxm7vx/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/318q66h06dgqo9j/image/small",
-            "time": "18:00 05/12",
-            "blv": "LÝ LẦY LỘI",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/4wyrn4h6g25wq86_f982d49b_20261205.png?v=f982d49b",
             "width": 1600,
             "height": 1200
           }
@@ -7741,6 +7706,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-d304d0d7e2_259b9e6f_20261205.png?v=259b9e6f",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-75512570c0",
+          "name": "Baseth Mocaibat vs Mickey Krause | 17:00 05/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-75512570c0",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-75512570c0",
+                  "name": "Baseth Mocaibat vs Mickey Krause",
+                  "streams": [
+                    {
+                      "id": "st-75512570c0",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-75512570c0",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live10986/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗖𝗵𝗼𝗮́𝗻𝗴 𝗧𝗩 𝗕𝗲̂𝗻 𝗕𝗼̛̀ 𝗩𝘂̃ 𝗧𝗿𝘂̣",
+            "team_a": "Baseth Mocaibat",
+            "team_b": "Mickey Krause",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796465745137_Screenshot%202026-12-05%20171539.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796465771646_Screenshot%202026-12-05%20171605.png",
+            "time": "17:00 05/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1796464800,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-75512570c0_27117b71_20261205.png?v=27117b71",
             "width": 1600,
             "height": 1200
           }
