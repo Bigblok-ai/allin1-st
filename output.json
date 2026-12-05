@@ -959,7 +959,7 @@
     },
     {
       "id": "grp-bóng-đá",
-      "name": "⚽ Bóng Đá (12 LIVE)",
+      "name": "⚽ Bóng Đá (13 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -1916,8 +1916,8 @@
           }
         },
         {
-          "id": "gv-b9e1fb7096",
-          "name": "Rayo Vallecano vs Levante | 22:15 05/12",
+          "id": "gv-bbd73cf298",
+          "name": "Lille OSC vs Auxerre | 23:15 05/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -1931,23 +1931,23 @@
           ],
           "sources": [
             {
-              "id": "src-b9e1fb7096",
+              "id": "src-bbd73cf298",
               "name": "GiovangTV",
               "contents": [
                 {
-                  "id": "ct-b9e1fb7096",
-                  "name": "Rayo Vallecano vs Levante",
+                  "id": "ct-bbd73cf298",
+                  "name": "Lille OSC vs Auxerre",
                   "streams": [
                     {
-                      "id": "st-b9e1fb7096",
+                      "id": "st-bbd73cf298",
                       "name": "GV",
                       "stream_links": [
                         {
-                          "id": "lnk-c063529ee1",
-                          "name": "Mason",
+                          "id": "lnk-3d39a39d22",
+                          "name": "Bee",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796389382_hd/1796389382_hd@720p.m3u8",
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796195616_hd/1796195616_hd@720p.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -1966,23 +1966,40 @@
               ]
             },
             {
-              "id": "src-67b092a30c",
+              "id": "src-fed47a84c2",
               "name": "XoiChe TV",
               "contents": [
                 {
-                  "id": "ct-67b092a30c",
-                  "name": "Rayo Vallecano vs Levante",
+                  "id": "ct-fed47a84c2",
+                  "name": "Lille vs Auxerre",
                   "streams": [
                     {
-                      "id": "st-67b092a30c",
-                      "name": "PhaoHoa - BLV Khô Cá",
+                      "id": "st-fed47a84c2",
+                      "name": "PhaoHoa - BLV Khô Mật",
                       "stream_links": [
                         {
-                          "id": "lnk-c8987d572f",
-                          "name": "BLV Khô Cá",
+                          "id": "lnk-88fe1a05f9",
+                          "name": "BLV Khô Mật 1",
                           "type": "hls",
                           "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615",
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_b30ba5315c/index.m3u8?token=ZNaU8SPI--3-JASIZXv-JImAVGukJOEv6T9_GMWMfU0&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "lnk-d2d164212f",
+                          "name": "BLV Khô Mật 2",
+                          "type": "httpflv",
+                          "default": false,
+                          "url": "https://live.khoga.space/live/livehub13.flv",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -1999,51 +2016,16 @@
                   ]
                 }
               ]
-            },
-            {
-              "id": "src-5cfab1918c",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-5cfab1918c",
-                  "name": "Vallecano vs Levante",
-                  "streams": [
-                    {
-                      "id": "st-5cfab1918c",
-                      "name": "Phalang - LÝ LIỀU LĨNH",
-                      "stream_links": [
-                        {
-                          "id": "lnk-b4489642ef",
-                          "name": "LÝ LIỀU LĨNH",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/cc20c237231042a585eb64fdbe4b4199/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
             }
           ],
           "org_metadata": {
-            "league": "La Liga",
-            "team_a": "Rayo Vallecano",
-            "team_b": "Levante",
-            "logo_a": "https://images.keovip88.net/images/teams/rayo-vallecano.png",
-            "logo_b": "https://images.keovip88.net/images/teams/levante.png",
-            "time": "22:15 05/12",
-            "blv": "Mason",
+            "league": "Ligue 1",
+            "team_a": "Lille OSC",
+            "team_b": "Auxerre",
+            "logo_a": "https://images.keovip88.net/images/teams/lille.png",
+            "logo_b": "https://images.keovip88.net/images/teams/aj-auxerre.png",
+            "time": "23:15 05/12",
+            "blv": "Bee",
             "is_live": true,
             "cate_type": "football"
           },
@@ -2051,7 +2033,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b08c84e24d46db870e121b3_75df4d45_20261205.png?v=75df4d45",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b08c84f24d46db870e123be_485f61a8_20261205.png?v=485f61a8",
             "width": 1600,
             "height": 1200
           }
@@ -2124,75 +2106,6 @@
               ]
             },
             {
-              "id": "src-247cc4c380",
-              "name": "ChuoiChienTV",
-              "contents": [
-                {
-                  "id": "ct-247cc4c380",
-                  "name": "Monza vs Como",
-                  "streams": [
-                    {
-                      "id": "st-247cc4c380",
-                      "name": "CCport - Chuối Chao",
-                      "stream_links": [
-                        {
-                          "id": "lnk-e27b03ef2f",
-                          "name": "Chuối Chao HD1",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-e97f9e8cee",
-                          "name": "Chuối Chao HD2",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoichaohd/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-582600ada5",
-                          "name": "Chuối Chao FHD",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
               "id": "src-2fc82fc4e7",
               "name": "PhaLangTV",
               "contents": [
@@ -2248,6 +2161,116 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/93810_89f2f0ef_20261205.png?v=89f2f0ef",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "xc-67b092a30c",
+          "name": "Rayo Vallecano vs Levante | 22:15 05/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-67b092a30c",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-67b092a30c",
+                  "name": "Rayo Vallecano vs Levante",
+                  "streams": [
+                    {
+                      "id": "st-67b092a30c",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c8987d572f",
+                          "name": "BLV Khô Cá",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "src-5cfab1918c",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-5cfab1918c",
+                  "name": "Vallecano vs Levante",
+                  "streams": [
+                    {
+                      "id": "st-5cfab1918c",
+                      "name": "Phalang - LÝ LIỀU LĨNH",
+                      "stream_links": [
+                        {
+                          "id": "lnk-b4489642ef",
+                          "name": "LÝ LIỀU LĨNH",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/cc20c237231042a585eb64fdbe4b4199/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "La Liga",
+            "team_a": "Rayo Vallecano",
+            "team_b": "Levante",
+            "logo_a": "https://apiv3.apifootball.com/badges/7264_rayo-vallecano.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/7259_levante.jpg",
+            "time": "22:15",
+            "date": "05/12",
+            "blv": "BLV Khô Cá",
+            "is_live": true,
+            "cate_type": "football",
+            "status": "live",
+            "home_score": 1,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/94083_093f22d2_20261205.png?v=093f22d2",
             "width": 1600,
             "height": 1200
           }
@@ -2410,7 +2433,7 @@
         },
         {
           "id": "pl-a1a3f324fc",
-          "name": "Man Utd vs Coventry City | 22:00 05/12",
+          "name": "Man Utd vs Coventry City | 23:35 05/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -2465,8 +2488,8 @@
             "team_b": "Coventry City",
             "logo_a": "https://imgts.sportpulseapiz.com/football/team/l965mkyh98gr1ge/image/small",
             "logo_b": "https://imgts.sportpulseapiz.com/football/team/kdj2ryoh30zq1zp/image/small",
-            "time": "22:00 05/12",
-            "blv": "LÝ LA LÀNG, LÝ LẦY LỘI",
+            "time": "23:35 05/12",
+            "blv": "LÝ LA LÀNG",
             "is_live": true,
             "cate_type": "football"
           },
@@ -2475,129 +2498,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/ednm9whwl4e6ryo_bf195ff3_20261205.png?v=bf195ff3",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-bbd73cf298",
-          "name": "Lille OSC vs Auxerre | 23:15 05/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-bbd73cf298",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-bbd73cf298",
-                  "name": "Lille OSC vs Auxerre",
-                  "streams": [
-                    {
-                      "id": "st-bbd73cf298",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-3d39a39d22",
-                          "name": "Bee",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796195616_hd/1796195616_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "src-fed47a84c2",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-fed47a84c2",
-                  "name": "Lille vs Auxerre",
-                  "streams": [
-                    {
-                      "id": "st-fed47a84c2",
-                      "name": "PhaoHoa - BLV Khô Mật",
-                      "stream_links": [
-                        {
-                          "id": "lnk-88fe1a05f9",
-                          "name": "BLV Khô Mật 1",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_b30ba5315c/index.m3u8?token=ZNaU8SPI--3-JASIZXv-JImAVGukJOEv6T9_GMWMfU0&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-d2d164212f",
-                          "name": "BLV Khô Mật 2",
-                          "type": "httpflv",
-                          "default": false,
-                          "url": "https://live.khoga.space/live/livehub13.flv",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Ligue 1",
-            "team_a": "Lille OSC",
-            "team_b": "Auxerre",
-            "logo_a": "https://images.keovip88.net/images/teams/lille.png",
-            "logo_b": "https://images.keovip88.net/images/teams/aj-auxerre.png",
-            "time": "23:15 05/12",
-            "blv": "Bee",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b08c84f24d46db870e123be_485f61a8_20261205.png?v=485f61a8",
             "width": 1600,
             "height": 1200
           }
@@ -5207,6 +5107,289 @@
           }
         },
         {
+          "id": "gv-6b49a42f46",
+          "name": "Ninh Bình FC vs Công An Hà Nội | 18:00 06/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-6b49a42f46",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-6b49a42f46",
+                  "name": "Ninh Bình FC vs Công An Hà Nội",
+                  "streams": [
+                    {
+                      "id": "st-6b49a42f46",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-685345b2da",
+                          "name": "Súp",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://tntlrahk96liv.vcdn.cloud/1796486122_hd/1796486122_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "src-8646621b13",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-8646621b13",
+                  "name": "Phu Dong Ninh Binh vs Cong An Ha Noi",
+                  "streams": [
+                    {
+                      "id": "st-8646621b13",
+                      "name": "PhaoHoa - BLV Khô Cay",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e3b4108ed2",
+                          "name": "BLV Khô Cay",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "src-bb97494adc",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-bb97494adc",
+                  "name": "Ninh Bình vs Công An Hà Nội",
+                  "streams": [
+                    {
+                      "id": "st-bb97494adc",
+                      "name": "Phalang - LÝ LA LÀNG",
+                      "stream_links": [
+                        {
+                          "id": "lnk-7d9aa421a6",
+                          "name": "LÝ LA LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/281c914f5e344b7f9a51b6e6d4d240f4/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "V-League",
+            "team_a": "Ninh Bình FC",
+            "team_b": "Công An Hà Nội",
+            "logo_a": "https://images.keovip88.net/images/teams/ninh-binh-fc.png",
+            "logo_b": "https://images.keovip88.net/images/teams/cong-an-ha-noi.png",
+            "time": "18:00 06/12",
+            "blv": "Súp",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b0b6b2f24d46db870c6706d_6a9aee81_20261205.png?v=6a9aee81",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-98cb69dc4a",
+          "name": "Becamex Bình Dương vs Khánh Hòa | 18:00 06/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-98cb69dc4a",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-98cb69dc4a",
+                  "name": "Becamex Bình Dương vs Khánh Hòa",
+                  "streams": [
+                    {
+                      "id": "st-98cb69dc4a",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-8ec2d12227",
+                          "name": "Hấu",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://tntlrahk96liv.vcdn.cloud/1796486148_hd/1796486148_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Hạng Nhất Việt Nam",
+            "team_a": "Becamex Bình Dương",
+            "team_b": "Khánh Hòa",
+            "logo_a": "https://images.keovip88.net/images/teams/becamex-binh-duong.png",
+            "logo_b": "https://images.keovip88.net/images/teams/khatoco-khanh-hoa.png",
+            "time": "18:00 06/12",
+            "blv": "Hấu",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b0b6b2f24d46db870c670c8_f1950235_20261205.png?v=f1950235",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-02f49c01c8",
+          "name": "Genoa vs Torino | 18:30 06/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-02f49c01c8",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-02f49c01c8",
+                  "name": "Genoa vs Torino",
+                  "streams": [
+                    {
+                      "id": "st-02f49c01c8",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-99eff51f01",
+                          "name": "Bee",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://tntlrahk96liv.vcdn.cloud/1796486197_hd/1796486197_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Seria A",
+            "team_a": "Genoa",
+            "team_b": "Torino",
+            "logo_a": "https://images.keovip88.net/images/teams/genoa.png",
+            "logo_b": "https://images.keovip88.net/images/teams/torino.png",
+            "time": "18:30 06/12",
+            "blv": "Bee",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b0b6b2f24d46db870c670d4_44230e11_20261205.png?v=44230e11",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "xc-2af370a404",
           "name": "Frosinone vs Inter | 00:00 06/12",
           "type": "single",
@@ -5680,116 +5863,6 @@
           }
         },
         {
-          "id": "xc-8646621b13",
-          "name": "Phu Dong Ninh Binh vs Cong An Ha Noi | 18:00 06/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-8646621b13",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-8646621b13",
-                  "name": "Phu Dong Ninh Binh vs Cong An Ha Noi",
-                  "streams": [
-                    {
-                      "id": "st-8646621b13",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-e3b4108ed2",
-                          "name": "BLV Khô Cay",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "src-bb97494adc",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-bb97494adc",
-                  "name": "Ninh Bình vs Công An Hà Nội",
-                  "streams": [
-                    {
-                      "id": "st-bb97494adc",
-                      "name": "Phalang - LÝ LA LÀNG",
-                      "stream_links": [
-                        {
-                          "id": "lnk-7d9aa421a6",
-                          "name": "LÝ LA LÀNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/281c914f5e344b7f9a51b6e6d4d240f4/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "V.League 1",
-            "team_a": "Phu Dong Ninh Binh",
-            "team_b": "Cong An Ha Noi",
-            "logo_a": "https://apiv3.apifootball.com/badges/8051_ninh-binh.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/8045_cong-an-ha-ni.jpg",
-            "time": "18:00",
-            "date": "06/12",
-            "blv": "BLV Khô Cay",
-            "is_live": false,
-            "cate_type": "football",
-            "status": "scheduled",
-            "home_score": 0,
-            "away_score": 0
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/94819_fec50182_20261205.png?v=fec50182",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "xc-0a6e8b98a0",
           "name": "Shanghai Port vs Yunnan Yukun | 18:00 06/12",
           "type": "single",
@@ -5860,445 +5933,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/94824_4aef015a_20261205.png?v=4aef015a",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "xc-69e2124d55",
-          "name": "Lazio vs Atalanta | 21:00 06/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-69e2124d55",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-69e2124d55",
-                  "name": "Lazio vs Atalanta",
-                  "streams": [
-                    {
-                      "id": "st-69e2124d55",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-e3b4108ed2",
-                          "name": "BLV Khô Cay",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Serie A",
-            "team_a": "Lazio",
-            "team_b": "Atalanta",
-            "logo_a": "https://apiv3.apifootball.com/badges/93_lazio.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/85_atalanta.jpg",
-            "time": "21:00",
-            "date": "06/12",
-            "blv": "BLV Khô Cay",
-            "is_live": false,
-            "cate_type": "football",
-            "status": "scheduled",
-            "home_score": 0,
-            "away_score": 0
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/95168_1fb0c201_20261205.png?v=1fb0c201",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "xc-636a4f584b",
-          "name": "Everton vs Fulham | 21:00 06/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-636a4f584b",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-636a4f584b",
-                  "name": "Everton vs Fulham",
-                  "streams": [
-                    {
-                      "id": "st-636a4f584b",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-30546710d8",
-                          "name": "BLV Xôi Gấc 1",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_5e3f2549e4/index.m3u8?token=pCk_XLBJTDboKaC3LME17XPjU4pgaPXEOkc_CroCj0U&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-f6cba213a8",
-                          "name": "BLV Xôi Gấc 2",
-                          "type": "httpflv",
-                          "default": false,
-                          "url": "https://live.khoga.space/live/livehub11.flv",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "src-1eb8828739",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-1eb8828739",
-                  "name": "Everton vs Fulham",
-                  "streams": [
-                    {
-                      "id": "st-1eb8828739",
-                      "name": "Phalang - LÝ LONG",
-                      "stream_links": [
-                        {
-                          "id": "lnk-68922bd22d",
-                          "name": "LÝ LONG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/667e1aeaa0f144c5bd2b96ebddd0fb76/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Premier League",
-            "team_a": "Everton",
-            "team_b": "Fulham",
-            "logo_a": "https://apiv3.apifootball.com/badges/3073_everton.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/3085_fulham.jpg",
-            "time": "21:00",
-            "date": "06/12",
-            "blv": "BLV Xôi Gấc",
-            "is_live": false,
-            "cate_type": "football",
-            "status": "scheduled",
-            "home_score": 0,
-            "away_score": 0
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/95171_e863e292_20261205.png?v=e863e292",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "xc-756065e970",
-          "name": "Newcastle vs Sunderland | 21:00 06/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-756065e970",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-756065e970",
-                  "name": "Newcastle vs Sunderland",
-                  "streams": [
-                    {
-                      "id": "st-756065e970",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-88fe1a05f9",
-                          "name": "BLV Khô Mật 1",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_b30ba5315c/index.m3u8?token=ZNaU8SPI--3-JASIZXv-JImAVGukJOEv6T9_GMWMfU0&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-d2d164212f",
-                          "name": "BLV Khô Mật 2",
-                          "type": "httpflv",
-                          "default": false,
-                          "url": "https://live.khoga.space/live/livehub13.flv",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "src-9a6eaa197f",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-9a6eaa197f",
-                  "name": "Newcastle vs Sunderland",
-                  "streams": [
-                    {
-                      "id": "st-9a6eaa197f",
-                      "name": "Phalang - LÝ LẦY LỘI",
-                      "stream_links": [
-                        {
-                          "id": "lnk-66984c0470",
-                          "name": "LÝ LẦY LỘI",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/2becba35b385462e9da27d044cd4256d/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Premier League",
-            "team_a": "Newcastle",
-            "team_b": "Sunderland",
-            "logo_a": "https://apiv3.apifootball.com/badges/3100_newcastle-united.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/3111_sunderland.jpg",
-            "time": "21:00",
-            "date": "06/12",
-            "blv": "BLV Khô Mật",
-            "is_live": false,
-            "cate_type": "football",
-            "status": "scheduled",
-            "home_score": 0,
-            "away_score": 0
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/95172_17fab6db_20261205.png?v=17fab6db",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "xc-f66e0c71d3",
-          "name": "Schalke vs Dortmund | 21:30 06/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-f66e0c71d3",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-f66e0c71d3",
-                  "name": "Schalke vs Dortmund",
-                  "streams": [
-                    {
-                      "id": "st-f66e0c71d3",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-bf1530e1ae",
-                          "name": "BLV Tam Mao",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "src-9f682b5c8a",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-9f682b5c8a",
-                  "name": "Schalke 04 vs Dortmund",
-                  "streams": [
-                    {
-                      "id": "st-9f682b5c8a",
-                      "name": "Phalang - LÃM LÀNG",
-                      "stream_links": [
-                        {
-                          "id": "lnk-ddbfbd76a8",
-                          "name": "LÃM LÀNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/446b24a173674fa9928da0e6a951e68d/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Bundesliga",
-            "team_a": "Schalke",
-            "team_b": "Dortmund",
-            "logo_a": "https://apiv3.apifootball.com/badges/3931_schalke-04.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/92_borussia-dortmund.jpg",
-            "time": "21:30",
-            "date": "06/12",
-            "blv": "BLV Tam Mao",
-            "is_live": false,
-            "cate_type": "football",
-            "status": "scheduled",
-            "home_score": 0,
-            "away_score": 0
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/95207_f580f3b7_20261205.png?v=f580f3b7",
             "width": 1600,
             "height": 1200
           }
