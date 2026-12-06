@@ -959,7 +959,7 @@
     },
     {
       "id": "grp-bóng-đá",
-      "name": "⚽ Bóng Đá (4 LIVE)",
+      "name": "⚽ Bóng Đá (5 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -1256,10 +1256,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -1428,7 +1428,7 @@
             "logo_b": "https://images.keovip88.net/images/teams/melbourne-victory.png",
             "time": "13:00 06/12",
             "blv": "Trĩ",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -7503,7 +7503,7 @@
     },
     {
       "id": "grp-bóng-chuyền",
-      "name": "🏐 Bóng Chuyền (4 LIVE)",
+      "name": "🏐 Bóng Chuyền (5 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -7651,6 +7651,77 @@
           }
         },
         {
+          "id": "gv-038713b860",
+          "name": "Osaka Bluteon vs JTEKT | 13:05 06/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-038713b860",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-038713b860",
+                  "name": "Osaka Bluteon vs JTEKT",
+                  "streams": [
+                    {
+                      "id": "st-038713b860",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-9abf8cf619",
+                          "name": "Ngu",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://tntlrahk96liv.vcdn.cloud/1796399866_hd/1796399866_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Nhật Bản SV. League",
+            "team_a": "Osaka Bluteon",
+            "team_b": "JTEKT",
+            "logo_a": "https://static.flashscore.com/res/image/data/4Iy0qY9r-00cxMtCc.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/YJUzJYWg-E7DSrYY4.png",
+            "time": "13:05 06/12",
+            "blv": "Ngu",
+            "is_live": true,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/3r2w3w3xd3qp_acd1af44_20261206.png?v=acd1af44",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "pl-6e2949f306",
           "name": "Gunma Greenwings Women vs Hisamitsu Springs Women | 11:05 06/12",
           "type": "single",
@@ -7788,77 +7859,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/24c488d8983442c193c41e4293401acd_d1b7d7f5_20261206.png?v=d1b7d7f5",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-038713b860",
-          "name": "Osaka Bluteon vs JTEKT | 13:05 06/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-038713b860",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-038713b860",
-                  "name": "Osaka Bluteon vs JTEKT",
-                  "streams": [
-                    {
-                      "id": "st-038713b860",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-9abf8cf619",
-                          "name": "Ngu",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://tntlrahk96liv.vcdn.cloud/1796399866_hd/1796399866_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Nhật Bản SV. League",
-            "team_a": "Osaka Bluteon",
-            "team_b": "JTEKT",
-            "logo_a": "https://static.flashscore.com/res/image/data/4Iy0qY9r-00cxMtCc.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/YJUzJYWg-E7DSrYY4.png",
-            "time": "13:05 06/12",
-            "blv": "Ngu",
-            "is_live": false,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/3r2w3w3xd3qp_acd1af44_20261206.png?v=acd1af44",
             "width": 1600,
             "height": 1200
           }
