@@ -959,7 +959,7 @@
     },
     {
       "id": "grp-bóng-đá",
-      "name": "⚽ Bóng Đá (7 LIVE)",
+      "name": "⚽ Bóng Đá (8 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -1842,10 +1842,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -1927,7 +1927,7 @@
             "logo_b": "https://media.chuoichientv.net/media/uploads/20250623_130531_4e687848.png",
             "time": "00:45 09/12",
             "blv": "Chuối Chao",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -3866,6 +3866,41 @@
               ]
             },
             {
+              "id": "src-ffb6cf6296",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-ffb6cf6296",
+                  "name": "Tampines vs Ho Chi Minh",
+                  "streams": [
+                    {
+                      "id": "st-ffb6cf6296",
+                      "name": "PhaoHoa - BLV Khô Cóc",
+                      "stream_links": [
+                        {
+                          "id": "lnk-484b46424a",
+                          "name": "BLV Khô Cóc",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_22ba35ebaa/index.m3u8?token=rnGiAKd7Ef-B1Q39PpqAGJSIrNI8dj2Sz-3IRtLMfUs",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
               "id": "src-cd8804c000",
               "name": "PhaLangTV",
               "contents": [
@@ -4296,6 +4331,81 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96063_c9c23606_20261209.png?v=c9c23606",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "xc-1f6eca92c8",
+          "name": "Arsenal vs Real Madrid | 03:00 10/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-1f6eca92c8",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-1f6eca92c8",
+                  "name": "Arsenal vs Real Madrid",
+                  "streams": [
+                    {
+                      "id": "st-1f6eca92c8",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-484b46424a",
+                          "name": "BLV Khô Cóc",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_22ba35ebaa/index.m3u8?token=rnGiAKd7Ef-B1Q39PpqAGJSIrNI8dj2Sz-3IRtLMfUs",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "UEFA Champions League",
+            "team_a": "Arsenal",
+            "team_b": "Real Madrid",
+            "logo_a": "https://apiv3.apifootball.com/badges/141_arsenal-fc.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/76_real-madrid.jpg",
+            "time": "03:00",
+            "date": "10/12",
+            "blv": "BLV Khô Cóc",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96287_f091e7ee_20261209.png?v=f091e7ee",
             "width": 1600,
             "height": 1200
           }
