@@ -959,7 +959,7 @@
     },
     {
       "id": "grp-bóng-đá",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -1231,8 +1231,8 @@
           }
         },
         {
-          "id": "pl-da049d9dff",
-          "name": "Arema vs Java United F.C. | 15:30 09/12",
+          "id": "cc-f88ae13534",
+          "name": "Machida Zelvia vs Tokyo Verdy | 16:30 09/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -1242,77 +1242,6 @@
               "position": "top-left",
               "color": "#00000080",
               "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-da049d9dff",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-da049d9dff",
-                  "name": "Arema vs Java United F.C.",
-                  "streams": [
-                    {
-                      "id": "st-da049d9dff",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-a75b5901e5",
-                          "name": "LÝ LÈO",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/fa756de85bef4fdc86236f129b249360/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Indonesian Super League",
-            "team_a": "Arema",
-            "team_b": "Java United F.C.",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/jw2r09hlp2lrz84/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/k82rekh324grepz/image/small",
-            "time": "15:30 09/12",
-            "blv": "LÝ LÈO",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/y39mp1h62gyomoj_169f185d_20261209.png?v=169f185d",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "cc-f88ae13534",
-          "name": "Machida Zelvia vs Tokyo Verdy | 16:30 09/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
             }
           ],
           "sources": [
@@ -1394,7 +1323,7 @@
             "logo_b": "https://media.chuoichientv.net/media/uploads/20250623_132417_cf541a21.png",
             "time": "16:30 09/12",
             "blv": "Chuối Chao",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -1402,6 +1331,77 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1646413_37994af2_20261209.png?v=37994af2",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-da049d9dff",
+          "name": "Arema vs Java United F.C. | 15:30 09/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-da049d9dff",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-da049d9dff",
+                  "name": "Arema vs Java United F.C.",
+                  "streams": [
+                    {
+                      "id": "st-da049d9dff",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-a75b5901e5",
+                          "name": "LÝ LÈO",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/fa756de85bef4fdc86236f129b249360/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Indonesian Super League",
+            "team_a": "Arema",
+            "team_b": "Java United F.C.",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/jw2r09hlp2lrz84/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/k82rekh324grepz/image/small",
+            "time": "15:30 09/12",
+            "blv": "LÝ LÈO",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/y39mp1h62gyomoj_169f185d_20261209.png?v=169f185d",
             "width": 1600,
             "height": 1200
           }
@@ -6013,77 +6013,6 @@
           }
         },
         {
-          "id": "gv-cd82471843",
-          "name": "Zhejiang Golden Bulls vs Ningbo Rockets | 18:35 09/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-cd82471843",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-cd82471843",
-                  "name": "Zhejiang Golden Bulls vs Ningbo Rockets",
-                  "streams": [
-                    {
-                      "id": "st-cd82471843",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-4b6a15ebe2",
-                          "name": "Ben",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796618384_hd/1796618384_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Chinese Basketball Association",
-            "team_a": "Zhejiang Golden Bulls",
-            "team_b": "Ningbo Rockets",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/eaff06bd8c853345d0a2061a1ef15585.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/78539aa7b6e4518265799642461ab855.png",
-            "time": "18:35 09/12",
-            "blv": "Ben",
-            "is_live": false,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/25273478_4a9ce396_20261209.png?v=4a9ce396",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "gv-3ed4f3e086",
           "name": "Beijing Royal Fighters vs Fujian Xunxing Sturgeons | 18:35 09/12",
           "type": "single",
@@ -6738,7 +6667,7 @@
     },
     {
       "id": "grp-bóng-chuyền",
-      "name": "🏐 Bóng Chuyền",
+      "name": "🏐 Bóng Chuyền (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -6751,10 +6680,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -6802,7 +6731,7 @@
             "logo_b": "https://thumb.wikimedia.org/wikipedia/vi/thumb/1/12/Bi%E1%BB%83u_tr%C6%B0ng_c%E1%BB%A7a_TP_HCM.svg/250px-Bi%E1%BB%83u_tr%C6%B0ng_c%E1%BB%A7a_TP_HCM.svg.png",
             "time": "16:30 09/12",
             "blv": "LÃM LÀNG",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "bongchuyen"
           },
           "image": {
