@@ -959,7 +959,7 @@
     },
     {
       "id": "grp-bóng-đá",
-      "name": "⚽ Bóng Đá (6 LIVE)",
+      "name": "⚽ Bóng Đá (7 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -1394,7 +1394,7 @@
             "blv": "BLV Tam Mao",
             "is_live": true,
             "cate_type": "football",
-            "status": "half_time",
+            "status": "live",
             "home_score": 0,
             "away_score": 2
           },
@@ -1618,8 +1618,8 @@
           }
         },
         {
-          "id": "pl-5530a03047",
-          "name": "Kashima Antlers vs Cerezo Osaka | 17:00 09/12",
+          "id": "cc-7e1037d565",
+          "name": "Kuching FA vs Pusamania Borneo | 18:30 09/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -1629,77 +1629,6 @@
               "position": "top-left",
               "color": "#00000080",
               "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-5530a03047",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-5530a03047",
-                  "name": "Kashima Antlers vs Cerezo Osaka",
-                  "streams": [
-                    {
-                      "id": "st-5530a03047",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-806dea6962",
-                          "name": "LÝ LẠNH LÙNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/89b3c4d7a07f4310bbd73757086c1912/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Japanese Emperor's Cup",
-            "team_a": "Kashima Antlers",
-            "team_b": "Cerezo Osaka",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/j1l4rjnhp8nm7vx/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/d23xmvkhjdzqg8n/image/small",
-            "time": "17:00 09/12",
-            "blv": "LÝ LẠNH LÙNG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/jw2r09h5l4kvrz8_ea217415_20261209.png?v=ea217415",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "cc-7e1037d565",
-          "name": "Kuching FA vs Pusamania Borneo | 18:30 09/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
             }
           ],
           "sources": [
@@ -1781,7 +1710,7 @@
             "logo_b": "https://media.chuoichientv.net/media/uploads/20250623_134616_2456a9ca.png",
             "time": "18:30 09/12",
             "blv": "Chuối Tây",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -1789,6 +1718,77 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1551237_27552ee0_20261209.png?v=27552ee0",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-5530a03047",
+          "name": "Kashima Antlers vs Cerezo Osaka | 17:00 09/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-5530a03047",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-5530a03047",
+                  "name": "Kashima Antlers vs Cerezo Osaka",
+                  "streams": [
+                    {
+                      "id": "st-5530a03047",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-806dea6962",
+                          "name": "LÝ LẠNH LÙNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/89b3c4d7a07f4310bbd73757086c1912/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Japanese Emperor's Cup",
+            "team_a": "Kashima Antlers",
+            "team_b": "Cerezo Osaka",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/j1l4rjnhp8nm7vx/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/d23xmvkhjdzqg8n/image/small",
+            "time": "17:00 09/12",
+            "blv": "LÝ LẠNH LÙNG",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/jw2r09h5l4kvrz8_ea217415_20261209.png?v=ea217415",
             "width": 1600,
             "height": 1200
           }
@@ -5580,7 +5580,7 @@
     },
     {
       "id": "grp-bóng-rổ",
-      "name": "🏀 Bóng Rổ (1 LIVE)",
+      "name": "🏀 Bóng Rổ (6 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -5664,10 +5664,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -5715,7 +5715,7 @@
             "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/f68788874e0a17dd655083cb42b1d00b.png",
             "time": "18:35 09/12",
             "blv": "Mickey",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "basketball"
           },
           "image": {
@@ -5735,10 +5735,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -5786,7 +5786,7 @@
             "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/513a673e2abf3080d21b0dc4d0b0dad8.png",
             "time": "18:35 09/12",
             "blv": "Mason",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "basketball"
           },
           "image": {
@@ -5806,10 +5806,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -5857,7 +5857,7 @@
             "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/2b1276c6b68b581bd3023f5f11bb6f44.png",
             "time": "18:35 09/12",
             "blv": "Riko",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "basketball"
           },
           "image": {
@@ -5877,10 +5877,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -5928,7 +5928,7 @@
             "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/e3bbce6525ca22d736f744cd2e31ff59.png",
             "time": "18:35 09/12",
             "blv": "Chồn",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "basketball"
           },
           "image": {
@@ -5948,10 +5948,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -5999,7 +5999,7 @@
             "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/37b8668860b7f12aeb8a40fafaaa2e83.png",
             "time": "18:35 09/12",
             "blv": "Ngu",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "basketball"
           },
           "image": {
@@ -6157,83 +6157,11 @@
     },
     {
       "id": "grp-billiards",
-      "name": "🎱 Billiards (1 LIVE)",
+      "name": "🎱 Billiards",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "chtv-f31fe5e901",
-          "name": "Johanes vs Jefry Zen | Tào A Man",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-f31fe5e901",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-f31fe5e901",
-                  "name": "Johanes vs Jefry Zen",
-                  "streams": [
-                    {
-                      "id": "st-f31fe5e901",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-f31fe5e901",
-                          "name": "Tào A Man",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11108/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "top top",
-            "team_a": "Johanes",
-            "team_b": "Jefry Zen",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796811148885_Screenshot%202026-11-27%20215850.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796811150815_Screenshot%202026-11-27%20215836.png",
-            "time": "17:12 09/12",
-            "blv": "Tào A Man",
-            "is_live": true,
-            "time_sort": 1796811120,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-f31fe5e901_09797497_20261209.png?v=09797497",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "chtv-ae8d40f796",
           "name": "ĐiChây MaNát vs TiếnMinh RauMá | 20:00 09/12 | Lee Min Hoo",
