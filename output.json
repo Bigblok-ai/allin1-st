@@ -4910,7 +4910,7 @@
     },
     {
       "id": "grp-tennis",
-      "name": "🎾 Tennis",
+      "name": "🎾 Tennis (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -4923,10 +4923,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -4974,7 +4974,7 @@
             "logo_b": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjCAoyflfsjY_V5M9j1ZYsbxQpSQ0ATP8eFHIJq0J4nu_SDGRUanfjyHqI&s=10",
             "time": "20:00 09/12",
             "blv": "Ben",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "tennis"
           },
           "image": {
@@ -6086,11 +6086,82 @@
     },
     {
       "id": "grp-bóng-chuyền",
-      "name": "🏐 Bóng Chuyền (1 LIVE)",
+      "name": "🏐 Bóng Chuyền (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
+        {
+          "id": "gv-861a811d22",
+          "name": "Vakifbank Nữ vs Al Ahly Nữ | 20:00 09/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-861a811d22",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-861a811d22",
+                  "name": "Vakifbank Nữ vs Al Ahly Nữ",
+                  "streams": [
+                    {
+                      "id": "st-861a811d22",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-0eb4eef40a",
+                          "name": "Cận",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796798450_hd/1796798450_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Club World Championship Women",
+            "team_a": "Vakifbank Nữ",
+            "team_b": "Al Ahly Nữ",
+            "logo_a": "https://static.flashscore.com/res/image/data/YRICRqzB-A3UKTsyj.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/t6mMqfXg-WlsdGN3i.png",
+            "time": "20:00 09/12",
+            "blv": "Cận",
+            "is_live": true,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/39625iqn5olg_68e2b738_20261209.png?v=68e2b738",
+            "width": 1600,
+            "height": 1200
+          }
+        },
         {
           "id": "pl-8cf4497de4",
           "name": "Vakifbank Women vs Al Ahly Women | 20:00 09/12",
@@ -6158,77 +6229,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/224808fac8ab4937b883d32c4904abb8_33a3bb07_20261209.png?v=33a3bb07",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-861a811d22",
-          "name": "Vakifbank Nữ vs Al Ahly Nữ | 20:00 09/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-861a811d22",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-861a811d22",
-                  "name": "Vakifbank Nữ vs Al Ahly Nữ",
-                  "streams": [
-                    {
-                      "id": "st-861a811d22",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-0eb4eef40a",
-                          "name": "Cận",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796798450_hd/1796798450_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Club World Championship Women",
-            "team_a": "Vakifbank Nữ",
-            "team_b": "Al Ahly Nữ",
-            "logo_a": "https://static.flashscore.com/res/image/data/YRICRqzB-A3UKTsyj.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/t6mMqfXg-WlsdGN3i.png",
-            "time": "20:00 09/12",
-            "blv": "Cận",
-            "is_live": false,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/39625iqn5olg_68e2b738_20261209.png?v=68e2b738",
             "width": 1600,
             "height": 1200
           }
