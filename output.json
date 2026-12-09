@@ -959,7 +959,7 @@
     },
     {
       "id": "grp-bóng-đá",
-      "name": "⚽ Bóng Đá (5 LIVE)",
+      "name": "⚽ Bóng Đá (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -1113,7 +1113,7 @@
             "is_live": true,
             "cate_type": "football",
             "status": "live",
-            "home_score": 1,
+            "home_score": 0,
             "away_score": 0
           },
           "image": {
@@ -1336,8 +1336,8 @@
           }
         },
         {
-          "id": "cc-b1a3e539d7",
-          "name": "Kyoto Sanga vs Sanfrecce Hiroshima | 17:00 09/12",
+          "id": "pl-da049d9dff",
+          "name": "Arema vs Java United F.C. | 15:30 09/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -1347,6 +1347,77 @@
               "position": "top-left",
               "color": "#00000080",
               "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-da049d9dff",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-da049d9dff",
+                  "name": "Arema vs Java United F.C.",
+                  "streams": [
+                    {
+                      "id": "st-da049d9dff",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-a75b5901e5",
+                          "name": "LÝ LÈO",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/fa756de85bef4fdc86236f129b249360/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Indonesian Super League",
+            "team_a": "Arema",
+            "team_b": "Java United F.C.",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/jw2r09hlp2lrz84/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/k82rekh324grepz/image/small",
+            "time": "15:30 09/12",
+            "blv": "LÝ LÈO",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/y39mp1h62gyomoj_169f185d_20261209.png?v=169f185d",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "cc-b1a3e539d7",
+          "name": "Kyoto Sanga vs Sanfrecce Hiroshima | 17:00 09/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
             }
           ],
           "sources": [
@@ -1428,7 +1499,7 @@
             "logo_b": "https://media.chuoichientv.net/media/uploads/20250623_132408_a8809b85.png",
             "time": "17:00 09/12",
             "blv": "Chuối Lửa",
-            "is_live": true,
+            "is_live": false,
             "cate_type": "football"
           },
           "image": {
@@ -1436,77 +1507,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1646412_e9f1c76e_20261209.png?v=e9f1c76e",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "pl-da049d9dff",
-          "name": "Arema vs Java United F.C. | 15:30 09/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-da049d9dff",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-da049d9dff",
-                  "name": "Arema vs Java United F.C.",
-                  "streams": [
-                    {
-                      "id": "st-da049d9dff",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-a75b5901e5",
-                          "name": "LÝ LÈO",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/fa756de85bef4fdc86236f129b249360/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Indonesian Super League",
-            "team_a": "Arema",
-            "team_b": "Java United F.C.",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/jw2r09hlp2lrz84/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/k82rekh324grepz/image/small",
-            "time": "15:30 09/12",
-            "blv": "LÝ LÈO",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/y39mp1h62gyomoj_169f185d_20261209.png?v=169f185d",
             "width": 1600,
             "height": 1200
           }
@@ -5789,112 +5789,6 @@
             "width": 1600,
             "height": 1200
           }
-        },
-        {
-          "id": "gv-9043acdbe6",
-          "name": "HSBC BWF World Tour Finals 2026 vs Court 1 | 08:30 10/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-9043acdbe6",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-9043acdbe6",
-                  "name": "HSBC BWF World Tour Finals 2026 vs Court 1",
-                  "streams": [
-                    {
-                      "id": "st-9043acdbe6",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-742cf9412b",
-                          "name": "Sún",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796807888_hd/1796807888_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "src-02d240da62",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-02d240da62",
-                  "name": "HSBC BWF World Tour Finals 2026 vs Court 2",
-                  "streams": [
-                    {
-                      "id": "st-02d240da62",
-                      "name": "gv - Mickey",
-                      "stream_links": [
-                        {
-                          "id": "lnk-54571f43f3",
-                          "name": "Mickey",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://tntlrahk96liv.vcdn.cloud/1796807949_hd/1796807949_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "HSBC BWF World Tour Finals 2026",
-            "team_a": "HSBC BWF World Tour Finals 2026",
-            "team_b": "Court 1",
-            "logo_a": "https://ak-d.tripcdn.com/images/0102712000k23svt339FE.png",
-            "logo_b": "https://ak-d.tripcdn.com/images/0102712000k23svt339FE.png",
-            "time": "08:30 10/12",
-            "blv": "Sún",
-            "is_live": false,
-            "cate_type": "caulong"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/4fcjfpp6hfox_31359d78_20261209.png?v=31359d78",
-            "width": 1600,
-            "height": 1200
-          }
         }
       ]
     },
@@ -6548,7 +6442,7 @@
     },
     {
       "id": "grp-billiards",
-      "name": "🎱 Billiards (1 LIVE)",
+      "name": "🎱 Billiards (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -6621,6 +6515,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-f5513b08f7_41403b68_20261209.png?v=41403b68",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-27dbbf3029",
+          "name": "QUÂN CON vs ĐỐI | Lee Min Hoo",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-27dbbf3029",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-27dbbf3029",
+                  "name": "QUÂN CON vs ĐỐI",
+                  "streams": [
+                    {
+                      "id": "st-27dbbf3029",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-27dbbf3029",
+                          "name": "Lee Min Hoo",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11101/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "toptop",
+            "team_a": "QUÂN CON",
+            "team_b": "ĐỐI",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796791224407_Vi%E1%BB%87t%20Nam.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796791224063_Vi%E1%BB%87t%20Nam.png",
+            "time": "15:45 09/12",
+            "blv": "Lee Min Hoo",
+            "is_live": true,
+            "time_sort": 1796805900,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-27dbbf3029_4e860dbc_20261209.png?v=4e860dbc",
             "width": 1600,
             "height": 1200
           }
