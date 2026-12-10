@@ -1605,7 +1605,7 @@
             "cate_type": "football",
             "status": "live",
             "home_score": 0,
-            "away_score": 0
+            "away_score": 1
           },
           "image": {
             "padding": 1,
@@ -4949,11 +4949,82 @@
     },
     {
       "id": "grp-tennis",
-      "name": "🎾 Tennis",
+      "name": "🎾 Tennis (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
+        {
+          "id": "gv-5fed92de56",
+          "name": "ATP Next Gen Finals vs ATP Next Gen Finals | 20:00 10/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-5fed92de56",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-5fed92de56",
+                  "name": "ATP Next Gen Finals vs ATP Next Gen Finals",
+                  "streams": [
+                    {
+                      "id": "st-5fed92de56",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-cfb55c066a",
+                          "name": "Ben",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796878362_hd/1796878362_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "ATP Next Gen Finals ",
+            "team_a": "ATP Next Gen Finals",
+            "team_b": "ATP Next Gen Finals",
+            "logo_a": "https://static.flashscore.com/res/image/data/25m0ilmd-SC2UImxR.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/25m0ilmd-SC2UImxR.png",
+            "time": "20:00 10/12",
+            "blv": "Ben",
+            "is_live": true,
+            "cate_type": "tennis"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/4ceh9cr3aqw5_ca1a4e37_20261210.png?v=ca1a4e37",
+            "width": 1600,
+            "height": 1200
+          }
+        },
         {
           "id": "gv-2621f75940",
           "name": "Federico Cina vs Joel Shwaerzler | 01:30 11/12",
@@ -7111,7 +7182,7 @@
             "team_a": "Quân Đội",
             "team_b": "Công An Nhân Dân",
             "logo_a": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Logo_Q%C4%90NDVN.png/250px-Logo_Q%C4%90NDVN.png",
-            "logo_b": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/B%E1%BB%99_C%C3%B4ng_an_Vi%E1%BB%87t_Nam.png/330px-B%E1%BB%99_C%C3%B4ng_an_Vi%E1%BB%87t_Nam.png",
+            "logo_b": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/B%…t_Nam.png/330px-B%E1%BB%99_C%C3%B4ng_an_Vi%E1%BB%87t_Nam.png",
             "time": "16:30 11/12",
             "blv": "LÃM LÀNG",
             "is_live": false,
@@ -7121,7 +7192,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/45e0a0d512614b17b76c7fc2b09fc674_cba843b1_20261210.png?v=cba843b1",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/45e0a0d512614b17b76c7fc2b09fc674_5817f4db_20261210.png?v=5817f4db",
             "width": 1600,
             "height": 1200
           }
