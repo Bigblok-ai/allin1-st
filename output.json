@@ -959,238 +959,11 @@
     },
     {
       "id": "grp-bóng-đá",
-      "name": "⚽ Bóng Đá (8 LIVE)",
+      "name": "⚽ Bóng Đá (6 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-fa4ed05f4e",
-          "name": "Hải Phòng vs TDTT Bac Ninh | 18:00 12/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-fa4ed05f4e",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-fa4ed05f4e",
-                  "name": "Hải Phòng vs TDTT Bac Ninh",
-                  "streams": [
-                    {
-                      "id": "st-fa4ed05f4e",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-f6e39c31de",
-                          "name": "Mason",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796995023_hd/1796995023_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "src-a5dcba0277",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-a5dcba0277",
-                  "name": "Hai Phong vs Bac Ninh",
-                  "streams": [
-                    {
-                      "id": "st-a5dcba0277",
-                      "name": "PhaoHoa - BLV Xôi Gấc",
-                      "stream_links": [
-                        {
-                          "id": "lnk-30546710d8",
-                          "name": "BLV Xôi Gấc 1",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_5e3f2549e4/index.m3u8?token=pCk_XLBJTDboKaC3LME17XPjU4pgaPXEOkc_CroCj0U&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-f6cba213a8",
-                          "name": "BLV Xôi Gấc 2",
-                          "type": "httpflv",
-                          "default": false,
-                          "url": "https://live.khoga.space/live/livehub11.flv",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "src-b7424b6750",
-              "name": "ChuoiChienTV",
-              "contents": [
-                {
-                  "id": "ct-b7424b6750",
-                  "name": "Hai Phong vs Bắc Ninh",
-                  "streams": [
-                    {
-                      "id": "st-b7424b6750",
-                      "name": "CCport - Chuối Chao",
-                      "stream_links": [
-                        {
-                          "id": "lnk-e27b03ef2f",
-                          "name": "Chuối Chao HD1",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-e97f9e8cee",
-                          "name": "Chuối Chao HD2",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoichaohd/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-582600ada5",
-                          "name": "Chuối Chao FHD",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "src-70d72693a6",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-70d72693a6",
-                  "name": "XM Hải Phòng FC vs TDTT Bắc Ninh",
-                  "streams": [
-                    {
-                      "id": "st-70d72693a6",
-                      "name": "Phalang - LÝ LONG",
-                      "stream_links": [
-                        {
-                          "id": "lnk-9088fae044",
-                          "name": "LÝ LONG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/c40bc9b8fd6b407f8360b9e4021a1c81/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "V-League",
-            "team_a": "Hải Phòng",
-            "team_b": "TDTT Bac Ninh",
-            "logo_a": "https://images.keovip88.net/images/teams/hai-phong.png",
-            "logo_b": "https://images.keovip88.net/images/teams/tdtt-bac-ninh.PNG",
-            "time": "18:00 12/12",
-            "blv": "Mason",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b1202c124d46db870164005_0731e461_20261212.png?v=0731e461",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-0353cba0d9",
           "name": "Hồng Lĩnh Hà Tĩnh vs SHB Đà Nẵng | 18:00 12/12",
@@ -1327,77 +1100,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b1202c124d46db870164011_20441887_20261212.png?v=20441887",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-7c1801b5d1",
-          "name": "Đồng Nai FC vs Ninh Bình FC | 18:00 12/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-7c1801b5d1",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-7c1801b5d1",
-                  "name": "Đồng Nai FC vs Ninh Bình FC",
-                  "streams": [
-                    {
-                      "id": "st-7c1801b5d1",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-d1dd4a7bec",
-                          "name": "Hứa",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796995127_hd/1796995127_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "V-League",
-            "team_a": "Đồng Nai FC",
-            "team_b": "Ninh Bình FC",
-            "logo_a": "https://images.keovip88.net/images/teams/truong-tuoi-dong-nai.png",
-            "logo_b": "https://images.keovip88.net/images/teams/ninh-binh-fc.png",
-            "time": "18:00 12/12",
-            "blv": "Hứa",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b1202c124d46db870164016_68aac954_20261212.png?v=68aac954",
             "width": 1600,
             "height": 1200
           }
@@ -1615,8 +1317,8 @@
           }
         },
         {
-          "id": "pl-f486d1e75d",
-          "name": "Bình Phước vs Ninh Bình | 18:00 12/12",
+          "id": "xc-a5dcba0277",
+          "name": "Hai Phong vs Bac Ninh | 18:00 12/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -1630,27 +1332,44 @@
           ],
           "sources": [
             {
-              "id": "src-f486d1e75d",
-              "name": "PhaLangTV",
+              "id": "src-a5dcba0277",
+              "name": "XoiChe TV",
               "contents": [
                 {
-                  "id": "ct-f486d1e75d",
-                  "name": "Bình Phước vs Ninh Bình",
+                  "id": "ct-a5dcba0277",
+                  "name": "Hai Phong vs Bac Ninh",
                   "streams": [
                     {
-                      "id": "st-f486d1e75d",
-                      "name": "PL",
+                      "id": "st-a5dcba0277",
+                      "name": "XoiChe TV",
                       "stream_links": [
                         {
-                          "id": "lnk-2a6e52300d",
-                          "name": "LÝ LA LÀNG",
+                          "id": "lnk-30546710d8",
+                          "name": "BLV Xôi Gấc 1",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pull.digitalcdn.net/live/0b480100b73147d6ba3c3df6678c9082/index.m3u8",
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_5e3f2549e4/index.m3u8?token=pCk_XLBJTDboKaC3LME17XPjU4pgaPXEOkc_CroCj0U&expires=1852800615",
                           "request_headers": [
                             {
                               "key": "Referer",
-                              "value": "https://phalang.live/"
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "lnk-f6cba213a8",
+                          "name": "BLV Xôi Gấc 2",
+                          "type": "httpflv",
+                          "default": false,
+                          "url": "https://live.khoga.space/live/livehub11.flv",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
                             },
                             {
                               "key": "User-Agent",
@@ -1666,21 +1385,25 @@
             }
           ],
           "org_metadata": {
-            "league": "Vietnam National Champion League",
-            "team_a": "Bình Phước",
-            "team_b": "Ninh Bình",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/4wyrn4he7kjq86p/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/jw2r09hny0vrz84/image/small",
-            "time": "18:00 12/12",
-            "blv": "LÝ LA LÀNG",
+            "league": "V.League 1",
+            "team_a": "Hai Phong",
+            "team_b": "Bac Ninh",
+            "logo_a": "https://apiv3.apifootball.com/badges/8055_hi-phong.jpg",
+            "logo_b": "https://xoiche.live/media/teams/logos/1793294995035109175_73ac892c.png",
+            "time": "18:00",
+            "date": "12/12",
+            "blv": "BLV Xôi Gấc",
             "is_live": true,
-            "cate_type": "football"
+            "cate_type": "football",
+            "status": "live",
+            "home_score": 2,
+            "away_score": 1
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/6ypq3nhvxep2md7_fe4f03f3_20261212.png?v=fe4f03f3",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96967_a4831403_20261212.png?v=a4831403",
             "width": 1600,
             "height": 1200
           }
@@ -6483,155 +6206,11 @@
     },
     {
       "id": "grp-billiards",
-      "name": "🎱 Billiards (6 LIVE)",
+      "name": "🎱 Billiards (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "chtv-2ba0ec5d91",
-          "name": "Michael Feliciano vs Nguyễn Công Thành | GIÀNG A PHỌ",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-2ba0ec5d91",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-2ba0ec5d91",
-                  "name": "Michael Feliciano vs Nguyễn Công Thành",
-                  "streams": [
-                    {
-                      "id": "st-2ba0ec5d91",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-2ba0ec5d91",
-                          "name": "GIÀNG A PHỌ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11354/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "𝗗𝗔𝗩𝗜𝗗 𝗟𝗢𝗠𝗔𝗡 𝘅 𝟵𝟵 𝗕𝗶𝗹𝗹𝗶𝗮𝗿𝗱 𝘅 𝗖𝗛𝗢𝗔́𝗡𝗚 𝗕𝗜̣𝗣",
-            "team_a": "Michael Feliciano",
-            "team_b": "Nguyễn Công Thành",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797076021157_Screenshot%202026-11-24%20165734.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797076030079_Screenshot%202026-11-19%20180418.png",
-            "time": "18:00 12/12",
-            "blv": "GIÀNG A PHỌ",
-            "is_live": true,
-            "time_sort": 1797073200,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-2ba0ec5d91_ed13774d_20261212.png?v=ed13774d",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-eba620d28c",
-          "name": "Dương Quốc Hoàng vs Lường Đức Thiện | SÊ KÔÔ",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-eba620d28c",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-eba620d28c",
-                  "name": "Dương Quốc Hoàng vs Lường Đức Thiện",
-                  "streams": [
-                    {
-                      "id": "st-eba620d28c",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-eba620d28c",
-                          "name": "SÊ KÔÔ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11351/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "𝗗𝗔𝗩𝗜𝗗 𝗟𝗢𝗠𝗔𝗡 𝘅 𝟵𝟵 𝗕𝗶𝗹𝗹𝗶𝗮𝗿𝗱 𝘅 𝗖𝗛𝗢𝗔́𝗡𝗚 𝗕𝗜̣𝗣",
-            "team_a": "Dương Quốc Hoàng",
-            "team_b": "Lường Đức Thiện",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797076110280_Screenshot%202026-11-19%20180418.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797076110808_Screenshot%202026-11-19%20180418.png",
-            "time": "18:00 12/12",
-            "blv": "SÊ KÔÔ",
-            "is_live": true,
-            "time_sort": 1797073200,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-eba620d28c_2f522a2d_20261212.png?v=2f522a2d",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "chtv-38d98e4d85",
           "name": "Albert James Manas vs Tùng Hip | Xinh Yeu",
@@ -6777,78 +6356,6 @@
           }
         },
         {
-          "id": "chtv-00d75dde86",
-          "name": "Anthony Cortes Raga vs Đinh Chấn Kiệt | Bỉm Sữa",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-00d75dde86",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-00d75dde86",
-                  "name": "Anthony Cortes Raga vs Đinh Chấn Kiệt",
-                  "streams": [
-                    {
-                      "id": "st-00d75dde86",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-00d75dde86",
-                          "name": "Bỉm Sữa",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11355/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "𝗗𝗔𝗩𝗜𝗗 𝗟𝗢𝗠𝗔𝗡 𝘅 𝟵𝟵 𝗕𝗶𝗹𝗹𝗶𝗮𝗿𝗱 𝘅 𝗖𝗛𝗢𝗔́𝗡𝗚 𝗕𝗜̣𝗣",
-            "team_a": "Anthony Cortes Raga",
-            "team_b": "Đinh Chấn Kiệt",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797075983704_Screenshot%202026-11-24%20165734.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797076007795_Screenshot%202026-11-19%20180418.png",
-            "time": "18:00 12/12",
-            "blv": "Bỉm Sữa",
-            "is_live": true,
-            "time_sort": 1797073200,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-00d75dde86_055bdae3_20261212.png?v=055bdae3",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "chtv-0572e9083a",
           "name": "Jonas Ruga Magpantay vs Jeffrey Ignacioph | Tào A Man",
           "type": "single",
@@ -6916,6 +6423,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-0572e9083a_cbf3bac2_20261212.png?v=cbf3bac2",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-eba620d28c",
+          "name": "Dương Quốc Hoàng vs Lường Đức Thiện | SÊ KÔÔ",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-eba620d28c",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-eba620d28c",
+                  "name": "Dương Quốc Hoàng vs Lường Đức Thiện",
+                  "streams": [
+                    {
+                      "id": "st-eba620d28c",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-eba620d28c",
+                          "name": "SÊ KÔÔ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11351/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗗𝗔𝗩𝗜𝗗 𝗟𝗢𝗠𝗔𝗡 𝘅 𝟵𝟵 𝗕𝗶𝗹𝗹𝗶𝗮𝗿𝗱 𝘅 𝗖𝗛𝗢𝗔́𝗡𝗚 𝗕𝗜̣𝗣",
+            "team_a": "Dương Quốc Hoàng",
+            "team_b": "Lường Đức Thiện",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797076110280_Screenshot%202026-11-19%20180418.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797076110808_Screenshot%202026-11-19%20180418.png",
+            "time": "18:00 12/12",
+            "blv": "SÊ KÔÔ",
+            "is_live": true,
+            "time_sort": 1797073200,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-eba620d28c_2f522a2d_20261212.png?v=2f522a2d",
             "width": 1600,
             "height": 1200
           }
@@ -7281,78 +6860,6 @@
           }
         },
         {
-          "id": "chtv-e78ab6b335",
-          "name": "Malaga vs Barcelona | 00:30 13/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-e78ab6b335",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-e78ab6b335",
-                  "name": "Malaga vs Barcelona",
-                  "streams": [
-                    {
-                      "id": "st-e78ab6b335",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-e78ab6b335",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11339/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "bóng bánh",
-            "team_a": "Malaga",
-            "team_b": "Barcelona",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797068754495_Screenshot%202026-12-12%20164548.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797068769936_Screenshot%202026-12-02%20164056.png",
-            "time": "00:30 13/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1797096600,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-e78ab6b335_11098b73_20261212.png?v=11098b73",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "chtv-adeb18f496",
           "name": "Man City vs Chelsea | 00:30 13/12",
           "type": "single",
@@ -7420,6 +6927,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-adeb18f496_fdf4c3e0_20261212.png?v=fdf4c3e0",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-e78ab6b335",
+          "name": "Malaga vs Barcelona | 00:30 13/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-e78ab6b335",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-e78ab6b335",
+                  "name": "Malaga vs Barcelona",
+                  "streams": [
+                    {
+                      "id": "st-e78ab6b335",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e78ab6b335",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11339/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "bóng bánh",
+            "team_a": "Malaga",
+            "team_b": "Barcelona",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797068754495_Screenshot%202026-12-12%20164548.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797068769936_Screenshot%202026-12-02%20164056.png",
+            "time": "00:30 13/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1797096600,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-e78ab6b335_11098b73_20261212.png?v=11098b73",
             "width": 1600,
             "height": 1200
           }
