@@ -7789,6 +7789,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "chtv-e3c392bbfb",
+          "name": "Fulham vs Brentford | 22:00 12/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-e3c392bbfb",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-e3c392bbfb",
+                  "name": "Fulham vs Brentford",
+                  "streams": [
+                    {
+                      "id": "st-e3c392bbfb",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e3c392bbfb",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11331/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "bóng bánh",
+            "team_a": "Fulham",
+            "team_b": "Brentford",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797068092310_Screenshot%202026-12-03%20200414.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797068107422_Screenshot%202026-12-02%20163600.png",
+            "time": "22:00 12/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1797087600,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-e3c392bbfb_cc68018c_20261212.png?v=cc68018c",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
@@ -8025,7 +8097,7 @@
     },
     {
       "id": "grp-bóng-bàn",
-      "name": "🏓 Bóng Bàn",
+      "name": "🏓 Bóng Bàn (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -8038,10 +8110,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -8089,7 +8161,7 @@
             "logo_b": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGkOdnrfOyuajgeR8n04yU6qVgXL_t2DxrTjrrsarvX6qfavG6TXETUgY&s=10",
             "time": "17:00 12/12",
             "blv": "Bee",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "bongban"
           },
           "image": {
