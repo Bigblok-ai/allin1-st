@@ -959,11 +959,155 @@
     },
     {
       "id": "grp-bóng-đá",
-      "name": "⚽ Bóng Đá",
+      "name": "⚽ Bóng Đá (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
+        {
+          "id": "xc-9bb697859b",
+          "name": "Auckland FC vs Sydney FC | 11:00 12/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-9bb697859b",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-9bb697859b",
+                  "name": "Auckland FC vs Sydney FC",
+                  "streams": [
+                    {
+                      "id": "st-9bb697859b",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c8987d572f",
+                          "name": "BLV Khô Cá",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "src-49c1deae1f",
+              "name": "ChuoiChienTV",
+              "contents": [
+                {
+                  "id": "ct-49c1deae1f",
+                  "name": "Auckland vs Sydney",
+                  "streams": [
+                    {
+                      "id": "st-49c1deae1f",
+                      "name": "CCport - Chuối Kem",
+                      "stream_links": [
+                        {
+                          "id": "lnk-54fbd1fdde",
+                          "name": "Chuối Kem HD1",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://fhd-01.cctvsignal.xyz/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "lnk-fc824527c7",
+                          "name": "Chuối Kem HD2",
+                          "type": "hls",
+                          "default": false,
+                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoikemhd/playlist.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://fhd-01.cctvsignal.xyz/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "lnk-262f74ad58",
+                          "name": "Chuối Kem FHD",
+                          "type": "hls",
+                          "default": false,
+                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://fhd-01.cctvsignal.xyz/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "A-League Men",
+            "team_a": "Auckland FC",
+            "team_b": "Sydney FC",
+            "logo_a": "https://apiv3.apifootball.com/badges/36856_auckland.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/390_sydney.jpg",
+            "time": "11:00",
+            "date": "12/12",
+            "blv": "BLV Khô Cá",
+            "is_live": true,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96882_8be62ecf_20261212.png?v=8be62ecf",
+            "width": 1600,
+            "height": 1200
+          }
+        },
         {
           "id": "gv-7c084f7726",
           "name": "Cerezo Osaka vs FC Machida Zelvia | 12:00 12/12",
@@ -6257,150 +6401,6 @@
           }
         },
         {
-          "id": "xc-9bb697859b",
-          "name": "Auckland FC vs Sydney FC | 11:00 12/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-9bb697859b",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-9bb697859b",
-                  "name": "Auckland FC vs Sydney FC",
-                  "streams": [
-                    {
-                      "id": "st-9bb697859b",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-c8987d572f",
-                          "name": "BLV Khô Cá",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "src-49c1deae1f",
-              "name": "ChuoiChienTV",
-              "contents": [
-                {
-                  "id": "ct-49c1deae1f",
-                  "name": "Auckland vs Sydney",
-                  "streams": [
-                    {
-                      "id": "st-49c1deae1f",
-                      "name": "CCport - Chuối Kem",
-                      "stream_links": [
-                        {
-                          "id": "lnk-54fbd1fdde",
-                          "name": "Chuối Kem HD1",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-fc824527c7",
-                          "name": "Chuối Kem HD2",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoikemhd/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-262f74ad58",
-                          "name": "Chuối Kem FHD",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "A-League Men",
-            "team_a": "Auckland FC",
-            "team_b": "Sydney FC",
-            "logo_a": "https://apiv3.apifootball.com/badges/36856_auckland.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/390_sydney.jpg",
-            "time": "11:00",
-            "date": "12/12",
-            "blv": "BLV Khô Cá",
-            "is_live": false,
-            "cate_type": "football",
-            "status": "scheduled",
-            "home_score": 0,
-            "away_score": 0
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96882_8be62ecf_20261212.png?v=8be62ecf",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "xc-d69ba2d123",
           "name": "Sanfrecce Hiroshima vs Kashima Antlers | 12:00 13/12",
           "type": "single",
@@ -7151,99 +7151,11 @@
     },
     {
       "id": "grp-bóng-rổ",
-      "name": "🏀 Bóng Rổ (1 LIVE)",
+      "name": "🏀 Bóng Rổ",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-20803d47bb",
-          "name": "Boston Celtics vs San Antonio Spurs | 08:00 12/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-20803d47bb",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-20803d47bb",
-                  "name": "Boston Celtics vs San Antonio Spurs",
-                  "streams": [
-                    {
-                      "id": "st-20803d47bb",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-0e4ea66005",
-                          "name": "Vịt",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797007168_hd/1797007168_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-7da58b0354",
-                          "name": "Nem",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797007177_hd/1797007177_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "National Basketball Association",
-            "team_a": "Boston Celtics",
-            "team_b": "San Antonio Spurs",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/ef37e5c1c853e5b689b6791b00e8bc58.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/908efbb5ed053f61540cca47cc36e7ec.png",
-            "time": "08:00 12/12",
-            "blv": "Vịt, Nem",
-            "is_live": true,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/32288572_c11b50ce_20261212.png?v=c11b50ce",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-0bf5f67f6a",
           "name": "Changwon LG Sakers vs Ulsan Hyundai Mobis Phoebus | 12:00 12/12",
@@ -8035,8 +7947,8 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "chtv-679db3d39d",
-          "name": "Nguyễn Đăng Tuyên vs Lê Văn Ngọ | GIÀNG A PHỌ",
+          "id": "chtv-d72ef8f3f3",
+          "name": "Jaycee Garcia vs Lường Đức Thiện | Đại Kê",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -8050,23 +7962,23 @@
           ],
           "sources": [
             {
-              "id": "src-679db3d39d",
+              "id": "src-d72ef8f3f3",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-679db3d39d",
-                  "name": "Nguyễn Đăng Tuyên vs Lê Văn Ngọ",
+                  "id": "ct-d72ef8f3f3",
+                  "name": "Jaycee Garcia vs Lường Đức Thiện",
                   "streams": [
                     {
-                      "id": "st-679db3d39d",
+                      "id": "st-d72ef8f3f3",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-679db3d39d",
-                          "name": "GIÀNG A PHỌ",
+                          "id": "lnk-d72ef8f3f3",
+                          "name": "Đại Kê",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11280/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11273/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -8087,12 +7999,12 @@
           ],
           "org_metadata": {
             "league": "𝗗𝗔𝗩𝗜𝗗 𝗟𝗢𝗠𝗔𝗡 𝘅 𝟵𝟵 𝗕𝗶𝗹𝗹𝗶𝗮𝗿𝗱 𝘅 𝗖𝗛𝗢𝗔́𝗡𝗚 𝗕𝗜̣𝗣",
-            "team_a": "Nguyễn Đăng Tuyên",
-            "team_b": "Lê Văn Ngọ",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796869263738_TUY%C3%8AN%20CON.jpg",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796871017755_L%C3%8A%20V%C4%82N%20NG%E1%BB%8C.jpg",
+            "team_a": "Jaycee Garcia",
+            "team_b": "Lường Đức Thiện",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1796866766983_Jaycee%20Garcia.jpg",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1765606823664_NGUY%E1%BB%84N%20V%C4%82N%20%C4%90%C4%82NG.jpg",
             "time": "10:00 12/12",
-            "blv": "GIÀNG A PHỌ",
+            "blv": "Đại Kê",
             "is_live": true,
             "time_sort": 1797044400,
             "cate_type": "billiards"
@@ -8101,7 +8013,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-679db3d39d_dbc87082_20261212.png?v=dbc87082",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-d72ef8f3f3_946939b2_20261212.png?v=946939b2",
             "width": 1600,
             "height": 1200
           }
@@ -8323,8 +8235,8 @@
           }
         },
         {
-          "id": "chtv-d72ef8f3f3",
-          "name": "Jaycee Garcia vs Lường Đức Thiện | Đại Kê",
+          "id": "chtv-00794756f4",
+          "name": "Chang Chia-Hua vs Paolo Gallito | GIÀNG A PHỌ",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -8338,23 +8250,23 @@
           ],
           "sources": [
             {
-              "id": "src-d72ef8f3f3",
+              "id": "src-00794756f4",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-d72ef8f3f3",
-                  "name": "Jaycee Garcia vs Lường Đức Thiện",
+                  "id": "ct-00794756f4",
+                  "name": "Chang Chia-Hua vs Paolo Gallito",
                   "streams": [
                     {
-                      "id": "st-d72ef8f3f3",
+                      "id": "st-00794756f4",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-d72ef8f3f3",
-                          "name": "Đại Kê",
+                          "id": "lnk-00794756f4",
+                          "name": "GIÀNG A PHỌ",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11273/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11270/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -8375,12 +8287,12 @@
           ],
           "org_metadata": {
             "league": "𝗗𝗔𝗩𝗜𝗗 𝗟𝗢𝗠𝗔𝗡 𝘅 𝟵𝟵 𝗕𝗶𝗹𝗹𝗶𝗮𝗿𝗱 𝘅 𝗖𝗛𝗢𝗔́𝗡𝗚 𝗕𝗜̣𝗣",
-            "team_a": "Jaycee Garcia",
-            "team_b": "Lường Đức Thiện",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1796866766983_Jaycee%20Garcia.jpg",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1765606823664_NGUY%E1%BB%84N%20V%C4%82N%20%C4%90%C4%82NG.jpg",
+            "team_a": "Chang Chia-Hua",
+            "team_b": "Paolo Gallito",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1764454830667_Hui%20Jen%20Lin.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796873190015_Paolo%20Gallito.jpg",
             "time": "10:00 12/12",
-            "blv": "Đại Kê",
+            "blv": "GIÀNG A PHỌ",
             "is_live": true,
             "time_sort": 1797044400,
             "cate_type": "billiards"
@@ -8389,7 +8301,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-d72ef8f3f3_946939b2_20261212.png?v=946939b2",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-00794756f4_7f1c925a_20261212.png?v=7f1c925a",
             "width": 1600,
             "height": 1200
           }
