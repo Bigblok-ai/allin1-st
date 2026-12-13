@@ -6136,23 +6136,23 @@
     },
     {
       "id": "grp-billiards",
-      "name": "🎱 Billiards",
+      "name": "🎱 Billiards (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
         {
           "id": "chtv-d31da470b1",
-          "name": "Kristina Tkach vs Pia Filler | 00:13 14/12 | Kèn Kèn",
+          "name": "Kristina Tkach vs Pia Filler | Kèn Kèn",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -6200,7 +6200,7 @@
             "logo_b": "https://cdn-choangtv.com/img/logo/1797182005952_Screenshot%202026-11-27%20215850.png",
             "time": "00:13 14/12",
             "blv": "Kèn Kèn",
-            "is_live": false,
+            "is_live": true,
             "time_sort": 1797181980,
             "cate_type": "billiards"
           },
@@ -6361,82 +6361,11 @@
     },
     {
       "id": "grp-bóng-chuyền",
-      "name": "🏐 Bóng Chuyền (1 LIVE)",
+      "name": "🏐 Bóng Chuyền",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-0739e3c2c8",
-          "name": "Verona vs Padova | 22:00 13/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-0739e3c2c8",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-0739e3c2c8",
-                  "name": "Verona vs Padova",
-                  "streams": [
-                    {
-                      "id": "st-0739e3c2c8",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-4a6748b174",
-                          "name": "Ngu",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796996753_hd/1796996753_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Italy SuperLega",
-            "team_a": "Verona",
-            "team_b": "Padova",
-            "logo_a": "https://static.flashscore.com/res/image/data/4M9cIGh5-dnJZkoij.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/QRjZtVeM-0lwy4Ij1.png",
-            "time": "22:00 13/12",
-            "blv": "Ngu",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/pmlo37347lyt_b8d2bcd6_20261214.png?v=b8d2bcd6",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-14e32d748f",
           "name": "Eczacibasi Nữ vs Vakifbank Nữ | 06:00 14/12",
