@@ -959,11 +959,82 @@
     },
     {
       "id": "grp-bóng-đá",
-      "name": "⚽ Bóng Đá (1 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
+        {
+          "id": "gv-0058d9c3f4",
+          "name": "Yokohama F Marinos vs V-Varen Nagasaki | 11:00 13/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-0058d9c3f4",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-0058d9c3f4",
+                  "name": "Yokohama F Marinos vs V-Varen Nagasaki",
+                  "streams": [
+                    {
+                      "id": "st-0058d9c3f4",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-641e251b00",
+                          "name": "Trĩ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797096518_hd/1797096518_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG Nhật Bản",
+            "team_a": "Yokohama F Marinos",
+            "team_b": "V-Varen Nagasaki",
+            "logo_a": "https://images.keovip88.net/images/teams/yokohama-marinos.png",
+            "logo_b": "https://images.keovip88.net/images/teams/v-varen-nagasaki.png",
+            "time": "11:00 13/12",
+            "blv": "Trĩ",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b13543624d46db870017fe6_ff7686c6_20261213.png?v=ff7686c6",
+            "width": 1600,
+            "height": 1200
+          }
+        },
         {
           "id": "xc-66f5a39191",
           "name": "Vancouver Whitecaps vs St. Louis City | 09:00 13/12",
@@ -1035,77 +1106,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/97797_6de4f1f4_20261213.png?v=6de4f1f4",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-0058d9c3f4",
-          "name": "Yokohama F Marinos vs V-Varen Nagasaki | 11:00 13/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-0058d9c3f4",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-0058d9c3f4",
-                  "name": "Yokohama F Marinos vs V-Varen Nagasaki",
-                  "streams": [
-                    {
-                      "id": "st-0058d9c3f4",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-641e251b00",
-                          "name": "Trĩ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797096518_hd/1797096518_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Nhật Bản",
-            "team_a": "Yokohama F Marinos",
-            "team_b": "V-Varen Nagasaki",
-            "logo_a": "https://images.keovip88.net/images/teams/yokohama-marinos.png",
-            "logo_b": "https://images.keovip88.net/images/teams/v-varen-nagasaki.png",
-            "time": "11:00 13/12",
-            "blv": "Trĩ",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b13543624d46db870017fe6_ff7686c6_20261213.png?v=ff7686c6",
             "width": 1600,
             "height": 1200
           }
@@ -6605,7 +6605,7 @@
     },
     {
       "id": "grp-bóng-rổ",
-      "name": "🏀 Bóng Rổ (4 LIVE)",
+      "name": "🏀 Bóng Rổ (5 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -6902,10 +6902,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -6953,7 +6953,7 @@
             "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/7e24a7272efcfecc7b45fa8c86605bd0.png",
             "time": "11:00 13/12",
             "blv": "Riko",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "basketball"
           },
           "image": {
