@@ -959,7 +959,7 @@
     },
     {
       "id": "grp-bóng-đá",
-      "name": "⚽ Bóng Đá (8 LIVE)",
+      "name": "⚽ Bóng Đá (9 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -1719,6 +1719,146 @@
           }
         },
         {
+          "id": "gv-4314c1a4b8",
+          "name": "Atletico Madrid vs Valencia | 20:00 13/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-4314c1a4b8",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-4314c1a4b8",
+                  "name": "Atletico Madrid vs Valencia",
+                  "streams": [
+                    {
+                      "id": "st-4314c1a4b8",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-988d77cb44",
+                          "name": "Ben",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796995965_hd/1796995965_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "src-d318c66f26",
+              "name": "ChuoiChienTV",
+              "contents": [
+                {
+                  "id": "ct-d318c66f26",
+                  "name": "Atletico Madrid vs Valencia",
+                  "streams": [
+                    {
+                      "id": "st-d318c66f26",
+                      "name": "CCport - Chuối Nhỏ",
+                      "stream_links": [
+                        {
+                          "id": "lnk-96219b047b",
+                          "name": "Chuối Nhỏ HD1",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://fhd-01.cctvsignal.xyz/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "lnk-706932a60e",
+                          "name": "Chuối Nhỏ HD2",
+                          "type": "hls",
+                          "default": false,
+                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://fhd-01.cctvsignal.xyz/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "lnk-ceeb11f873",
+                          "name": "Chuối Nhỏ FHD",
+                          "type": "hls",
+                          "default": false,
+                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://fhd-01.cctvsignal.xyz/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "La Liga",
+            "team_a": "Atletico Madrid",
+            "team_b": "Valencia",
+            "logo_a": "https://images.keovip88.net/images/teams/atletico-madrid.png",
+            "logo_b": "https://images.keovip88.net/images/teams/valencia.png",
+            "time": "20:00 13/12",
+            "blv": "Ben",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b14a5a865527268f9e9a976_a7087ea5_20261213.png?v=a7087ea5",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "xc-d64da67860",
           "name": "WS Wanderers vs Wellington Phoenix | 15:00 13/12",
           "type": "single",
@@ -1970,146 +2110,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/x7lm7phj4v8em2w_11503b11_20261213.png?v=11503b11",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-4314c1a4b8",
-          "name": "Atletico Madrid vs Valencia | 20:00 13/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-4314c1a4b8",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-4314c1a4b8",
-                  "name": "Atletico Madrid vs Valencia",
-                  "streams": [
-                    {
-                      "id": "st-4314c1a4b8",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-988d77cb44",
-                          "name": "Ben",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796995965_hd/1796995965_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "src-d318c66f26",
-              "name": "ChuoiChienTV",
-              "contents": [
-                {
-                  "id": "ct-d318c66f26",
-                  "name": "Atletico Madrid vs Valencia",
-                  "streams": [
-                    {
-                      "id": "st-d318c66f26",
-                      "name": "CCport - Chuối Nhỏ",
-                      "stream_links": [
-                        {
-                          "id": "lnk-96219b047b",
-                          "name": "Chuối Nhỏ HD1",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-706932a60e",
-                          "name": "Chuối Nhỏ HD2",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-ceeb11f873",
-                          "name": "Chuối Nhỏ FHD",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "La Liga",
-            "team_a": "Atletico Madrid",
-            "team_b": "Valencia",
-            "logo_a": "https://images.keovip88.net/images/teams/atletico-madrid.png",
-            "logo_b": "https://images.keovip88.net/images/teams/valencia.png",
-            "time": "20:00 13/12",
-            "blv": "Ben",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b14a5a865527268f9e9a976_a7087ea5_20261213.png?v=a7087ea5",
             "width": 1600,
             "height": 1200
           }
@@ -7049,8 +7049,8 @@
           }
         },
         {
-          "id": "chtv-60281c830f",
-          "name": "Sunderland vs Nottingham Forest | 21:00 13/12",
+          "id": "chtv-30cfea7d88",
+          "name": "Brighton vs Everton | 21:00 13/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -7064,23 +7064,23 @@
           ],
           "sources": [
             {
-              "id": "src-60281c830f",
+              "id": "src-30cfea7d88",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-60281c830f",
-                  "name": "Sunderland vs Nottingham Forest",
+                  "id": "ct-30cfea7d88",
+                  "name": "Brighton vs Everton",
                   "streams": [
                     {
-                      "id": "st-60281c830f",
+                      "id": "st-30cfea7d88",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-60281c830f",
+                          "id": "lnk-30cfea7d88",
                           "name": "Stream",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11383/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11382/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -7101,10 +7101,10 @@
           ],
           "org_metadata": {
             "league": "bóng bánh",
-            "team_a": "Sunderland",
-            "team_b": "Nottingham Forest",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797156825613_Screenshot%202026-12-13%20171338.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797156862949_Screenshot%202026-12-13%20171417.png",
+            "team_a": "Brighton",
+            "team_b": "Everton",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797156762291_Screenshot%202026-12-12%20164351.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797156778257_Screenshot%202026-12-02%20163510.png",
             "time": "21:00 13/12",
             "blv": "",
             "is_live": false,
@@ -7115,7 +7115,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-60281c830f_7d23dfc4_20261213.png?v=7d23dfc4",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-30cfea7d88_fc4cc168_20261213.png?v=fc4cc168",
             "width": 1600,
             "height": 1200
           }
@@ -7265,8 +7265,8 @@
           }
         },
         {
-          "id": "chtv-30cfea7d88",
-          "name": "Brighton vs Everton | 21:00 13/12",
+          "id": "chtv-60281c830f",
+          "name": "Sunderland vs Nottingham Forest | 21:00 13/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -7280,23 +7280,23 @@
           ],
           "sources": [
             {
-              "id": "src-30cfea7d88",
+              "id": "src-60281c830f",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-30cfea7d88",
-                  "name": "Brighton vs Everton",
+                  "id": "ct-60281c830f",
+                  "name": "Sunderland vs Nottingham Forest",
                   "streams": [
                     {
-                      "id": "st-30cfea7d88",
+                      "id": "st-60281c830f",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-30cfea7d88",
+                          "id": "lnk-60281c830f",
                           "name": "Stream",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11382/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11383/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -7317,10 +7317,10 @@
           ],
           "org_metadata": {
             "league": "bóng bánh",
-            "team_a": "Brighton",
-            "team_b": "Everton",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797156762291_Screenshot%202026-12-12%20164351.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797156778257_Screenshot%202026-12-02%20163510.png",
+            "team_a": "Sunderland",
+            "team_b": "Nottingham Forest",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797156825613_Screenshot%202026-12-13%20171338.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797156862949_Screenshot%202026-12-13%20171417.png",
             "time": "21:00 13/12",
             "blv": "",
             "is_live": false,
@@ -7331,7 +7331,79 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-30cfea7d88_fc4cc168_20261213.png?v=fc4cc168",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-60281c830f_7d23dfc4_20261213.png?v=7d23dfc4",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-c249f026f2",
+          "name": "carlobiado vs johanchua | 21:00 13/12 | Đại Kê",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-c249f026f2",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-c249f026f2",
+                  "name": "carlobiado vs johanchua",
+                  "streams": [
+                    {
+                      "id": "st-c249f026f2",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c249f026f2",
+                          "name": "Đại Kê",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11390/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "phi bịp",
+            "team_a": "carlobiado",
+            "team_b": "johanchua",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797164719168_Screenshot%202026-12-13%20192513.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797164750106_Screenshot%202026-12-13%20192544.png",
+            "time": "21:00 13/12",
+            "blv": "Đại Kê",
+            "is_live": false,
+            "time_sort": 1797170400,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-c249f026f2_2d985f7d_20261213.png?v=2d985f7d",
             "width": 1600,
             "height": 1200
           }
