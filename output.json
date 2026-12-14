@@ -959,82 +959,11 @@
     },
     {
       "id": "grp-bóng-đá",
-      "name": "⚽ Bóng Đá (4 LIVE)",
+      "name": "⚽ Bóng Đá (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-11a7d8017f",
-          "name": "Al Kuwait vs Al Fahaheel | 21:20 14/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-11a7d8017f",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-11a7d8017f",
-                  "name": "Al Kuwait vs Al Fahaheel",
-                  "streams": [
-                    {
-                      "id": "st-11a7d8017f",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-a85b3bbca8",
-                          "name": "Tèo",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797227911_hd/1797227911_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Kuwait",
-            "team_a": "Al Kuwait",
-            "team_b": "Al Fahaheel",
-            "logo_a": "https://upload.wikimedia.org/wikipedia/en/4/4a/Kuwait_Sporting_Club_logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
-            "logo_b": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSy4ayl7JO4Yt7Yd2MnEzX8axM5ju9a8Zpk-_kH0aSjRA&s=10",
-            "time": "21:20 14/12",
-            "blv": "Tèo",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/b49rd4gtotwu_2153c5d1_20261214.png?v=2153c5d1",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "xc-a356023efe",
           "name": "Kerala Blasters vs Punjab | 21:00 14/12",
@@ -1386,6 +1315,77 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/vjxm8ghe1zodr6o_a3047420_20261214.png?v=a3047420",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-11a7d8017f",
+          "name": "Al Kuwait vs Al Fahaheel | 21:20 14/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-11a7d8017f",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-11a7d8017f",
+                  "name": "Al Kuwait vs Al Fahaheel",
+                  "streams": [
+                    {
+                      "id": "st-11a7d8017f",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-a85b3bbca8",
+                          "name": "Tèo",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797227911_hd/1797227911_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Kuwait",
+            "team_a": "Al Kuwait",
+            "team_b": "Al Fahaheel",
+            "logo_a": "https://upload.wikimedia.org/wikipedia/en/4/4a/Kuwait_Sporting_Club_logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+            "logo_b": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSy4ayl7JO4Yt7Yd2MnEzX8axM5ju9a8Zpk-_kH0aSjRA&s=10",
+            "time": "21:20 14/12",
+            "blv": "Tèo",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/b49rd4gtotwu_2153c5d1_20261214.png?v=2153c5d1",
             "width": 1600,
             "height": 1200
           }
@@ -6337,78 +6337,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-a3d5818d28_2835fd62_20261214.png?v=2835fd62",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-a00a18ae09",
-          "name": "Benfica vs SC Braga | 03:15 15/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-a00a18ae09",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-a00a18ae09",
-                  "name": "Benfica vs SC Braga",
-                  "streams": [
-                    {
-                      "id": "st-a00a18ae09",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-a00a18ae09",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11421/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "bóng bánh",
-            "team_a": "Benfica",
-            "team_b": "SC Braga",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797247916225_Screenshot%202026-12-14%20183144.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797247940106_Screenshot%202026-12-14%20183213.png",
-            "time": "03:15 15/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1797279300,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-a00a18ae09_e434ece2_20261214.png?v=e434ece2",
             "width": 1600,
             "height": 1200
           }
