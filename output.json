@@ -1440,22 +1440,39 @@
               ]
             },
             {
-              "id": "src-ddd7fa9ab6",
+              "id": "src-25078068e3",
               "name": "PhaLangTV",
               "contents": [
                 {
-                  "id": "ct-ddd7fa9ab6",
+                  "id": "ct-25078068e3",
                   "name": "Al Sadd vs Al-Rayyan SC",
                   "streams": [
                     {
-                      "id": "st-ddd7fa9ab6",
-                      "name": "Phalang - LÝ LÈO",
+                      "id": "st-25078068e3",
+                      "name": "Phalang - LÝ LÈO, LÝ LẠNH LÙNG",
                       "stream_links": [
+                        {
+                          "id": "lnk-85f8392243",
+                          "name": "LÝ LẠNH LÙNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/e39763480fe94e988094da1c6d3a44fe/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        },
                         {
                           "id": "lnk-53173dd6d3",
                           "name": "LÝ LÈO",
                           "type": "hls",
-                          "default": true,
+                          "default": false,
                           "url": "https://pull.digitalcdn.net/live/76c0e816233b437491a7d2cd0ef4625a/index.m3u8",
                           "request_headers": [
                             {
