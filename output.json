@@ -959,7 +959,7 @@
     },
     {
       "id": "grp-bóng-đá",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -1070,8 +1070,8 @@
           }
         },
         {
-          "id": "pl-466c5c6355",
-          "name": "Genoa (Y) vs Cagliari U20 | 18:00 15/12",
+          "id": "cc-cc7250892b",
+          "name": "Al Bukayriyah vs Jeddah Club | 19:20 15/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -1081,77 +1081,6 @@
               "position": "top-left",
               "color": "#00000080",
               "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-466c5c6355",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-466c5c6355",
-                  "name": "Genoa (Y) vs Cagliari U20",
-                  "streams": [
-                    {
-                      "id": "st-466c5c6355",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-c9607d5dd5",
-                          "name": "LÝ LẦY LỘI",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/c0d497f37a074d1c95ce8f099f3f1934/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Italian Campionato Primavera 1",
-            "team_a": "Genoa (Y)",
-            "team_b": "Cagliari U20",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/vjxm8ghgpd1r6od/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/x7lm7pho9y1m2wd/image/small",
-            "time": "18:00 15/12",
-            "blv": "LÝ LẦY LỘI",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/n54qllhn6319qvy_57b38368_20261215.png?v=57b38368",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "cc-cc7250892b",
-          "name": "Al Bukayriyah vs Jeddah Club | 19:20 15/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
             }
           ],
           "sources": [
@@ -1233,7 +1162,7 @@
             "logo_b": "https://media.chuoichientv.net/media/uploads/20250623_134010_3974743e.png",
             "time": "19:20 15/12",
             "blv": "Chuối Lửa",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -1241,6 +1170,77 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1604094_77fd53e1_20261215.png?v=77fd53e1",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-466c5c6355",
+          "name": "Genoa (Y) vs Cagliari U20 | 18:00 15/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-466c5c6355",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-466c5c6355",
+                  "name": "Genoa (Y) vs Cagliari U20",
+                  "streams": [
+                    {
+                      "id": "st-466c5c6355",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c9607d5dd5",
+                          "name": "LÝ LẦY LỘI",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/c0d497f37a074d1c95ce8f099f3f1934/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Italian Campionato Primavera 1",
+            "team_a": "Genoa (Y)",
+            "team_b": "Cagliari U20",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/vjxm8ghgpd1r6od/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/x7lm7pho9y1m2wd/image/small",
+            "time": "18:00 15/12",
+            "blv": "LÝ LẦY LỘI",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/n54qllhn6319qvy_57b38368_20261215.png?v=57b38368",
             "width": 1600,
             "height": 1200
           }
@@ -5301,78 +5301,6 @@
           }
         },
         {
-          "id": "chtv-9fad8c9d93",
-          "name": "LÊ SỸ GIÁP vs BÙI MINH ĐỨC | Tào A Man",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-9fad8c9d93",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-9fad8c9d93",
-                  "name": "LÊ SỸ GIÁP vs BÙI MINH ĐỨC",
-                  "streams": [
-                    {
-                      "id": "st-9fad8c9d93",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-9fad8c9d93",
-                          "name": "Tào A Man",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11499/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Giải VĐ các CLB Billiards & Snooker Quốc gia 2026 - Cúp VTV10",
-            "team_a": "LÊ SỸ GIÁP",
-            "team_b": "BÙI MINH ĐỨC",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797332572157_Screenshot%202026-11-19%20180418.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797332574285_Screenshot%202026-11-19%20180418.png",
-            "time": "18:02 15/12",
-            "blv": "Tào A Man",
-            "is_live": true,
-            "time_sort": 1797332520,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-9fad8c9d93_27eff9df_20261215.png?v=27eff9df",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "chtv-ca4d5a2761",
           "name": "N. TIẾN TÙNG vs T. TRỌNG TÙNG | Thập Cẩm",
           "type": "single",
@@ -5445,38 +5373,38 @@
           }
         },
         {
-          "id": "chtv-99903808b5",
-          "name": "Naoyuki Oi vs Daniel Macioł | 22:00 15/12",
+          "id": "chtv-5f9dfd24ee",
+          "name": "Tsai Pei-Chun vs Qu Shuchang | BÚN CHÓ",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
             {
-              "id": "src-99903808b5",
+              "id": "src-5f9dfd24ee",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-99903808b5",
-                  "name": "Naoyuki Oi vs Daniel Macioł",
+                  "id": "ct-5f9dfd24ee",
+                  "name": "Tsai Pei-Chun vs Qu Shuchang",
                   "streams": [
                     {
-                      "id": "st-99903808b5",
+                      "id": "st-5f9dfd24ee",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-99903808b5",
-                          "name": "Stream",
+                          "id": "lnk-5f9dfd24ee",
+                          "name": "BÚN CHÓ",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11465/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11503/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -5496,94 +5424,22 @@
             }
           ],
           "org_metadata": {
-            "league": "𝗠𝗘𝗡'𝗦 𝗣𝗕𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗛𝗢𝗔𝗡𝗚 𝗕𝗜̣𝗣",
-            "team_a": "Naoyuki Oi",
-            "team_b": "Daniel Macioł",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1795529975949_Screenshot%202026-11-24%20211929.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1765611978751_D.MACIOL.jpg",
-            "time": "22:00 15/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1797346800,
+            "league": "china",
+            "team_a": "Tsai Pei-Chun",
+            "team_b": "Qu Shuchang",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797335842632_Screenshot%202026-11-24%20165812.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797335845082_Screenshot%202026-11-24%20165812.png",
+            "time": "18:57 15/12",
+            "blv": "BÚN CHÓ",
+            "is_live": true,
+            "time_sort": 1797335820,
             "cate_type": "billiards"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-99903808b5_43a3a51d_20261215.png?v=43a3a51d",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-347347d7ac",
-          "name": "Joshua Filler vs Eklent Kaçi | 22:00 15/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-347347d7ac",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-347347d7ac",
-                  "name": "Joshua Filler vs Eklent Kaçi",
-                  "streams": [
-                    {
-                      "id": "st-347347d7ac",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-347347d7ac",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11459/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "𝗠𝗘𝗡'𝗦 𝗣𝗕𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗛𝗢𝗔𝗡𝗚 𝗕𝗜̣𝗣",
-            "team_a": "Joshua Filler",
-            "team_b": "Eklent Kaçi",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1773531973200_Joshua%20Filler.jpg",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1796662146236_Eklent%20Kaci.jpg",
-            "time": "22:00 15/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1797346800,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-347347d7ac_72379fe4_20261215.png?v=72379fe4",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-5f9dfd24ee_04c78c52_20261215.png?v=04c78c52",
             "width": 1600,
             "height": 1200
           }
@@ -5728,6 +5584,150 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-e81853396c_2b95bef1_20261215.png?v=2b95bef1",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-347347d7ac",
+          "name": "Joshua Filler vs Eklent Kaçi | 22:00 15/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-347347d7ac",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-347347d7ac",
+                  "name": "Joshua Filler vs Eklent Kaçi",
+                  "streams": [
+                    {
+                      "id": "st-347347d7ac",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-347347d7ac",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11459/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗠𝗘𝗡'𝗦 𝗣𝗕𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗛𝗢𝗔𝗡𝗚 𝗕𝗜̣𝗣",
+            "team_a": "Joshua Filler",
+            "team_b": "Eklent Kaçi",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1773531973200_Joshua%20Filler.jpg",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1796662146236_Eklent%20Kaci.jpg",
+            "time": "22:00 15/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1797346800,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-347347d7ac_72379fe4_20261215.png?v=72379fe4",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-99903808b5",
+          "name": "Naoyuki Oi vs Daniel Macioł | 22:00 15/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-99903808b5",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-99903808b5",
+                  "name": "Naoyuki Oi vs Daniel Macioł",
+                  "streams": [
+                    {
+                      "id": "st-99903808b5",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-99903808b5",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11465/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "𝗠𝗘𝗡'𝗦 𝗣𝗕𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗛𝗢𝗔𝗡𝗚 𝗕𝗜̣𝗣",
+            "team_a": "Naoyuki Oi",
+            "team_b": "Daniel Macioł",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1795529975949_Screenshot%202026-11-24%20211929.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1765611978751_D.MACIOL.jpg",
+            "time": "22:00 15/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1797346800,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-99903808b5_43a3a51d_20261215.png?v=43a3a51d",
             "width": 1600,
             "height": 1200
           }
@@ -6024,82 +6024,11 @@
     },
     {
       "id": "grp-bóng-chuyền",
-      "name": "🏐 Bóng Chuyền (2 LIVE)",
+      "name": "🏐 Bóng Chuyền (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-6d1b279f5d",
-          "name": "Expressway Co Nữ vs Hyundai E&C Hillstate Nữ | 17:00 15/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-6d1b279f5d",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-6d1b279f5d",
-                  "name": "Expressway Co Nữ vs Hyundai E&C Hillstate Nữ",
-                  "streams": [
-                    {
-                      "id": "st-6d1b279f5d",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-3342319aa0",
-                          "name": "Nem",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797230340_hd/1797230340_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Hàn Quốc Volleyball League Nữ",
-            "team_a": "Expressway Co Nữ",
-            "team_b": "Hyundai E&C Hillstate Nữ",
-            "logo_a": "https://upload.wikimedia.org/wikipedia/en/6/6a/Gyeongbuk_Gimcheon_Hi-pass.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/MkA1GJXg-YJMxkMx4.png",
-            "time": "17:00 15/12",
-            "blv": "Nem",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/gnmsou1p43p5_d5f5a412_20261215.png?v=d5f5a412",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-835e244daa",
           "name": "Expressway Co Women vs Hyundai E&C Hillstate Women | 17:00 15/12",
