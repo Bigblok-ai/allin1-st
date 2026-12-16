@@ -5630,11 +5630,82 @@
     },
     {
       "id": "grp-bóng-rổ",
-      "name": "🏀 Bóng Rổ",
+      "name": "🏀 Bóng Rổ (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
+        {
+          "id": "gv-952a3f23ce",
+          "name": "Portland Trail Blazers vs Denver Nuggets | 11:00 16/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-952a3f23ce",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-952a3f23ce",
+                  "name": "Portland Trail Blazers vs Denver Nuggets",
+                  "streams": [
+                    {
+                      "id": "st-952a3f23ce",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-765aaa6af1",
+                          "name": "Vịt",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797181452_hd/1797181452_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "National Basketball Association",
+            "team_a": "Portland Trail Blazers",
+            "team_b": "Denver Nuggets",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/ea86671a348a3277fa075840258d8bc7.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/36f49ea85609f6b7b32d9fbcba105c2d.png",
+            "time": "11:00 16/12",
+            "blv": "Vịt",
+            "is_live": true,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/24209274_0e00567b_20261216.png?v=0e00567b",
+            "width": 1600,
+            "height": 1200
+          }
+        },
         {
           "id": "gv-7367a7f033",
           "name": "Jeonju KCC Egis vs Anyang Jung Kwan Jang Red Boosters | 17:00 16/12",
@@ -6349,7 +6420,7 @@
     },
     {
       "id": "grp-billiards",
-      "name": "🎱 Billiards (5 LIVE)",
+      "name": "🎱 Billiards (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -6571,8 +6642,8 @@
           }
         },
         {
-          "id": "chtv-5a4ef07e65",
-          "name": "P. N. GIA MINH vs N. VĂN MẠNH | Bỉm Sữa",
+          "id": "chtv-295bba06a8",
+          "name": "N. HOÀNG TUẤN vs N. HUY TÔN | Bỉm Sữa",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -6586,23 +6657,23 @@
           ],
           "sources": [
             {
-              "id": "src-5a4ef07e65",
+              "id": "src-295bba06a8",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-5a4ef07e65",
-                  "name": "P. N. GIA MINH vs N. VĂN MẠNH",
+                  "id": "ct-295bba06a8",
+                  "name": "N. HOÀNG TUẤN vs N. HUY TÔN",
                   "streams": [
                     {
-                      "id": "st-5a4ef07e65",
+                      "id": "st-295bba06a8",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-5a4ef07e65",
+                          "id": "lnk-295bba06a8",
                           "name": "Bỉm Sữa",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11531/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11529/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -6623,93 +6694,21 @@
           ],
           "org_metadata": {
             "league": "Giải VĐ các CLB Billiards & Snooker Quốc gia 2026 - Cúp VTV10",
-            "team_a": "P. N. GIA MINH",
-            "team_b": "N. VĂN MẠNH",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797403949421_Vi%E1%BB%87t%20Nam.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797403948714_Vi%E1%BB%87t%20Nam.png",
-            "time": "13:50 16/12",
+            "team_a": "N. HOÀNG TUẤN",
+            "team_b": "N. HUY TÔN",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797402405668_Vi%E1%BB%87t%20Nam.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797402405514_Vi%E1%BB%87t%20Nam.png",
+            "time": "13:20 16/12",
             "blv": "Bỉm Sữa",
             "is_live": true,
-            "time_sort": 1797403800,
+            "time_sort": 1797402000,
             "cate_type": "billiards"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-5a4ef07e65_f635c0db_20261216.png?v=f635c0db",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-1f66a9e93d",
-          "name": "bảo khanh vs tạ văn linh | Lee Min Hoo",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-1f66a9e93d",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-1f66a9e93d",
-                  "name": "bảo khanh vs tạ văn linh",
-                  "streams": [
-                    {
-                      "id": "st-1f66a9e93d",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-1f66a9e93d",
-                          "name": "Lee Min Hoo",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11530/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Giải VĐ các CLB Billiards & Snooker Quốc gia 2026 - Cúp VTV10",
-            "team_a": "bảo khanh",
-            "team_b": "tạ văn linh",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1797403841060_Vi%E1%BB%87t%20Nam.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1797403840899_Vi%E1%BB%87t%20Nam.png",
-            "time": "13:50 16/12",
-            "blv": "Lee Min Hoo",
-            "is_live": true,
-            "time_sort": 1797403800,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-1f66a9e93d_30d04702_20261216.png?v=30d04702",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-295bba06a8_7f3916f7_20261216.png?v=7f3916f7",
             "width": 1600,
             "height": 1200
           }
@@ -6861,77 +6860,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/3435ae6d870f41d29d121d62f047f3c7_cae8622c_20261216.png?v=cae8622c",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-243cb70e75",
-          "name": "Volei renata vs Sijian | 22:00 16/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-243cb70e75",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-243cb70e75",
-                  "name": "Volei renata vs Sijian",
-                  "streams": [
-                    {
-                      "id": "st-243cb70e75",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-37499348be",
-                          "name": "Điếc",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797403874_hd/1797403874_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Club Wc Championship ",
-            "team_a": "Volei renata",
-            "team_b": "Sijian",
-            "logo_a": "https://volleybox.net/media/upload/teams/big_1728929404k5GVG.png",
-            "logo_b": "",
-            "time": "22:00 16/12",
-            "blv": "Điếc",
-            "is_live": false,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/shtgfj47cqn4_5168a253_20261216.png?v=5168a253",
             "width": 1600,
             "height": 1200
           }
