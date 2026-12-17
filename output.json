@@ -959,7 +959,7 @@
     },
     {
       "id": "grp-bóng-đá",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -1479,10 +1479,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -1564,7 +1564,7 @@
             "logo_b": "https://media.chuoichientv.net/media/20251115_052450_f66944c8.png",
             "time": "16:35 17/12",
             "blv": "Chuối Kem",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -7466,11 +7466,82 @@
     },
     {
       "id": "grp-bóng-chuyền",
-      "name": "🏐 Bóng Chuyền (2 LIVE)",
+      "name": "🏐 Bóng Chuyền (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
+        {
+          "id": "gv-c2aa739f23",
+          "name": "Gunma Greenwings Nữ vs Himeji Victorina Nữ | 16:35 17/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-c2aa739f23",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-c2aa739f23",
+                  "name": "Gunma Greenwings Nữ vs Himeji Victorina Nữ",
+                  "streams": [
+                    {
+                      "id": "st-c2aa739f23",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-354be4eb5a",
+                          "name": "Bee",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797441081_hd/1797441081_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Nhật Bản SV. League",
+            "team_a": "Gunma Greenwings Nữ",
+            "team_b": "Himeji Victorina Nữ",
+            "logo_a": "https://static.flashscore.com/res/image/data/OQvoiZCr-KMZ7hG6b.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/v7KEiRDa-p6Y6ziZC.png",
+            "time": "16:35 17/12",
+            "blv": "Bee",
+            "is_live": true,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/ab13hd4l9lil_27b25417_20261217.png?v=27b25417",
+            "width": 1600,
+            "height": 1200
+          }
+        },
         {
           "id": "pl-1beb789ea5",
           "name": "Gunma Greenwings Women vs Himeji Victorina Women | 16:30 17/12",
@@ -7609,77 +7680,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/28ceb0677569459b889ed6d505bcb08b_969051d0_20261217.png?v=969051d0",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-c2aa739f23",
-          "name": "Gunma Greenwings Nữ vs Himeji Victorina Nữ | 16:35 17/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-c2aa739f23",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-c2aa739f23",
-                  "name": "Gunma Greenwings Nữ vs Himeji Victorina Nữ",
-                  "streams": [
-                    {
-                      "id": "st-c2aa739f23",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-354be4eb5a",
-                          "name": "Bee",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797441081_hd/1797441081_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Nhật Bản SV. League",
-            "team_a": "Gunma Greenwings Nữ",
-            "team_b": "Himeji Victorina Nữ",
-            "logo_a": "https://static.flashscore.com/res/image/data/OQvoiZCr-KMZ7hG6b.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/v7KEiRDa-p6Y6ziZC.png",
-            "time": "16:35 17/12",
-            "blv": "Bee",
-            "is_live": false,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/ab13hd4l9lil_27b25417_20261217.png?v=27b25417",
             "width": 1600,
             "height": 1200
           }
