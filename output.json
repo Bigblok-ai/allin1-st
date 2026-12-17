@@ -959,11 +959,186 @@
     },
     {
       "id": "grp-bóng-đá",
-      "name": "⚽ Bóng Đá (6 LIVE)",
+      "name": "⚽ Bóng Đá (5 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
+        {
+          "id": "gv-9f174438d8",
+          "name": "Persib Bandung vs Johor Darul Takzim | 19:00 17/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-9f174438d8",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-9f174438d8",
+                  "name": "Persib Bandung vs Johor Darul Takzim",
+                  "streams": [
+                    {
+                      "id": "st-9f174438d8",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-688a048a4a",
+                          "name": "Ngọng",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797505704_hd/1797505704_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "src-439226d611",
+              "name": "ChuoiChienTV",
+              "contents": [
+                {
+                  "id": "ct-439226d611",
+                  "name": "Persib Bandung vs Johor Darul Takzim FC",
+                  "streams": [
+                    {
+                      "id": "st-439226d611",
+                      "name": "CCport - Chuối Tây",
+                      "stream_links": [
+                        {
+                          "id": "lnk-aa79648022",
+                          "name": "Chuối Tây HD1",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://fhd-01.cctvsignal.xyz/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "lnk-36aaed7dd9",
+                          "name": "Chuối Tây HD2",
+                          "type": "hls",
+                          "default": false,
+                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoitayhd/playlist.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://fhd-01.cctvsignal.xyz/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "lnk-70e532cde3",
+                          "name": "Chuối Tây FHD",
+                          "type": "hls",
+                          "default": false,
+                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://fhd-01.cctvsignal.xyz/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "src-fd56cc53f1",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-fd56cc53f1",
+                  "name": "Persib Bandung vs Johor Darul Takzim",
+                  "streams": [
+                    {
+                      "id": "st-fd56cc53f1",
+                      "name": "Phalang - LÝ LẠNH LÙNG",
+                      "stream_links": [
+                        {
+                          "id": "lnk-105a057807",
+                          "name": "LÝ LẠNH LÙNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/62e30eed82e940e6bec42f7a3cb751c0/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "ASEAN Club Championship",
+            "team_a": "Persib Bandung",
+            "team_b": "Johor Darul Takzim",
+            "logo_a": "https://images.keovip88.net/images/teams/persib-bandung.png",
+            "logo_b": "https://images.keovip88.net/images/teams/johor-darul-takzim.png",
+            "time": "19:00 17/12",
+            "blv": "Ngọng",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6a3c72121de247518406477d_dec81939_20261217.png?v=dec81939",
+            "width": 1600,
+            "height": 1200
+          }
+        },
         {
           "id": "gv-3f633585e3",
           "name": "Công An Hà Nội vs Hải Phòng | 19:15 17/12",
@@ -1250,313 +1425,6 @@
           }
         },
         {
-          "id": "xc-86203c9dc3",
-          "name": "Svay Rieng vs Lion City | 19:00 17/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-86203c9dc3",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-86203c9dc3",
-                  "name": "Svay Rieng vs Lion City",
-                  "streams": [
-                    {
-                      "id": "st-86203c9dc3",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-30546710d8",
-                          "name": "BLV Xôi Gấc 1",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_5e3f2549e4/index.m3u8?token=pCk_XLBJTDboKaC3LME17XPjU4pgaPXEOkc_CroCj0U&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-f6cba213a8",
-                          "name": "BLV Xôi Gấc 2",
-                          "type": "httpflv",
-                          "default": false,
-                          "url": "https://live.khoga.space/live/livehub11.flv",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "ASEAN Club Championship",
-            "team_a": "Svay Rieng",
-            "team_b": "Lion City",
-            "logo_a": "https://apiv3.apifootball.com/badges/443_svay-rieng.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/468_lion-city-sailors-fc.jpg",
-            "time": "19:00",
-            "date": "17/12",
-            "blv": "BLV Xôi Gấc",
-            "is_live": true,
-            "cate_type": "football",
-            "status": "live",
-            "home_score": 2,
-            "away_score": 2
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/99298_71c14cf5_20261217.png?v=71c14cf5",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "xc-1c47a6ad1a",
-          "name": "Dewa United vs Isenmulang Kalteng | 19:00 17/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-1c47a6ad1a",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-1c47a6ad1a",
-                  "name": "Dewa United vs Isenmulang Kalteng",
-                  "streams": [
-                    {
-                      "id": "st-1c47a6ad1a",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-bf1530e1ae",
-                          "name": "BLV Tam Mao",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Liga 1",
-            "team_a": "Dewa United",
-            "team_b": "Isenmulang Kalteng",
-            "logo_a": "https://apiv3.apifootball.com/badges/21934_dewa-united.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/37768_adhyaksa.jpg",
-            "time": "19:00",
-            "date": "17/12",
-            "blv": "BLV Tam Mao",
-            "is_live": true,
-            "cate_type": "football",
-            "status": "live",
-            "home_score": 2,
-            "away_score": 1
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/99299_4d22c47d_20261217.png?v=4d22c47d",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "cc-439226d611",
-          "name": "Persib Bandung vs Johor Darul Takzim FC | 19:00 17/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-439226d611",
-              "name": "ChuoiChienTV",
-              "contents": [
-                {
-                  "id": "ct-439226d611",
-                  "name": "Persib Bandung vs Johor Darul Takzim FC",
-                  "streams": [
-                    {
-                      "id": "st-439226d611",
-                      "name": "CC",
-                      "stream_links": [
-                        {
-                          "id": "lnk-aa79648022",
-                          "name": "Chuối Tây HD1",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-36aaed7dd9",
-                          "name": "Chuối Tây HD2",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoitayhd/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-70e532cde3",
-                          "name": "Chuối Tây FHD",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "src-fd56cc53f1",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-fd56cc53f1",
-                  "name": "Persib Bandung vs Johor Darul Takzim",
-                  "streams": [
-                    {
-                      "id": "st-fd56cc53f1",
-                      "name": "Phalang - LÝ LẠNH LÙNG",
-                      "stream_links": [
-                        {
-                          "id": "lnk-105a057807",
-                          "name": "LÝ LẠNH LÙNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/62e30eed82e940e6bec42f7a3cb751c0/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "ASEAN Club Championship",
-            "team_a": "Persib Bandung",
-            "team_b": "Johor Darul Takzim FC",
-            "logo_a": "https://media.chuoichientv.net/media/uploads/20250623_134451_f0892f53.png",
-            "logo_b": "https://media.chuoichientv.net/media/uploads/20250623_133412_4bfd7b04.png",
-            "time": "19:00 17/12",
-            "blv": "Chuối Tây",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1551241_61be5ebf_20261217.png?v=61be5ebf",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "cc-c3cfdea0fc",
           "name": "Bengaluru vs East Bengal II | 21:00 17/12",
           "type": "single",
@@ -1692,6 +1560,77 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1642223_64689844_20261217.png?v=64689844",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-7aeef7e115",
+          "name": "Al Riyadh vs Al Ittihad(KSA) | 21:45 17/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-7aeef7e115",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-7aeef7e115",
+                  "name": "Al Riyadh vs Al Ittihad(KSA)",
+                  "streams": [
+                    {
+                      "id": "st-7aeef7e115",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-fd4a66c05f",
+                          "name": "LÝ LẦY LỘI",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/c12e7f79f4c0441081fdb5e95879606c/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Saudi Professional League",
+            "team_a": "Al Riyadh",
+            "team_b": "Al Ittihad(KSA)",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/y0or5jhlg17qwzv/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/9vjxm8ghyv3r6od/image/small",
+            "time": "21:45 17/12",
+            "blv": "LÝ LẦY LỘI",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/4wyrn4h63162q86_8efbb221_20261217.png?v=8efbb221",
             "width": 1600,
             "height": 1200
           }
@@ -1884,77 +1823,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b0776c424d46db870f94bd3_f810e6ad_20261217.png?v=f810e6ad",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "pl-7aeef7e115",
-          "name": "Al Riyadh vs Al Ittihad(KSA) | 21:45 17/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-7aeef7e115",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-7aeef7e115",
-                  "name": "Al Riyadh vs Al Ittihad(KSA)",
-                  "streams": [
-                    {
-                      "id": "st-7aeef7e115",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-fd4a66c05f",
-                          "name": "LÝ LẦY LỘI",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/c12e7f79f4c0441081fdb5e95879606c/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Saudi Professional League",
-            "team_a": "Al Riyadh",
-            "team_b": "Al Ittihad(KSA)",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/y0or5jhlg17qwzv/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/9vjxm8ghyv3r6od/image/small",
-            "time": "21:45 17/12",
-            "blv": "LÝ LẦY LỘI",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/4wyrn4h63162q86_8efbb221_20261217.png?v=8efbb221",
             "width": 1600,
             "height": 1200
           }
@@ -7026,6 +6894,150 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-ab65027f6e_74396468_20261217.png?v=74396468",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-36570b3117",
+          "name": "Fleetwood Town vs Everton | 03:00 18/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-36570b3117",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-36570b3117",
+                  "name": "Fleetwood Town vs Everton",
+                  "streams": [
+                    {
+                      "id": "st-36570b3117",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-36570b3117",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11599/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "bóng bánh",
+            "team_a": "Fleetwood Town",
+            "team_b": "Everton",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797510861797_Screenshot%202026-12-17%20193415.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797510892668_Screenshot%202026-12-02%20163510.png",
+            "time": "03:00 18/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1797537600,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-36570b3117_9c6f4ec6_20261217.png?v=9c6f4ec6",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-f20a7130ed",
+          "name": "Real Avila vs Real Madrid | 03:00 18/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-f20a7130ed",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-f20a7130ed",
+                  "name": "Real Avila vs Real Madrid",
+                  "streams": [
+                    {
+                      "id": "st-f20a7130ed",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-f20a7130ed",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11600/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "bóng bánh",
+            "team_a": "Real Avila",
+            "team_b": "Real Madrid",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797510953989_Screenshot%202026-12-17%20193548.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797510971558_Screenshot%202026-12-09%20161530.png",
+            "time": "03:00 18/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1797537600,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-f20a7130ed_ec1a75ee_20261217.png?v=ec1a75ee",
             "width": 1600,
             "height": 1200
           }
