@@ -959,7 +959,7 @@
     },
     {
       "id": "grp-bóng-đá",
-      "name": "⚽ Bóng Đá (7 LIVE)",
+      "name": "⚽ Bóng Đá (5 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -1211,8 +1211,8 @@
           }
         },
         {
-          "id": "xc-973c289ded",
-          "name": "Al Khaleej vs Al Diriyah | 20:00 18/12",
+          "id": "xc-96310d27b1",
+          "name": "Al Ain vs Al-Sadd | 23:00 18/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -1226,40 +1226,23 @@
           ],
           "sources": [
             {
-              "id": "src-973c289ded",
+              "id": "src-96310d27b1",
               "name": "XoiChe TV",
               "contents": [
                 {
-                  "id": "ct-973c289ded",
-                  "name": "Al Khaleej vs Al Diriyah",
+                  "id": "ct-96310d27b1",
+                  "name": "Al Ain vs Al-Sadd",
                   "streams": [
                     {
-                      "id": "st-973c289ded",
+                      "id": "st-96310d27b1",
                       "name": "XoiChe TV",
                       "stream_links": [
                         {
-                          "id": "lnk-88fe1a05f9",
-                          "name": "BLV Khô Mật 1",
+                          "id": "lnk-c8987d572f",
+                          "name": "BLV Khô Cá",
                           "type": "hls",
                           "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_b30ba5315c/index.m3u8?token=ZNaU8SPI--3-JASIZXv-JImAVGukJOEv6T9_GMWMfU0&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-d2d164212f",
-                          "name": "BLV Khô Mật 2",
-                          "type": "httpflv",
-                          "default": false,
-                          "url": "https://live.khoga.space/live/livehub13.flv",
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -1276,58 +1259,18 @@
                   ]
                 }
               ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Saudi League",
-            "team_a": "Al Khaleej",
-            "team_b": "Al Diriyah",
-            "logo_a": "https://apiv3.apifootball.com/badges/6312_al-khaleej.jpg",
-            "logo_b": "https://xoiche.live/media/teams/logos/1793295028822189673_f447cd72.webp",
-            "time": "20:00",
-            "date": "18/12",
-            "blv": "BLV Khô Mật",
-            "is_live": true,
-            "cate_type": "football",
-            "status": "live",
-            "home_score": 1,
-            "away_score": 5
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/99488_dce89974_20261218.png?v=dce89974",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "cc-b920ee2614",
-          "name": "Imigresen vs DPMM FC | 20:00 18/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
+            },
             {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-b920ee2614",
+              "id": "src-9f856ead1f",
               "name": "ChuoiChienTV",
               "contents": [
                 {
-                  "id": "ct-b920ee2614",
-                  "name": "Imigresen vs DPMM FC",
+                  "id": "ct-9f856ead1f",
+                  "name": "Al Ain vs Al Sadd",
                   "streams": [
                     {
-                      "id": "st-b920ee2614",
-                      "name": "CC",
+                      "id": "st-9f856ead1f",
+                      "name": "CCport - Chuối Nhỏ",
                       "stream_links": [
                         {
                           "id": "lnk-96219b047b",
@@ -1385,24 +1328,63 @@
                   ]
                 }
               ]
+            },
+            {
+              "id": "src-ae352e50a7",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-ae352e50a7",
+                  "name": "Al-Ain FC vs Al Sadd",
+                  "streams": [
+                    {
+                      "id": "st-ae352e50a7",
+                      "name": "Phalang - LÝ LẾU LỀU",
+                      "stream_links": [
+                        {
+                          "id": "lnk-fe9378733d",
+                          "name": "LÝ LẾU LỀU",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/6a2112a8426845389f812483a0e6740d/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
             }
           ],
           "org_metadata": {
-            "league": "VĐQG Malaysia",
-            "team_a": "Imigresen",
-            "team_b": "DPMM FC",
-            "logo_a": "https://media.api-sports.io/football/teams/10430.png",
-            "logo_b": "https://media.chuoichientv.net/media/uploads/20250623_133029_cd2f668b.png",
-            "time": "20:00 18/12",
-            "blv": "Chuối Nhỏ",
+            "league": "Qatar-UAE Super Cup",
+            "team_a": "Al Ain",
+            "team_b": "Al-Sadd",
+            "logo_a": "https://apiv3.apifootball.com/badges/374_al-ain.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/372_al-sadd.jpg",
+            "time": "23:00",
+            "date": "18/12",
+            "blv": "BLV Khô Cá",
             "is_live": true,
-            "cate_type": "football"
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1601176_5d618523_20261218.png?v=5d618523",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/99530_115dd2a0_20261218.png?v=115dd2a0",
             "width": 1600,
             "height": 1200
           }
@@ -1508,77 +1490,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1565337_d352bf8f_20261218.png?v=d352bf8f",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "pl-756e0ee301",
-          "name": "Al Khaleej vs Diraiyah | 20:00 18/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-756e0ee301",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-756e0ee301",
-                  "name": "Al Khaleej vs Diraiyah",
-                  "streams": [
-                    {
-                      "id": "st-756e0ee301",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-05447b4714",
-                          "name": "LÝ LONG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/52af3b8028e545159f416dfe7c5cfcd5/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Saudi Professional League",
-            "team_a": "Al Khaleej",
-            "team_b": "Diraiyah",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/3glrw7hwzl8qdyj/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/318q66ho8e1qo9j/image/small",
-            "time": "20:00 18/12",
-            "blv": "LÝ LONG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/dn1m1ghljdlkmoe_b4087a34_20261218.png?v=b4087a34",
             "width": 1600,
             "height": 1200
           }
@@ -4501,6 +4412,110 @@
                   ]
                 }
               ]
+            },
+            {
+              "id": "src-371b3c0b7a",
+              "name": "ChuoiChienTV",
+              "contents": [
+                {
+                  "id": "ct-371b3c0b7a",
+                  "name": "Bournemouth vs Coventry",
+                  "streams": [
+                    {
+                      "id": "st-371b3c0b7a",
+                      "name": "CCport - Chuối Lá",
+                      "stream_links": [
+                        {
+                          "id": "lnk-15d5e70700",
+                          "name": "Chuối Lá HD1",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://fhd-01.cctvsignal.xyz/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "lnk-0001f270a8",
+                          "name": "Chuối Lá HD2",
+                          "type": "hls",
+                          "default": false,
+                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilahd/playlist.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://fhd-01.cctvsignal.xyz/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "lnk-e91447f6ff",
+                          "name": "Chuối Lá FHD",
+                          "type": "hls",
+                          "default": false,
+                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoilahd/playlist.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://fhd-01.cctvsignal.xyz/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "src-5d756481c8",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-5d756481c8",
+                  "name": "AFC Bournemouth vs Coventry City",
+                  "streams": [
+                    {
+                      "id": "st-5d756481c8",
+                      "name": "Phalang - LÝ LIỀU LĨNH",
+                      "stream_links": [
+                        {
+                          "id": "lnk-9880476520",
+                          "name": "LÝ LIỀU LĨNH",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/6cac989f8a6846b7aeb68f05c3cfa358/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
             }
           ],
           "org_metadata": {
@@ -4593,6 +4608,110 @@
                   ]
                 }
               ]
+            },
+            {
+              "id": "src-c69e15e192",
+              "name": "ChuoiChienTV",
+              "contents": [
+                {
+                  "id": "ct-c69e15e192",
+                  "name": "Leeds vs Fulham",
+                  "streams": [
+                    {
+                      "id": "st-c69e15e192",
+                      "name": "CCport - Chuối Già",
+                      "stream_links": [
+                        {
+                          "id": "lnk-b14bc05945",
+                          "name": "Chuối Già HD1",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoigia/playlist.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://fhd-01.cctvsignal.xyz/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "lnk-c65a624da2",
+                          "name": "Chuối Già HD2",
+                          "type": "hls",
+                          "default": false,
+                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoigiahd/playlist.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://fhd-01.cctvsignal.xyz/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "lnk-2a46d78baf",
+                          "name": "Chuối Già FHD",
+                          "type": "hls",
+                          "default": false,
+                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoigiahd/playlist.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://fhd-01.cctvsignal.xyz/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "src-99407c0e91",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-99407c0e91",
+                  "name": "Leeds United vs Fulham",
+                  "streams": [
+                    {
+                      "id": "st-99407c0e91",
+                      "name": "Phalang - LÝ LẾU LỀU",
+                      "stream_links": [
+                        {
+                          "id": "lnk-f0ab18855f",
+                          "name": "LÝ LẾU LỀU",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/5a48c433d08143779430144e1e3983b7/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
             }
           ],
           "org_metadata": {
@@ -4615,185 +4734,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/100188_e77a1570_20261218.png?v=e77a1570",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "xc-96310d27b1",
-          "name": "Al Ain vs Al-Sadd | 23:00 18/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-96310d27b1",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-96310d27b1",
-                  "name": "Al Ain vs Al-Sadd",
-                  "streams": [
-                    {
-                      "id": "st-96310d27b1",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-c8987d572f",
-                          "name": "BLV Khô Cá",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "src-9f856ead1f",
-              "name": "ChuoiChienTV",
-              "contents": [
-                {
-                  "id": "ct-9f856ead1f",
-                  "name": "Al Ain vs Al Sadd",
-                  "streams": [
-                    {
-                      "id": "st-9f856ead1f",
-                      "name": "CCport - Chuối Nhỏ",
-                      "stream_links": [
-                        {
-                          "id": "lnk-96219b047b",
-                          "name": "Chuối Nhỏ HD1",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-706932a60e",
-                          "name": "Chuối Nhỏ HD2",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-ceeb11f873",
-                          "name": "Chuối Nhỏ FHD",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "src-ae352e50a7",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-ae352e50a7",
-                  "name": "Al-Ain FC vs Al Sadd",
-                  "streams": [
-                    {
-                      "id": "st-ae352e50a7",
-                      "name": "Phalang - LÝ LẾU LỀU",
-                      "stream_links": [
-                        {
-                          "id": "lnk-fe9378733d",
-                          "name": "LÝ LẾU LỀU",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/6a2112a8426845389f812483a0e6740d/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Qatar-UAE Super Cup",
-            "team_a": "Al Ain",
-            "team_b": "Al-Sadd",
-            "logo_a": "https://apiv3.apifootball.com/badges/374_al-ain.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/372_al-sadd.jpg",
-            "time": "23:00",
-            "date": "18/12",
-            "blv": "BLV Khô Cá",
-            "is_live": false,
-            "cate_type": "football",
-            "status": "scheduled",
-            "home_score": 0,
-            "away_score": 0
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/99530_115dd2a0_20261218.png?v=115dd2a0",
             "width": 1600,
             "height": 1200
           }
