@@ -959,7 +959,7 @@
     },
     {
       "id": "grp-bóng-đá",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (5 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -1213,77 +1213,6 @@
           }
         },
         {
-          "id": "pl-509380cbb2",
-          "name": "Đồng Tâm Long An vs Becamex Hồ Chí Minh | 15:30 19/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-509380cbb2",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-509380cbb2",
-                  "name": "Đồng Tâm Long An vs Becamex Hồ Chí Minh",
-                  "streams": [
-                    {
-                      "id": "st-509380cbb2",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-887579fd1a",
-                          "name": "LÝ LẾU LỀU",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/5b6c3ad4b0c244d69adeab56401931cb/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Vietnam National First Class League",
-            "team_a": "Đồng Tâm Long An",
-            "team_b": "Becamex Hồ Chí Minh",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/4wyrn4h8wo6q86p/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/4wyrn4h8d9gq86p/image/small",
-            "time": "15:30 19/12",
-            "blv": "LÝ LẾU LỀU",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/zp5rzghg8o4nq82_052d741d_20261219.png?v=052d741d",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "gv-8469ad3733",
           "name": "Melbourne City vs Melbourne Victory FC | 15:40 19/12",
           "type": "single",
@@ -1291,10 +1220,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -1446,7 +1375,7 @@
             "logo_b": "https://images.keovip88.net/images/teams/melbourne-victory.png",
             "time": "15:40 19/12",
             "blv": "Súp",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -1454,6 +1383,77 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b1b3d3865527268f9ee6909_32c57b81_20261219.png?v=32c57b81",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-509380cbb2",
+          "name": "Đồng Tâm Long An vs Becamex Hồ Chí Minh | 15:30 19/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-509380cbb2",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-509380cbb2",
+                  "name": "Đồng Tâm Long An vs Becamex Hồ Chí Minh",
+                  "streams": [
+                    {
+                      "id": "st-509380cbb2",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-887579fd1a",
+                          "name": "LÝ LẾU LỀU",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/5b6c3ad4b0c244d69adeab56401931cb/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Vietnam National First Class League",
+            "team_a": "Đồng Tâm Long An",
+            "team_b": "Becamex Hồ Chí Minh",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/4wyrn4h8wo6q86p/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/4wyrn4h8d9gq86p/image/small",
+            "time": "15:30 19/12",
+            "blv": "LÝ LẾU LỀU",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/zp5rzghg8o4nq82_052d741d_20261219.png?v=052d741d",
             "width": 1600,
             "height": 1200
           }
@@ -7471,6 +7471,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-62c35bc3d5_b05c7839_20261219.png?v=b05c7839",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-10a2e91690",
+          "name": "Hồ Tuấn An vs Tuolie Bahetijiang | 21:15 19/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-10a2e91690",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-10a2e91690",
+                  "name": "Hồ Tuấn An vs Tuolie Bahetijiang",
+                  "streams": [
+                    {
+                      "id": "st-10a2e91690",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-10a2e91690",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11661/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "LION CHAMPIONSHIP 38 (LC38)",
+            "team_a": "Hồ Tuấn An",
+            "team_b": "Tuolie Bahetijiang",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797637660227_lc38-10a.jpg",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797637660795_lc38-10b.jpg",
+            "time": "21:15 19/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1797689700,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-10a2e91690_37bd5e3c_20261219.png?v=37bd5e3c",
             "width": 1600,
             "height": 1200
           }
