@@ -7034,7 +7034,7 @@
     },
     {
       "id": "grp-billiards",
-      "name": "🎱 Billiards (4 LIVE)",
+      "name": "🎱 Billiards (5 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -7329,16 +7329,16 @@
         },
         {
           "id": "chtv-e65d0fe827",
-          "name": "laurosang vs pisok | 17:00 19/12 | Đại Kê",
+          "name": "laurosang vs pisok | Đại Kê",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -7386,7 +7386,7 @@
             "logo_b": "https://cdn-choangtv.com/img/logo/1797674298997_Screenshot%202026-12-14%20091233.png",
             "time": "17:00 19/12",
             "blv": "Đại Kê",
-            "is_live": false,
+            "is_live": true,
             "time_sort": 1797674400,
             "cate_type": "billiards"
           },
@@ -9609,6 +9609,41 @@
                           "type": "hls",
                           "default": true,
                           "url": "https://pzhgifbkllliv.vcdn.cloud/1797646738_hd/1797646738_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "src-3aa552af9d",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-3aa552af9d",
+                  "name": "Chimaev vs Evans",
+                  "streams": [
+                    {
+                      "id": "st-3aa552af9d",
+                      "name": "gv - Tèo",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e2e2c6e1b5",
+                          "name": "Tèo",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797674899_hd/1797674899_hd@720p.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
