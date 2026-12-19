@@ -959,7 +959,7 @@
     },
     {
       "id": "grp-bóng-đá",
-      "name": "⚽ Bóng Đá",
+      "name": "⚽ Bóng Đá (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -972,10 +972,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -1057,7 +1057,7 @@
             "logo_b": "https://media.chuoichientv.net/media/uploads/20250623_143651_2226422e.png",
             "time": "09:00 19/12",
             "blv": "Chuối Nhỏ",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -2838,14 +2838,14 @@
                   "streams": [
                     {
                       "id": "st-296f7cf5f7",
-                      "name": "CCport - Chuối Kem",
+                      "name": "CCport - Chuối Nhỏ",
                       "stream_links": [
                         {
-                          "id": "lnk-54fbd1fdde",
-                          "name": "Chuối Kem HD1",
+                          "id": "lnk-96219b047b",
+                          "name": "Chuối Nhỏ HD1",
                           "type": "hls",
                           "default": true,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8",
+                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -2858,11 +2858,11 @@
                           ]
                         },
                         {
-                          "id": "lnk-fc824527c7",
-                          "name": "Chuối Kem HD2",
+                          "id": "lnk-706932a60e",
+                          "name": "Chuối Nhỏ HD2",
                           "type": "hls",
                           "default": false,
-                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoikemhd/playlist.m3u8",
+                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -2875,11 +2875,11 @@
                           ]
                         },
                         {
-                          "id": "lnk-262f74ad58",
-                          "name": "Chuối Kem FHD",
+                          "id": "lnk-ceeb11f873",
+                          "name": "Chuối Nhỏ FHD",
                           "type": "hls",
                           "default": false,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8",
+                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -3025,75 +3025,6 @@
                             {
                               "key": "Referer",
                               "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "src-139ba79d46",
-              "name": "ChuoiChienTV",
-              "contents": [
-                {
-                  "id": "ct-139ba79d46",
-                  "name": "Osasuna vs Villarreal",
-                  "streams": [
-                    {
-                      "id": "st-139ba79d46",
-                      "name": "CCport - Chuối Già",
-                      "stream_links": [
-                        {
-                          "id": "lnk-b14bc05945",
-                          "name": "Chuối Già HD1",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoigia/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-c65a624da2",
-                          "name": "Chuối Già HD2",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoigiahd/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-2a46d78baf",
-                          "name": "Chuối Già FHD",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoigiahd/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
                             },
                             {
                               "key": "User-Agent",
@@ -3415,14 +3346,14 @@
                   "streams": [
                     {
                       "id": "st-470e4c8e29",
-                      "name": "CCport - Chuối Nhỏ",
+                      "name": "CCport - Chuối Già",
                       "stream_links": [
                         {
-                          "id": "lnk-96219b047b",
-                          "name": "Chuối Nhỏ HD1",
+                          "id": "lnk-b14bc05945",
+                          "name": "Chuối Già HD1",
                           "type": "hls",
                           "default": true,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8",
+                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoigia/playlist.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -3435,11 +3366,11 @@
                           ]
                         },
                         {
-                          "id": "lnk-706932a60e",
-                          "name": "Chuối Nhỏ HD2",
+                          "id": "lnk-c65a624da2",
+                          "name": "Chuối Già HD2",
                           "type": "hls",
                           "default": false,
-                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8",
+                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoigiahd/playlist.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -3452,11 +3383,11 @@
                           ]
                         },
                         {
-                          "id": "lnk-ceeb11f873",
-                          "name": "Chuối Nhỏ FHD",
+                          "id": "lnk-2a46d78baf",
+                          "name": "Chuối Già FHD",
                           "type": "hls",
                           "default": false,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8",
+                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoigiahd/playlist.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -6773,7 +6704,7 @@
     },
     {
       "id": "grp-billiards",
-      "name": "🎱 Billiards (2 LIVE)",
+      "name": "🎱 Billiards (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -6924,16 +6855,16 @@
         },
         {
           "id": "chtv-b0a25f968c",
-          "name": "Phong Nam vs Dũng Moi | 08:30 19/12 | Lee Min Hoo",
+          "name": "Phong Nam vs Dũng Moi | Lee Min Hoo",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -6981,7 +6912,7 @@
             "logo_b": "https://cdn-choangtv.com/img/logo/1797643678180_D%C5%A8NG%20MOI.jpg",
             "time": "08:30 19/12",
             "blv": "Lee Min Hoo",
-            "is_live": false,
+            "is_live": true,
             "time_sort": 1797643800,
             "cate_type": "billiards"
           },
