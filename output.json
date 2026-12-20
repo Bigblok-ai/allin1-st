@@ -959,7 +959,7 @@
     },
     {
       "id": "grp-bóng-đá",
-      "name": "⚽ Bóng Đá (11 LIVE)",
+      "name": "⚽ Bóng Đá (10 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -1931,7 +1931,7 @@
                   "streams": [
                     {
                       "id": "st-afd786ec47",
-                      "name": "Phalang - LÝ LONG",
+                      "name": "Phalang - LÝ LA LÀNG, LÝ LONG",
                       "stream_links": [
                         {
                           "id": "lnk-e76ccfe9ab",
@@ -1939,6 +1939,23 @@
                           "type": "hls",
                           "default": true,
                           "url": "https://pull.digitalcdn.net/live/160fa3f69a384ae1b73833755d8910b5/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "lnk-e2d03964e5",
+                          "name": "LÝ LA LÀNG",
+                          "type": "hls",
+                          "default": false,
+                          "url": "https://pull.digitalcdn.net/live/4ced542359b248799a16a1b307cf60a8/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -2136,98 +2153,6 @@
           }
         },
         {
-          "id": "xc-e9cf2504f9",
-          "name": "Nottingham vs Everton | 21:00 20/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-e9cf2504f9",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-e9cf2504f9",
-                  "name": "Nottingham vs Everton",
-                  "streams": [
-                    {
-                      "id": "st-e9cf2504f9",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-88fe1a05f9",
-                          "name": "BLV Khô Mật 1",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_b30ba5315c/index.m3u8?token=ZNaU8SPI--3-JASIZXv-JImAVGukJOEv6T9_GMWMfU0&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-d2d164212f",
-                          "name": "BLV Khô Mật 2",
-                          "type": "httpflv",
-                          "default": false,
-                          "url": "https://live.khoga.space/live/livehub13.flv",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Premier League",
-            "team_a": "Nottingham",
-            "team_b": "Everton",
-            "logo_a": "https://apiv3.apifootball.com/badges/3089_nottingham-forest.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/3073_everton.jpg",
-            "time": "21:00",
-            "date": "20/12",
-            "blv": "BLV Khô Mật",
-            "is_live": true,
-            "cate_type": "football",
-            "status": "live",
-            "home_score": 2,
-            "away_score": 1
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/100969_2e435fbd_20261220.png?v=2e435fbd",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "xc-0e698a62f6",
           "name": "Celta Vigo vs Atl. Madrid | 22:15 20/12",
           "type": "single",
@@ -2324,7 +2249,7 @@
             "blv": "BLV Khô Cay",
             "is_live": true,
             "cate_type": "football",
-            "status": "half_time",
+            "status": "live",
             "home_score": 0,
             "away_score": 1
           },
@@ -2430,8 +2355,8 @@
           }
         },
         {
-          "id": "pl-42dfa56d67",
-          "name": "Arsenal vs Man Utd | 23:30 20/12",
+          "id": "xc-5cb9b17768",
+          "name": "Genoa vs Udinese | 00:00 21/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -2445,23 +2370,58 @@
           ],
           "sources": [
             {
-              "id": "src-42dfa56d67",
+              "id": "src-5cb9b17768",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-5cb9b17768",
+                  "name": "Genoa vs Udinese",
+                  "streams": [
+                    {
+                      "id": "st-5cb9b17768",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-bf1530e1ae",
+                          "name": "BLV Tam Mao",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "src-87ed379e04",
               "name": "PhaLangTV",
               "contents": [
                 {
-                  "id": "ct-42dfa56d67",
-                  "name": "Arsenal vs Man Utd",
+                  "id": "ct-87ed379e04",
+                  "name": "Genoa vs Udinese",
                   "streams": [
                     {
-                      "id": "st-42dfa56d67",
-                      "name": "PL",
+                      "id": "st-87ed379e04",
+                      "name": "Phalang - LÝ LẾU LỀU",
                       "stream_links": [
                         {
-                          "id": "lnk-e2d03964e5",
-                          "name": "LÝ LA LÀNG",
+                          "id": "lnk-9e23dacf6c",
+                          "name": "LÝ LẾU LỀU",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pull.digitalcdn.net/live/4ced542359b248799a16a1b307cf60a8/index.m3u8",
+                          "url": "https://pull.digitalcdn.net/live/7a17b5a42e25486c8bc6404a87a8ea00/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -2481,21 +2441,25 @@
             }
           ],
           "org_metadata": {
-            "league": "English Premier League",
-            "team_a": "Arsenal",
-            "team_b": "Man Utd",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/z318q66hdd1qo9j/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/l965mkyh98gr1ge/image/small",
-            "time": "23:30 20/12",
-            "blv": "LÝ LA LÀNG",
+            "league": "Serie A",
+            "team_a": "Genoa",
+            "team_b": "Udinese",
+            "logo_a": "https://apiv3.apifootball.com/badges/4986_genoa.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/4984_udinese.jpg",
+            "time": "00:00",
+            "date": "21/12",
+            "blv": "BLV Tam Mao",
             "is_live": true,
-            "cate_type": "football"
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/8yomo4h1jo97q0j_9e68eadd_20261220.png?v=9e68eadd",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/101282_81e28f8e_20261220.png?v=81e28f8e",
             "width": 1600,
             "height": 1200
           }
@@ -3919,116 +3883,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a60cc820fc8fb391ad_368b4f0d_20261220.png?v=368b4f0d",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "xc-5cb9b17768",
-          "name": "Genoa vs Udinese | 00:00 21/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-5cb9b17768",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-5cb9b17768",
-                  "name": "Genoa vs Udinese",
-                  "streams": [
-                    {
-                      "id": "st-5cb9b17768",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-bf1530e1ae",
-                          "name": "BLV Tam Mao",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "src-87ed379e04",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-87ed379e04",
-                  "name": "Genoa vs Udinese",
-                  "streams": [
-                    {
-                      "id": "st-87ed379e04",
-                      "name": "Phalang - LÝ LẾU LỀU",
-                      "stream_links": [
-                        {
-                          "id": "lnk-9e23dacf6c",
-                          "name": "LÝ LẾU LỀU",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/7a17b5a42e25486c8bc6404a87a8ea00/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Serie A",
-            "team_a": "Genoa",
-            "team_b": "Udinese",
-            "logo_a": "https://apiv3.apifootball.com/badges/4986_genoa.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/4984_udinese.jpg",
-            "time": "00:00",
-            "date": "21/12",
-            "blv": "BLV Tam Mao",
-            "is_live": false,
-            "cate_type": "football",
-            "status": "scheduled",
-            "home_score": 0,
-            "away_score": 0
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/101282_81e28f8e_20261220.png?v=81e28f8e",
             "width": 1600,
             "height": 1200
           }
@@ -7132,6 +6986,148 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/27e7ac7e729344a4bf415af3f7403c7f_e1fa6f76_20261220.png?v=e1fa6f76",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-c71ce09656",
+          "name": "Công An Phú Thọ vs Quân Khu 3 | 13:00 23/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-c71ce09656",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-c71ce09656",
+                  "name": "Công An Phú Thọ vs Quân Khu 3",
+                  "streams": [
+                    {
+                      "id": "st-c71ce09656",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-20c1b868bc",
+                          "name": "LÃM LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/f9941a789eca4a5d81ff4d91f01fb65a/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Hạng A Quốc Gia 2026 Nam",
+            "team_a": "Công An Phú Thọ",
+            "team_b": "Quân Khu 3",
+            "logo_a": "https://inviva.vn/wp-content/uploads/2026/04/logo-cong-an-vector-03.png",
+            "logo_b": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxhJT2hNJHHE6ucFp5HAXNlp0LqpwHnANZpLFuLXz1WxFZIA3JVxZU_5Sb&s=10",
+            "time": "13:00 23/12",
+            "blv": "LÃM LÀNG",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/0954028310a94454845a2c4fedc64916_8f5485b6_20261220.png?v=8f5485b6",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-7ee313fb26",
+          "name": "Cảng Hải Phòng vs Trẻ BC THông Tin BD19 | 15:00 23/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-7ee313fb26",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-7ee313fb26",
+                  "name": "Cảng Hải Phòng vs Trẻ BC THông Tin BD19",
+                  "streams": [
+                    {
+                      "id": "st-7ee313fb26",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-5977072f50",
+                          "name": "LÝ LIỀU LĨNH",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/085b4fa8db904ae7919dbb0a145243b2/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Hạng A Quốc Gia 2026 Nữ",
+            "team_a": "Cảng Hải Phòng",
+            "team_b": "Trẻ BC THông Tin BD19",
+            "logo_a": "https://upload.wikimedia.org/wikipedia/vi/a/a1/Logo_C%E1%BA%A3ng_H%E1%BA%A3i_Ph%C3%B2ng.png?utm_source=vi.wikipedia.org&utm_campaign=index&utm_content=original",
+            "logo_b": "https://thumb.wikimedia.org/wikipedia/vi/thumb/0/02/Logo_Binh_ch%E1%BB%A7ng_Th%C3%B4ng_tin_%28b%C3%B3ng_chuy%E1%BB%81n%29.png/250px-Logo_Binh_ch%E1%BB%A7ng_Th%C3%B4ng_tin_%28b%C3%B3ng_chuy%E1%BB%81n%29.png",
+            "time": "15:00 23/12",
+            "blv": "LÝ LIỀU LĨNH",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/0d3920b01cac468fa07334feb61abcd2_293ab87f_20261220.png?v=293ab87f",
             "width": 1600,
             "height": 1200
           }
