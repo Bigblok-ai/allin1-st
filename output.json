@@ -959,11 +959,82 @@
     },
     {
       "id": "grp-bóng-đá",
-      "name": "⚽ Bóng Đá (1 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
+        {
+          "id": "gv-9fd2336a0f",
+          "name": "Adelaide United FC vs Newcastle Jets FC | 13:00 20/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-9fd2336a0f",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-9fd2336a0f",
+                  "name": "Adelaide United FC vs Newcastle Jets FC",
+                  "streams": [
+                    {
+                      "id": "st-9fd2336a0f",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-be1c69abad",
+                          "name": "Tỵ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797671736_hd/1797671736_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG Úc",
+            "team_a": "Adelaide United FC",
+            "team_b": "Newcastle Jets FC",
+            "logo_a": "https://images.keovip88.net/images/teams/adelaide-united.png",
+            "logo_b": "https://images.keovip88.net/images/teams/newcastle-jets.png",
+            "time": "13:00 20/12",
+            "blv": "Tỵ",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b23261d65527268f9a84f0f_7d1063fb_20261220.png?v=7d1063fb",
+            "width": 1600,
+            "height": 1200
+          }
+        },
         {
           "id": "cc-2d7c06bd9d",
           "name": "Sydney FC W vs Central Coast Mariners W | 13:00 20/12",
@@ -1065,77 +1136,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1632141_aa63fe1a_20261220.png?v=aa63fe1a",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-9fd2336a0f",
-          "name": "Adelaide United FC vs Newcastle Jets FC | 13:00 20/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-9fd2336a0f",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-9fd2336a0f",
-                  "name": "Adelaide United FC vs Newcastle Jets FC",
-                  "streams": [
-                    {
-                      "id": "st-9fd2336a0f",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-be1c69abad",
-                          "name": "Tỵ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797671736_hd/1797671736_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Úc",
-            "team_a": "Adelaide United FC",
-            "team_b": "Newcastle Jets FC",
-            "logo_a": "https://images.keovip88.net/images/teams/adelaide-united.png",
-            "logo_b": "https://images.keovip88.net/images/teams/newcastle-jets.png",
-            "time": "13:00 20/12",
-            "blv": "Tỵ",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b23261d65527268f9a84f0f_7d1063fb_20261220.png?v=7d1063fb",
             "width": 1600,
             "height": 1200
           }
@@ -5637,7 +5637,7 @@
     },
     {
       "id": "grp-bóng-rổ",
-      "name": "🏀 Bóng Rổ (2 LIVE)",
+      "name": "🏀 Bóng Rổ (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -5792,10 +5792,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -5843,7 +5843,7 @@
             "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/d6e217ac051f3258b82d74a932d11ada.png",
             "time": "13:00 20/12",
             "blv": "Vịt",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "basketball"
           },
           "image": {
@@ -6498,7 +6498,7 @@
     },
     {
       "id": "grp-billiards",
-      "name": "🎱 Billiards (1 LIVE)",
+      "name": "🎱 Billiards (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -6577,16 +6577,16 @@
         },
         {
           "id": "chtv-1d8c0ec5a7",
-          "name": "Liu Hai Tao vs Fu Che Wei | 13:00 20/12 | Bỉm Sữa",
+          "name": "Liu Hai Tao vs Fu Che Wei | Bỉm Sữa",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -6634,7 +6634,7 @@
             "logo_b": "https://cdn-choangtv.com/img/logo/1797744417553_Trung%20Qu%E1%BB%91c.png",
             "time": "13:00 20/12",
             "blv": "Bỉm Sữa",
-            "is_live": false,
+            "is_live": true,
             "time_sort": 1797746400,
             "cate_type": "billiards"
           },
