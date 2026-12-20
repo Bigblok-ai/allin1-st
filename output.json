@@ -959,117 +959,11 @@
     },
     {
       "id": "grp-bóng-đá",
-      "name": "⚽ Bóng Đá (5 LIVE)",
+      "name": "⚽ Bóng Đá (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-cb7aa01a53",
-          "name": "Bình Phước vs Sông Lam Nghệ An | 18:00 20/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-cb7aa01a53",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-cb7aa01a53",
-                  "name": "Bình Phước vs Sông Lam Nghệ An",
-                  "streams": [
-                    {
-                      "id": "st-cb7aa01a53",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-9ac88a3f89",
-                          "name": "Tỵ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797689881_hd/1797689881_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "src-477baac415",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-477baac415",
-                  "name": "Bình Phước vs Sông Lam Nghệ An",
-                  "streams": [
-                    {
-                      "id": "st-477baac415",
-                      "name": "Phalang - LÝ LA LÀNG",
-                      "stream_links": [
-                        {
-                          "id": "lnk-77a16f9f7c",
-                          "name": "LÝ LA LÀNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/240730096bc84b8caad6e58b69a4b149/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "V-League",
-            "team_a": "Bình Phước",
-            "team_b": "Sông Lam Nghệ An",
-            "logo_a": "https://images.keovip88.net/images/teams/truong-tuoi-dong-nai.png",
-            "logo_b": "https://images.keovip88.net/images/teams/song-lam-nghe-an.png",
-            "time": "18:00 20/12",
-            "blv": "Tỵ",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b23261e65527268f9a850cf_dceb7f2c_20261220.png?v=dceb7f2c",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-5b80ae7f34",
           "name": "Fiorentina vs Bologna | 18:30 20/12",
@@ -1562,8 +1456,8 @@
           }
         },
         {
-          "id": "cc-9f4d61c5a7",
-          "name": "Trường Tươi Đồng Nai vs Song Lam Nghe An | 18:00 20/12",
+          "id": "pl-477baac415",
+          "name": "Bình Phước vs Sông Lam Nghệ An | 18:00 20/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -1577,61 +1471,27 @@
           ],
           "sources": [
             {
-              "id": "src-9f4d61c5a7",
-              "name": "ChuoiChienTV",
+              "id": "src-477baac415",
+              "name": "PhaLangTV",
               "contents": [
                 {
-                  "id": "ct-9f4d61c5a7",
-                  "name": "Trường Tươi Đồng Nai vs Song Lam Nghe An",
+                  "id": "ct-477baac415",
+                  "name": "Bình Phước vs Sông Lam Nghệ An",
                   "streams": [
                     {
-                      "id": "st-9f4d61c5a7",
-                      "name": "CC",
+                      "id": "st-477baac415",
+                      "name": "PL",
                       "stream_links": [
                         {
-                          "id": "lnk-b14bc05945",
-                          "name": "Chuối Già HD1",
+                          "id": "lnk-77a16f9f7c",
+                          "name": "LÝ LA LÀNG",
                           "type": "hls",
                           "default": true,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoigia/playlist.m3u8",
+                          "url": "https://pull.digitalcdn.net/live/240730096bc84b8caad6e58b69a4b149/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-c65a624da2",
-                          "name": "Chuối Già HD2",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoigiahd/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-2a46d78baf",
-                          "name": "Chuối Già FHD",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoigiahd/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
+                              "value": "https://phalang.live/"
                             },
                             {
                               "key": "User-Agent",
@@ -1647,13 +1507,13 @@
             }
           ],
           "org_metadata": {
-            "league": "V.League 1",
-            "team_a": "Trường Tươi Đồng Nai",
-            "team_b": "Song Lam Nghe An",
-            "logo_a": "https://media.chuoichientv.net/media/20251121_155919_59876ece.png",
-            "logo_b": "https://media.chuoichientv.net/media/20250817_040514_e14149ab.png",
+            "league": "Vietnam National Champion League",
+            "team_a": "Bình Phước",
+            "team_b": "Sông Lam Nghệ An",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/4wyrn4he7kjq86p/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/dj2ryohkz16q1zp/image/small",
             "time": "18:00 20/12",
-            "blv": "Chuối Già",
+            "blv": "LÝ LA LÀNG",
             "is_live": true,
             "cate_type": "football"
           },
@@ -1661,7 +1521,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1633970_c0af60c0_20261220.png?v=c0af60c0",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/ednm9whw1xlxryo_eb8f7758_20261220.png?v=eb8f7758",
             "width": 1600,
             "height": 1200
           }
@@ -2098,11 +1958,11 @@
                       "name": "GV",
                       "stream_links": [
                         {
-                          "id": "lnk-b3a007f058",
-                          "name": "Ben",
+                          "id": "lnk-dd782c8788",
+                          "name": "Chồn",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797690149_hd/1797690149_hd@720p.m3u8",
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797771067_hd/1797771067_hd@720p.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -2284,7 +2144,7 @@
             "logo_a": "https://images.keovip88.net/images/teams/sunderland-afc.png",
             "logo_b": "https://images.keovip88.net/images/teams/crystal-palace.png",
             "time": "21:00 20/12",
-            "blv": "Ben",
+            "blv": "Chồn",
             "is_live": false,
             "cate_type": "football"
           },
