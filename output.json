@@ -959,7 +959,7 @@
     },
     {
       "id": "grp-bóng-đá",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -1206,6 +1206,81 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a50cc820fc8fb3914f_79c28179_20261221.png?v=79c28179",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "xc-599201e196",
+          "name": "Isenmulang Kalteng vs PSM Makassar | 15:30 21/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-599201e196",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-599201e196",
+                  "name": "Isenmulang Kalteng vs PSM Makassar",
+                  "streams": [
+                    {
+                      "id": "st-599201e196",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e3b4108ed2",
+                          "name": "BLV Khô Cay",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Liga 1",
+            "team_a": "Isenmulang Kalteng",
+            "team_b": "PSM Makassar",
+            "logo_a": "https://apiv3.apifootball.com/badges/37768_adhyaksa.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/445_psm-makassar.jpg",
+            "time": "15:30",
+            "date": "21/12",
+            "blv": "BLV Khô Cay",
+            "is_live": true,
+            "cate_type": "football",
+            "status": "live",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/101328_f5afc5e5_20261221.png?v=f5afc5e5",
             "width": 1600,
             "height": 1200
           }
@@ -4182,81 +4257,6 @@
           }
         },
         {
-          "id": "xc-599201e196",
-          "name": "Isenmulang Kalteng vs PSM Makassar | 15:30 21/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-599201e196",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-599201e196",
-                  "name": "Isenmulang Kalteng vs PSM Makassar",
-                  "streams": [
-                    {
-                      "id": "st-599201e196",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-e3b4108ed2",
-                          "name": "BLV Khô Cay",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Liga 1",
-            "team_a": "Isenmulang Kalteng",
-            "team_b": "PSM Makassar",
-            "logo_a": "https://apiv3.apifootball.com/badges/37768_adhyaksa.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/445_psm-makassar.jpg",
-            "time": "15:30",
-            "date": "21/12",
-            "blv": "BLV Khô Cay",
-            "is_live": false,
-            "cate_type": "football",
-            "status": "scheduled",
-            "home_score": 0,
-            "away_score": 0
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/101328_f5afc5e5_20261221.png?v=f5afc5e5",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "xc-4fa62ab87e",
           "name": "Dewa United vs Bali United | 15:30 22/12",
           "type": "single",
@@ -6519,7 +6519,7 @@
     },
     {
       "id": "grp-billiards",
-      "name": "🎱 Billiards (3 LIVE)",
+      "name": "🎱 Billiards (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -6736,6 +6736,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-ab43dadbe4_a626fadb_20261221.png?v=a626fadb",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-b4e99e74c6",
+          "name": "Khải tony vs Trung lạng sơn | GIÀNG A PHỌ",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-b4e99e74c6",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-b4e99e74c6",
+                  "name": "Khải tony vs Trung lạng sơn",
+                  "streams": [
+                    {
+                      "id": "st-b4e99e74c6",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-b4e99e74c6",
+                          "name": "GIÀNG A PHỌ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11744/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "ĐỊCH BILLIARDS & SNOOKER QUỐC GIA",
+            "team_a": "Khải tony",
+            "team_b": "Trung lạng sơn",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797840974068_Screenshot%202026-11-19%20180418.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797840975805_Screenshot%202026-11-19%20180418.png",
+            "time": "15:15 21/12",
+            "blv": "GIÀNG A PHỌ",
+            "is_live": true,
+            "time_sort": 1797840900,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-b4e99e74c6_7775c666_20261221.png?v=7775c666",
             "width": 1600,
             "height": 1200
           }
