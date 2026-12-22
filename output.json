@@ -959,11 +959,152 @@
     },
     {
       "id": "grp-bóng-đá",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
+        {
+          "id": "gv-c612bac1a5",
+          "name": "Sporting Braga vs Academico Viseu | 01:45 23/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-c612bac1a5",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-c612bac1a5",
+                  "name": "Sporting Braga vs Academico Viseu",
+                  "streams": [
+                    {
+                      "id": "st-c612bac1a5",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-d8fe12aae6",
+                          "name": "Tèo",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797701010_hd/1797701010_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "src-5fe610e9e7",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-5fe610e9e7",
+                  "name": "Braga vs Academico Viseu",
+                  "streams": [
+                    {
+                      "id": "st-5fe610e9e7",
+                      "name": "PhaoHoa - BLV Tam Mao",
+                      "stream_links": [
+                        {
+                          "id": "lnk-bf1530e1ae",
+                          "name": "BLV Tam Mao",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "src-c713453552",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-c713453552",
+                  "name": "Sporting Braga vs Viseu",
+                  "streams": [
+                    {
+                      "id": "st-c713453552",
+                      "name": "Phalang - LÝ LẠNH LÙNG",
+                      "stream_links": [
+                        {
+                          "id": "lnk-8f8ed5736a",
+                          "name": "LÝ LẠNH LÙNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/e9324f23e7664aed96dec3e95f95b3ad/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG Bồ Đào Nha",
+            "team_a": "Sporting Braga",
+            "team_b": "Academico Viseu",
+            "logo_a": "https://images.keovip88.net/images/teams/sporting-braga.png",
+            "logo_b": "https://images.keovip88.net/images/teams/viseu.png",
+            "time": "01:45 23/12",
+            "blv": "Tèo",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a90cc820fc8fb395b0_ffe65c8d_20261223.png?v=ffe65c8d",
+            "width": 1600,
+            "height": 1200
+          }
+        },
         {
           "id": "xc-f6e0cc7c35",
           "name": "Fenerbahce vs 24 Erzincanspor | 00:30 23/12",
@@ -1315,147 +1456,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/zp5rzgh372gpq82_4924e634_20261223.png?v=4924e634",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-c612bac1a5",
-          "name": "Sporting Braga vs Academico Viseu | 01:45 23/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-c612bac1a5",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-c612bac1a5",
-                  "name": "Sporting Braga vs Academico Viseu",
-                  "streams": [
-                    {
-                      "id": "st-c612bac1a5",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-d8fe12aae6",
-                          "name": "Tèo",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797701010_hd/1797701010_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "src-5fe610e9e7",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-5fe610e9e7",
-                  "name": "Braga vs Academico Viseu",
-                  "streams": [
-                    {
-                      "id": "st-5fe610e9e7",
-                      "name": "PhaoHoa - BLV Tam Mao",
-                      "stream_links": [
-                        {
-                          "id": "lnk-bf1530e1ae",
-                          "name": "BLV Tam Mao",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "src-c713453552",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-c713453552",
-                  "name": "Sporting Braga vs Viseu",
-                  "streams": [
-                    {
-                      "id": "st-c713453552",
-                      "name": "Phalang - LÝ LẠNH LÙNG",
-                      "stream_links": [
-                        {
-                          "id": "lnk-8f8ed5736a",
-                          "name": "LÝ LẠNH LÙNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/e9324f23e7664aed96dec3e95f95b3ad/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Bồ Đào Nha",
-            "team_a": "Sporting Braga",
-            "team_b": "Academico Viseu",
-            "logo_a": "https://images.keovip88.net/images/teams/sporting-braga.png",
-            "logo_b": "https://images.keovip88.net/images/teams/viseu.png",
-            "time": "01:45 23/12",
-            "blv": "Tèo",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a90cc820fc8fb395b0_ffe65c8d_20261223.png?v=ffe65c8d",
             "width": 1600,
             "height": 1200
           }
