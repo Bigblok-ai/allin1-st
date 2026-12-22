@@ -959,7 +959,7 @@
     },
     {
       "id": "grp-bóng-đá",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -1350,6 +1350,164 @@
           }
         },
         {
+          "id": "gv-c690060a38",
+          "name": "Persijap Jepara vs Persija Jakarta | 19:00 22/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-c690060a38",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-c690060a38",
+                  "name": "Persijap Jepara vs Persija Jakarta",
+                  "streams": [
+                    {
+                      "id": "st-c690060a38",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-0b20a0dc6d",
+                          "name": "Tỵ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797791588_hd/1797791588_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "src-b6f3ec635d",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-b6f3ec635d",
+                  "name": "Persijap Jepara vs Persija Jakarta",
+                  "streams": [
+                    {
+                      "id": "st-b6f3ec635d",
+                      "name": "PhaoHoa - BLV Khô Mật",
+                      "stream_links": [
+                        {
+                          "id": "lnk-88fe1a05f9",
+                          "name": "BLV Khô Mật 1",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_b30ba5315c/index.m3u8?token=ZNaU8SPI--3-JASIZXv-JImAVGukJOEv6T9_GMWMfU0&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "lnk-d2d164212f",
+                          "name": "BLV Khô Mật 2",
+                          "type": "httpflv",
+                          "default": false,
+                          "url": "https://live.khoga.space/live/livehub13.flv",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "src-0e00758dd1",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-0e00758dd1",
+                  "name": "Persijap Jepara vs Persija Jakarta",
+                  "streams": [
+                    {
+                      "id": "st-0e00758dd1",
+                      "name": "Phalang - LÝ LẾU LỀU",
+                      "stream_links": [
+                        {
+                          "id": "lnk-8eff2a5b5b",
+                          "name": "LÝ LẾU LỀU",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/33db40842eeb40a989daf834d7d71017/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG Indonesia",
+            "team_a": "Persijap Jepara",
+            "team_b": "Persija Jakarta",
+            "logo_a": "https://images.keovip88.net/images/teams/persijap-jepara.png",
+            "logo_b": "https://images.keovip88.net/images/teams/persija-jakarta.png",
+            "time": "19:00 22/12",
+            "blv": "Tỵ",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a70cc820fc8fb393de_e0442050_20261222.png?v=e0442050",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "pl-9409cbec7d",
           "name": "Hoàng Anh Gia Lai vs HL Hà Tĩnh | 17:00 22/12",
           "type": "single",
@@ -1662,164 +1820,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a70cc820fc8fb393d6_999894e7_20261222.png?v=999894e7",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-c690060a38",
-          "name": "Persijap Jepara vs Persija Jakarta | 19:00 22/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-c690060a38",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-c690060a38",
-                  "name": "Persijap Jepara vs Persija Jakarta",
-                  "streams": [
-                    {
-                      "id": "st-c690060a38",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-0b20a0dc6d",
-                          "name": "Tỵ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797791588_hd/1797791588_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "src-b6f3ec635d",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-b6f3ec635d",
-                  "name": "Persijap Jepara vs Persija Jakarta",
-                  "streams": [
-                    {
-                      "id": "st-b6f3ec635d",
-                      "name": "PhaoHoa - BLV Khô Mật",
-                      "stream_links": [
-                        {
-                          "id": "lnk-88fe1a05f9",
-                          "name": "BLV Khô Mật 1",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_b30ba5315c/index.m3u8?token=ZNaU8SPI--3-JASIZXv-JImAVGukJOEv6T9_GMWMfU0&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-d2d164212f",
-                          "name": "BLV Khô Mật 2",
-                          "type": "httpflv",
-                          "default": false,
-                          "url": "https://live.khoga.space/live/livehub13.flv",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "src-0e00758dd1",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-0e00758dd1",
-                  "name": "Persijap Jepara vs Persija Jakarta",
-                  "streams": [
-                    {
-                      "id": "st-0e00758dd1",
-                      "name": "Phalang - LÝ LẾU LỀU",
-                      "stream_links": [
-                        {
-                          "id": "lnk-8eff2a5b5b",
-                          "name": "LÝ LẾU LỀU",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/33db40842eeb40a989daf834d7d71017/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Indonesia",
-            "team_a": "Persijap Jepara",
-            "team_b": "Persija Jakarta",
-            "logo_a": "https://images.keovip88.net/images/teams/persijap-jepara.png",
-            "logo_b": "https://images.keovip88.net/images/teams/persija-jakarta.png",
-            "time": "19:00 22/12",
-            "blv": "Tỵ",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a70cc820fc8fb393de_e0442050_20261222.png?v=e0442050",
             "width": 1600,
             "height": 1200
           }
@@ -6555,7 +6555,7 @@
     },
     {
       "id": "grp-bóng-chuyền",
-      "name": "🏐 Bóng Chuyền (3 LIVE)",
+      "name": "🏐 Bóng Chuyền (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -6774,6 +6774,77 @@
           }
         },
         {
+          "id": "pl-2febc4632f",
+          "name": "Eczacibasi Women vs THY Women | 19:00 22/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-2febc4632f",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-2febc4632f",
+                  "name": "Eczacibasi Women vs THY Women",
+                  "streams": [
+                    {
+                      "id": "st-2febc4632f",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-a9af1272c6",
+                          "name": "LÃM LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/826ff451d8eb4b64bc336b858b2fa722/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Sultanlar Ligi Women",
+            "team_a": "Eczacibasi Women",
+            "team_b": "THY Women",
+            "logo_a": "https://static.flashscore.com/res/image/data/6wWfI3zB-jm1g2SD5.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/Y3rwfVil-hbCWshlB.png",
+            "time": "19:00 22/12",
+            "blv": "LÃM LÀNG",
+            "is_live": true,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/27e7ac7e729344a4bf415af3f7403c7f_e1fa6f76_20261222.png?v=e1fa6f76",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-0807fe7284",
           "name": "Eczacibasi Nữ vs THY Nữ | 19:00 22/12",
           "type": "single",
@@ -6840,77 +6911,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/kambyqkl5ddz_a7294067_20261222.png?v=a7294067",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "pl-2febc4632f",
-          "name": "Eczacibasi Women vs THY Women | 19:00 22/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-2febc4632f",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-2febc4632f",
-                  "name": "Eczacibasi Women vs THY Women",
-                  "streams": [
-                    {
-                      "id": "st-2febc4632f",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-a9af1272c6",
-                          "name": "LÃM LÀNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/826ff451d8eb4b64bc336b858b2fa722/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Sultanlar Ligi Women",
-            "team_a": "Eczacibasi Women",
-            "team_b": "THY Women",
-            "logo_a": "https://static.flashscore.com/res/image/data/6wWfI3zB-jm1g2SD5.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/Y3rwfVil-hbCWshlB.png",
-            "time": "19:00 22/12",
-            "blv": "LÃM LÀNG",
-            "is_live": false,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/27e7ac7e729344a4bf415af3f7403c7f_e1fa6f76_20261222.png?v=e1fa6f76",
             "width": 1600,
             "height": 1200
           }
