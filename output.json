@@ -959,7 +959,7 @@
     },
     {
       "id": "grp-bóng-đá",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -1338,6 +1338,77 @@
           }
         },
         {
+          "id": "pl-9409cbec7d",
+          "name": "Hoàng Anh Gia Lai vs HL Hà Tĩnh | 17:00 22/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-9409cbec7d",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-9409cbec7d",
+                  "name": "Hoàng Anh Gia Lai vs HL Hà Tĩnh",
+                  "streams": [
+                    {
+                      "id": "st-9409cbec7d",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-cdd5255f32",
+                          "name": "LÝ LONG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/1b417eace5fe4596a49ae221b65dad97/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Vietnam National Champion League",
+            "team_a": "Hoàng Anh Gia Lai",
+            "team_b": "HL Hà Tĩnh",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/l965mkyhpy5r1ge/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/318q66h06dgqo9j/image/small",
+            "time": "17:00 22/12",
+            "blv": "LÝ LONG",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/dn1m1ghl67d9moe_2c9f22c1_20261222.png?v=2c9f22c1",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-8aef0ae552",
           "name": "Hoàng Anh Gia Lai vs Hồng Lĩnh Hà Tĩnh | 17:00 22/12",
           "type": "single",
@@ -1508,77 +1579,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477a70cc820fc8fb393a4_b63a774d_20261222.png?v=b63a774d",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "pl-9409cbec7d",
-          "name": "Hoàng Anh Gia Lai vs HL Hà Tĩnh | 17:00 22/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-9409cbec7d",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-9409cbec7d",
-                  "name": "Hoàng Anh Gia Lai vs HL Hà Tĩnh",
-                  "streams": [
-                    {
-                      "id": "st-9409cbec7d",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-cdd5255f32",
-                          "name": "LÝ LONG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/1b417eace5fe4596a49ae221b65dad97/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Vietnam National Champion League",
-            "team_a": "Hoàng Anh Gia Lai",
-            "team_b": "HL Hà Tĩnh",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/l965mkyhpy5r1ge/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/318q66h06dgqo9j/image/small",
-            "time": "17:00 22/12",
-            "blv": "LÝ LONG",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/dn1m1ghl67d9moe_2c9f22c1_20261222.png?v=2c9f22c1",
             "width": 1600,
             "height": 1200
           }
@@ -6134,7 +6134,7 @@
     },
     {
       "id": "grp-billiards",
-      "name": "🎱 Billiards (5 LIVE)",
+      "name": "🎱 Billiards (6 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -6500,6 +6500,78 @@
           }
         },
         {
+          "id": "chtv-c18d0c6a25",
+          "name": "việt anh vs hoàng PT | Đại Kê",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-c18d0c6a25",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-c18d0c6a25",
+                  "name": "việt anh vs hoàng PT",
+                  "streams": [
+                    {
+                      "id": "st-c18d0c6a25",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c18d0c6a25",
+                          "name": "Đại Kê",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11792/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VÔ ĐỊCH BILLIARDS & SNOOKER QUỐC GIA",
+            "team_a": "việt anh",
+            "team_b": "hoàng PT",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1797930626352_Screenshot%202026-11-19%20180418.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1797930628246_Screenshot%202026-11-19%20180418.png",
+            "time": "16:10 22/12",
+            "blv": "Đại Kê",
+            "is_live": true,
+            "time_sort": 1797930600,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-c18d0c6a25_5a57d06e_20261222.png?v=5a57d06e",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "chtv-475af23c2e",
           "name": "Bùi Trường An vs Nguyễn Minh Sơn | 15:55 22/12",
           "type": "single",
@@ -6575,11 +6647,82 @@
     },
     {
       "id": "grp-bóng-chuyền",
-      "name": "🏐 Bóng Chuyền",
+      "name": "🏐 Bóng Chuyền (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
+        {
+          "id": "pl-4ce5db0175",
+          "name": "Aras Kargo Women vs Fenerbahce Women | 17:00 22/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-4ce5db0175",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-4ce5db0175",
+                  "name": "Aras Kargo Women vs Fenerbahce Women",
+                  "streams": [
+                    {
+                      "id": "st-4ce5db0175",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-2f4021d4c2",
+                          "name": "LÝ LIỀU LĨNH",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/a9394000cbbc4bfaa38f84230deb3569/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Sultanlar Ligi Women",
+            "team_a": "Aras Kargo Women",
+            "team_b": "Fenerbahce Women",
+            "logo_a": "https://static.flashscore.com/res/image/data/OlaTX8Xg-OWRI6OC5.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/IROBodZA-z9Ihsud3.png",
+            "time": "17:00 22/12",
+            "blv": "LÝ LIỀU LĨNH",
+            "is_live": true,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/c86dd13b43514481ae70fa60e4df1397_1ef0a249_20261222.png?v=1ef0a249",
+            "width": 1600,
+            "height": 1200
+          }
+        },
         {
           "id": "gv-11d10ecf47",
           "name": "GS Caltex Nữ vs Expressway Co Nữ | 17:00 22/12",
@@ -6718,77 +6861,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/vu6w6nuyd2kf_9f80111b_20261222.png?v=9f80111b",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "pl-4ce5db0175",
-          "name": "Aras Kargo Women vs Fenerbahce Women | 17:00 22/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-4ce5db0175",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-4ce5db0175",
-                  "name": "Aras Kargo Women vs Fenerbahce Women",
-                  "streams": [
-                    {
-                      "id": "st-4ce5db0175",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-2f4021d4c2",
-                          "name": "LÝ LIỀU LĨNH",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/a9394000cbbc4bfaa38f84230deb3569/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Sultanlar Ligi Women",
-            "team_a": "Aras Kargo Women",
-            "team_b": "Fenerbahce Women",
-            "logo_a": "https://static.flashscore.com/res/image/data/OlaTX8Xg-OWRI6OC5.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/IROBodZA-z9Ihsud3.png",
-            "time": "17:00 22/12",
-            "blv": "LÝ LIỀU LĨNH",
-            "is_live": false,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/c86dd13b43514481ae70fa60e4df1397_1ef0a249_20261222.png?v=1ef0a249",
             "width": 1600,
             "height": 1200
           }
