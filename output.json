@@ -959,7 +959,7 @@
     },
     {
       "id": "grp-bóng-đá",
-      "name": "⚽ Bóng Đá (5 LIVE)",
+      "name": "⚽ Bóng Đá (6 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -1443,8 +1443,8 @@
           }
         },
         {
-          "id": "pl-ec64936493",
-          "name": "Terengganu FC vs Kuching City FC | 20:00 23/12",
+          "id": "cc-ac37909a7d",
+          "name": "Hajer vs Damac | 21:35 23/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -1454,77 +1454,6 @@
               "position": "top-left",
               "color": "#00000080",
               "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-ec64936493",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-ec64936493",
-                  "name": "Terengganu FC vs Kuching City FC",
-                  "streams": [
-                    {
-                      "id": "st-ec64936493",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-1a641206c2",
-                          "name": "LÝ LẦY LỘI",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/4ff8023c5f2f4b2481e1ddcc3e6b0ef2/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Malaysian Super League",
-            "team_a": "Terengganu FC",
-            "team_b": "Kuching City FC",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/jw2r09hl0gyrz84/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/vjxm8ghgzx3r6od/image/small",
-            "time": "20:00 23/12",
-            "blv": "LÝ LẦY LỘI",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/y39mp1h6lo7pmoj_909fcd31_20261223.png?v=909fcd31",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "cc-ac37909a7d",
-          "name": "Hajer vs Damac | 21:35 23/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
             }
           ],
           "sources": [
@@ -1606,7 +1535,7 @@
             "logo_b": "https://media.chuoichientv.net/media/uploads/20250623_134005_f85c2439.png",
             "time": "21:35 23/12",
             "blv": "Chuối Nhỏ",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -1614,6 +1543,77 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1604107_f4e5cbfa_20261223.png?v=f4e5cbfa",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-ec64936493",
+          "name": "Terengganu FC vs Kuching City FC | 20:00 23/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-ec64936493",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-ec64936493",
+                  "name": "Terengganu FC vs Kuching City FC",
+                  "streams": [
+                    {
+                      "id": "st-ec64936493",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-1a641206c2",
+                          "name": "LÝ LẦY LỘI",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/4ff8023c5f2f4b2481e1ddcc3e6b0ef2/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Malaysian Super League",
+            "team_a": "Terengganu FC",
+            "team_b": "Kuching City FC",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/jw2r09hl0gyrz84/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/vjxm8ghgzx3r6od/image/small",
+            "time": "20:00 23/12",
+            "blv": "LÝ LẦY LỘI",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/y39mp1h6lo7pmoj_909fcd31_20261223.png?v=909fcd31",
             "width": 1600,
             "height": 1200
           }
@@ -5238,7 +5238,7 @@
     },
     {
       "id": "grp-billiards",
-      "name": "🎱 Billiards (4 LIVE)",
+      "name": "🎱 Billiards (5 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -5533,16 +5533,16 @@
         },
         {
           "id": "chtv-6a3b524b30",
-          "name": "Kiên Magic vs Khải tóc ngắn | 21:13 23/12 | VÁNG",
+          "name": "Kiên Magic vs Khải tóc ngắn | VÁNG",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -5590,7 +5590,7 @@
             "logo_b": "https://cdn-choangtv.com/img/logo/1798034867026_Screenshot%202026-11-19%20180418.png",
             "time": "21:13 23/12",
             "blv": "VÁNG",
-            "is_live": false,
+            "is_live": true,
             "time_sort": 1798035180,
             "cate_type": "billiards"
           },
