@@ -931,7 +931,7 @@
     },
     {
       "id": "grp-bóng-đá",
-      "name": "⚽ Bóng Đá (4 LIVE)",
+      "name": "⚽ Bóng Đá (5 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -1381,6 +1381,77 @@
           }
         },
         {
+          "id": "pl-bf36475d18",
+          "name": "Goztepe vs Corum FK | 21:00 24/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-bf36475d18",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-bf36475d18",
+                  "name": "Goztepe vs Corum FK",
+                  "streams": [
+                    {
+                      "id": "st-bf36475d18",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-66fa7ffbc4",
+                          "name": "LÝ LÈO",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/e803986f9b2444fa839416531738623b/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Turkish Cup",
+            "team_a": "Goztepe",
+            "team_b": "Corum FK",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/x7lm7phkw15m2wd/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/k82rekh98ylrepz/image/small",
+            "time": "21:00 24/12",
+            "blv": "LÝ LÈO",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/l5ergphk35wkr8k_3e7b64dd_20261224.png?v=3e7b64dd",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "cc-9c005bcacc",
           "name": "Goztepe vs Yeni Çorumspor | 21:00 24/12",
           "type": "single",
@@ -1481,77 +1552,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1654404_6abab1ae_20261224.png?v=6abab1ae",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "pl-bf36475d18",
-          "name": "Goztepe vs Corum FK | 21:00 24/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-bf36475d18",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-bf36475d18",
-                  "name": "Goztepe vs Corum FK",
-                  "streams": [
-                    {
-                      "id": "st-bf36475d18",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-66fa7ffbc4",
-                          "name": "LÝ LÈO",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/e803986f9b2444fa839416531738623b/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Turkish Cup",
-            "team_a": "Goztepe",
-            "team_b": "Corum FK",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/x7lm7phkw15m2wd/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/k82rekh98ylrepz/image/small",
-            "time": "21:00 24/12",
-            "blv": "LÝ LÈO",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/l5ergphk35wkr8k_3e7b64dd_20261224.png?v=3e7b64dd",
             "width": 1600,
             "height": 1200
           }
@@ -4667,82 +4667,11 @@
     },
     {
       "id": "grp-bóng-chuyền",
-      "name": "🏐 Bóng Chuyền (1 LIVE)",
+      "name": "🏐 Bóng Chuyền",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-29fc82c39e",
-          "name": "Vĩnh Long vs TP Đồng Nai | 19:00 24/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-29fc82c39e",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-29fc82c39e",
-                  "name": "Vĩnh Long vs TP Đồng Nai",
-                  "streams": [
-                    {
-                      "id": "st-29fc82c39e",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-713e9e83ed",
-                          "name": "LÝ LIỀU LĨNH",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/0dc4c34750c54bbdb5e08c2d0b917e6a/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Hạng A Quốc Gia 2026 Nam",
-            "team_a": "Vĩnh Long",
-            "team_b": "TP Đồng Nai",
-            "logo_a": "https://thumb.wikimedia.org/wikipedia/vi/thumb/7/7d/Logo_t%E1%BB%89nh_V%C4%A9nh_Long.svg/250px-Logo_t%E1%BB%89nh_V%C4%A9nh_Long.svg.png",
-            "logo_b": "https://thumb.wikimedia.org/wikipedia/vi/thumb/d/db/Logo_Dong_Nai.svg/250px-Logo_Dong_Nai.svg.png",
-            "time": "19:00 24/12",
-            "blv": "LÝ LIỀU LĨNH",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/3ea223befd614c748fea0a12555ee517_3792b793_20261224.png?v=3792b793",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-4a48edd374",
           "name": "Daejeon JKJ Nữ vs GS Caltex Nữ | 14:00 25/12",
