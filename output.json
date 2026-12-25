@@ -931,11 +931,116 @@
     },
     {
       "id": "grp-bóng-đá",
-      "name": "⚽ Bóng Đá",
+      "name": "⚽ Bóng Đá (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
+        {
+          "id": "cc-c905d4f97d",
+          "name": "Wofoo Tai Po vs Eastern | 14:00 25/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-c905d4f97d",
+              "name": "ChuoiChienTV",
+              "contents": [
+                {
+                  "id": "ct-c905d4f97d",
+                  "name": "Wofoo Tai Po vs Eastern",
+                  "streams": [
+                    {
+                      "id": "st-c905d4f97d",
+                      "name": "CC",
+                      "stream_links": [
+                        {
+                          "id": "lnk-96219b047b",
+                          "name": "Chuối Nhỏ HD1",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://fhd-01.cctvsignal.xyz/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "lnk-706932a60e",
+                          "name": "Chuối Nhỏ HD2",
+                          "type": "hls",
+                          "default": false,
+                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://fhd-01.cctvsignal.xyz/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "lnk-ceeb11f873",
+                          "name": "Chuối Nhỏ FHD",
+                          "type": "hls",
+                          "default": false,
+                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://fhd-01.cctvsignal.xyz/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Senior Shield",
+            "team_a": "Wofoo Tai Po",
+            "team_b": "Eastern",
+            "logo_a": "https://media.chuoichientv.net/media/uploads/20250623_130647_3a27cac2.png",
+            "logo_b": "https://media.chuoichientv.net/media/uploads/20250623_130646_8e3fd369.png",
+            "time": "14:00 25/12",
+            "blv": "Chuối Nhỏ",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1647261_7b7d99df_20261225.png?v=7b7d99df",
+            "width": 1600,
+            "height": 1200
+          }
+        },
         {
           "id": "cc-204f34dd55",
           "name": "Ayeyawady United vs Shan United | 16:00 25/12",
@@ -1374,41 +1479,6 @@
               ]
             },
             {
-              "id": "src-a1e54c6056",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-a1e54c6056",
-                  "name": "Cong An Ha Noi vs Bac Ninh",
-                  "streams": [
-                    {
-                      "id": "st-a1e54c6056",
-                      "name": "PhaoHoa - BLV Khô Cóc",
-                      "stream_links": [
-                        {
-                          "id": "lnk-484b46424a",
-                          "name": "BLV Khô Cóc",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_22ba35ebaa/index.m3u8?token=rnGiAKd7Ef-B1Q39PpqAGJSIrNI8dj2Sz-3IRtLMfUs",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
               "id": "src-33123758a4",
               "name": "ChuoiChienTV",
               "contents": [
@@ -1570,41 +1640,6 @@
                             {
                               "key": "Referer",
                               "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "src-17b5a13a3e",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-17b5a13a3e",
-                  "name": "Al Jazira vs Al Dhafra",
-                  "streams": [
-                    {
-                      "id": "st-17b5a13a3e",
-                      "name": "PhaoHoa - Khầy Lương Khô",
-                      "stream_links": [
-                        {
-                          "id": "lnk-245e47f94f",
-                          "name": "Khầy Lương Khô",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_f64016ed85/index.m3u8?token=2zFHBLZ7ZQ-fbhTLWfwNITX5zZlxj49JwHBeBRcyALM&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
                             },
                             {
                               "key": "User-Agent",
@@ -2096,8 +2131,8 @@
           }
         },
         {
-          "id": "gv-1eeec3dafa",
-          "name": "Shabab Al Ahli vs Al Wahda | 22:40 25/12",
+          "id": "cc-d804c0a1da",
+          "name": "Shabab Al Ahli Dubai vs Al Wahda FC | 22:35 25/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -2110,446 +2145,6 @@
             }
           ],
           "sources": [
-            {
-              "id": "src-1eeec3dafa",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-1eeec3dafa",
-                  "name": "Shabab Al Ahli vs Al Wahda",
-                  "streams": [
-                    {
-                      "id": "st-1eeec3dafa",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-f3f260729d",
-                          "name": "Ngọng",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798047789_hd/1798047789_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG UAE",
-            "team_a": "Shabab Al Ahli",
-            "team_b": "Al Wahda",
-            "logo_a": "https://images.keovip88.net/images/teams/shabab-al-ahli.png",
-            "logo_b": "https://images.keovip88.net/images/teams/al-wahdauae.png",
-            "time": "22:40 25/12",
-            "blv": "Ngọng",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477ad0cc820fc8fb39b4d_190a2d56_20261225.png?v=190a2d56",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "xc-b145b67606",
-          "name": "Bali United vs Persebaya | 15:30 26/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-b145b67606",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-b145b67606",
-                  "name": "Bali United vs Persebaya",
-                  "streams": [
-                    {
-                      "id": "st-b145b67606",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-30546710d8",
-                          "name": "BLV Xôi Gấc 1",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_5e3f2549e4/index.m3u8?token=pCk_XLBJTDboKaC3LME17XPjU4pgaPXEOkc_CroCj0U&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-f6cba213a8",
-                          "name": "BLV Xôi Gấc 2",
-                          "type": "httpflv",
-                          "default": false,
-                          "url": "https://live.khoga.space/live/livehub11.flv",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Liga 1",
-            "team_a": "Bali United",
-            "team_b": "Persebaya",
-            "logo_a": "https://apiv3.apifootball.com/badges/444_bali-united.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/4727_persebaya-surabaya.jpg",
-            "time": "15:30",
-            "date": "26/12",
-            "blv": "BLV Xôi Gấc",
-            "is_live": false,
-            "cate_type": "football",
-            "status": "scheduled",
-            "home_score": 0,
-            "away_score": 0
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102133_1178c22a_20261225.png?v=1178c22a",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "xc-87e39bd029",
-          "name": "WS Wanderers vs Newcastle Jets | 15:40 26/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-87e39bd029",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-87e39bd029",
-                  "name": "WS Wanderers vs Newcastle Jets",
-                  "streams": [
-                    {
-                      "id": "st-87e39bd029",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-bf1530e1ae",
-                          "name": "BLV Tam Mao",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "A-League Men",
-            "team_a": "WS Wanderers",
-            "team_b": "Newcastle Jets",
-            "logo_a": "https://apiv3.apifootball.com/badges/1051_western-sydney-wanderers.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/1056_newcastle-jets-fc.jpg",
-            "time": "15:40",
-            "date": "26/12",
-            "blv": "BLV Tam Mao",
-            "is_live": false,
-            "cate_type": "football",
-            "status": "scheduled",
-            "home_score": 0,
-            "away_score": 0
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102138_807d4163_20261225.png?v=807d4163",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "xc-3092e713da",
-          "name": "Sheffield Utd vs Middlesbrough | 19:30 26/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-3092e713da",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-3092e713da",
-                  "name": "Sheffield Utd vs Middlesbrough",
-                  "streams": [
-                    {
-                      "id": "st-3092e713da",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-bf1530e1ae",
-                          "name": "BLV Tam Mao",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Championship",
-            "team_a": "Sheffield Utd",
-            "team_b": "Middlesbrough",
-            "logo_a": "https://apiv3.apifootball.com/badges/3074_sheffield-united.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/3425_middlesbrough.jpg",
-            "time": "19:30",
-            "date": "26/12",
-            "blv": "BLV Tam Mao",
-            "is_live": false,
-            "cate_type": "football",
-            "status": "scheduled",
-            "home_score": 0,
-            "away_score": 0
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102161_7217bd70_20261225.png?v=7217bd70",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "xc-8d5e46b64d",
-          "name": "Tottenham vs Bournemouth | 22:00 26/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-8d5e46b64d",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-8d5e46b64d",
-                  "name": "Tottenham vs Bournemouth",
-                  "streams": [
-                    {
-                      "id": "st-8d5e46b64d",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-245e47f94f",
-                          "name": "Khầy Lương Khô",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_f64016ed85/index.m3u8?token=2zFHBLZ7ZQ-fbhTLWfwNITX5zZlxj49JwHBeBRcyALM&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Premier League",
-            "team_a": "Tottenham",
-            "team_b": "Bournemouth",
-            "logo_a": "https://apiv3.apifootball.com/badges/164_tottenham-hotspur.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/3071_afc-bournemouth.jpg",
-            "time": "22:00",
-            "date": "26/12",
-            "blv": "Khầy Lương Khô",
-            "is_live": false,
-            "cate_type": "football",
-            "status": "scheduled",
-            "home_score": 0,
-            "away_score": 0
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102335_c28a5b1b_20261225.png?v=c28a5b1b",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "xc-fd0c163983",
-          "name": "Shabab Al-Ahli Dubai vs Al Wahda | 22:35 25/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-fd0c163983",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-fd0c163983",
-                  "name": "Shabab Al-Ahli Dubai vs Al Wahda",
-                  "streams": [
-                    {
-                      "id": "st-fd0c163983",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-88fe1a05f9",
-                          "name": "BLV Khô Mật 1",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_b30ba5315c/index.m3u8?token=ZNaU8SPI--3-JASIZXv-JImAVGukJOEv6T9_GMWMfU0&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-d2d164212f",
-                          "name": "BLV Khô Mật 2",
-                          "type": "httpflv",
-                          "default": false,
-                          "url": "https://live.khoga.space/live/livehub13.flv",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
             {
               "id": "src-d804c0a1da",
               "name": "ChuoiChienTV",
@@ -2560,7 +2155,7 @@
                   "streams": [
                     {
                       "id": "st-d804c0a1da",
-                      "name": "CCport - Chuối Lá",
+                      "name": "CC",
                       "stream_links": [
                         {
                           "id": "lnk-15d5e70700",
@@ -2656,25 +2251,92 @@
             }
           ],
           "org_metadata": {
-            "league": "Pro League",
-            "team_a": "Shabab Al-Ahli Dubai",
-            "team_b": "Al Wahda",
-            "logo_a": "https://apiv3.apifootball.com/badges/364_shabab-al-ahli.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/393_al-wahda.jpg",
-            "time": "22:35",
-            "date": "25/12",
-            "blv": "BLV Khô Mật",
+            "league": "UAE Pro League",
+            "team_a": "Shabab Al Ahli Dubai",
+            "team_b": "Al Wahda FC",
+            "logo_a": "https://media.chuoichientv.net/media/uploads/20250623_125815_07a155b3.png",
+            "logo_b": "https://media.chuoichientv.net/media/uploads/20250623_125817_1dc745cc.png",
+            "time": "22:35 25/12",
+            "blv": "Chuối Lá",
             "is_live": false,
-            "cate_type": "football",
-            "status": "scheduled",
-            "home_score": 0,
-            "away_score": 0
+            "cate_type": "football"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102043_6f84caaa_20261225.png?v=6f84caaa",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1643087_8a3fca59_20261225.png?v=8a3fca59",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-1eeec3dafa",
+          "name": "Shabab Al Ahli vs Al Wahda | 22:40 25/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-1eeec3dafa",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-1eeec3dafa",
+                  "name": "Shabab Al Ahli vs Al Wahda",
+                  "streams": [
+                    {
+                      "id": "st-1eeec3dafa",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-f3f260729d",
+                          "name": "Ngọng",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798047789_hd/1798047789_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG UAE",
+            "team_a": "Shabab Al Ahli",
+            "team_b": "Al Wahda",
+            "logo_a": "https://images.keovip88.net/images/teams/shabab-al-ahli.png",
+            "logo_b": "https://images.keovip88.net/images/teams/al-wahdauae.png",
+            "time": "22:40 25/12",
+            "blv": "Ngọng",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477ad0cc820fc8fb39b4d_190a2d56_20261225.png?v=190a2d56",
             "width": 1600,
             "height": 1200
           }
