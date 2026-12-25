@@ -931,11 +931,82 @@
     },
     {
       "id": "grp-bóng-đá",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
+        {
+          "id": "gv-4e13e96c57",
+          "name": "Nassaji Mazandaran vs Sanat Naft | 18:30 25/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-4e13e96c57",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-4e13e96c57",
+                  "name": "Nassaji Mazandaran vs Sanat Naft",
+                  "streams": [
+                    {
+                      "id": "st-4e13e96c57",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-20b6e91c2c",
+                          "name": "Trĩ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798044681_hd/1798044681_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG Iran",
+            "team_a": "Nassaji Mazandaran",
+            "team_b": "Sanat Naft",
+            "logo_a": "https://images.keovip88.net/images/teams/nassaji-mazandaran.png",
+            "logo_b": "https://images.keovip88.net/images/teams/sanat-naft.png",
+            "time": "18:30 25/12",
+            "blv": "Trĩ",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477ad0cc820fc8fb39a6f_b1baf74e_20261225.png?v=b1baf74e",
+            "width": 1600,
+            "height": 1200
+          }
+        },
         {
           "id": "cc-204f34dd55",
           "name": "Ayeyawady United vs Shan United | 16:00 25/12",
@@ -1248,77 +1319,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/dj2ryohlwpp5q1z_8f3b332a_20261225.png?v=8f3b332a",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-4e13e96c57",
-          "name": "Nassaji Mazandaran vs Sanat Naft | 18:30 25/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-4e13e96c57",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-4e13e96c57",
-                  "name": "Nassaji Mazandaran vs Sanat Naft",
-                  "streams": [
-                    {
-                      "id": "st-4e13e96c57",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-20b6e91c2c",
-                          "name": "Trĩ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798044681_hd/1798044681_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Iran",
-            "team_a": "Nassaji Mazandaran",
-            "team_b": "Sanat Naft",
-            "logo_a": "https://images.keovip88.net/images/teams/nassaji-mazandaran.png",
-            "logo_b": "https://images.keovip88.net/images/teams/sanat-naft.png",
-            "time": "18:30 25/12",
-            "blv": "Trĩ",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477ad0cc820fc8fb39a6f_b1baf74e_20261225.png?v=b1baf74e",
             "width": 1600,
             "height": 1200
           }
@@ -2828,7 +2828,7 @@
     },
     {
       "id": "grp-bóng-rổ",
-      "name": "🏀 Bóng Rổ",
+      "name": "🏀 Bóng Rổ (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -2841,10 +2841,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -2892,7 +2892,7 @@
             "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/9d93f6e7f4e54c71cd975b2be434bcf9.png",
             "time": "18:35 25/12",
             "blv": "Cú",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "basketball"
           },
           "image": {
@@ -2900,6 +2900,77 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/30973470_ef29925d_20261225.png?v=ef29925d",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-77e46c67f9",
+          "name": "Ningbo Rockets vs Suzhou Dragons Kentier | 18:35 25/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-77e46c67f9",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-77e46c67f9",
+                  "name": "Ningbo Rockets vs Suzhou Dragons Kentier",
+                  "streams": [
+                    {
+                      "id": "st-77e46c67f9",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-b265369610",
+                          "name": "Ngu",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798047646_hd/1798047646_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Chinese Basketball Association",
+            "team_a": "Ningbo Rockets",
+            "team_b": "Suzhou Dragons Kentier",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/78539aa7b6e4518265799642461ab855.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/d1c8a0f21d4d300f8ddce93f11b79c70.png",
+            "time": "18:35 25/12",
+            "blv": "Ngu",
+            "is_live": true,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/31973471_2ba75e3f_20261225.png?v=2ba75e3f",
             "width": 1600,
             "height": 1200
           }
@@ -3042,77 +3113,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/33973473_eedd823a_20261225.png?v=eedd823a",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-77e46c67f9",
-          "name": "Ningbo Rockets vs Suzhou Dragons Kentier | 18:35 25/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-77e46c67f9",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-77e46c67f9",
-                  "name": "Ningbo Rockets vs Suzhou Dragons Kentier",
-                  "streams": [
-                    {
-                      "id": "st-77e46c67f9",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-b265369610",
-                          "name": "Ngu",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798047646_hd/1798047646_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Chinese Basketball Association",
-            "team_a": "Ningbo Rockets",
-            "team_b": "Suzhou Dragons Kentier",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/78539aa7b6e4518265799642461ab855.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/d1c8a0f21d4d300f8ddce93f11b79c70.png",
-            "time": "18:35 25/12",
-            "blv": "Ngu",
-            "is_live": false,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/31973471_2ba75e3f_20261225.png?v=2ba75e3f",
             "width": 1600,
             "height": 1200
           }
@@ -4612,7 +4612,7 @@
     },
     {
       "id": "grp-billiards",
-      "name": "🎱 Billiards (1 LIVE)",
+      "name": "🎱 Billiards (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -4685,6 +4685,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-1e02b1a8a6_8c8ee378_20261225.png?v=8c8ee378",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-0f8e346f4f",
+          "name": "SHAYNE ACEBAR vs BODIG RISING STAR | Thập Cẩm",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-0f8e346f4f",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-0f8e346f4f",
+                  "name": "SHAYNE ACEBAR vs BODIG RISING STAR",
+                  "streams": [
+                    {
+                      "id": "st-0f8e346f4f",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-0f8e346f4f",
+                          "name": "Thập Cẩm",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live11891/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "phi bịp",
+            "team_a": "SHAYNE ACEBAR",
+            "team_b": "BODIG RISING STAR",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798195716793_Screenshot%202026-11-24%20165734.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798195719174_Screenshot%202026-11-24%20165734.png",
+            "time": "17:48 25/12",
+            "blv": "Thập Cẩm",
+            "is_live": true,
+            "time_sort": 1798195680,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-0f8e346f4f_ea72c865_20261225.png?v=ea72c865",
             "width": 1600,
             "height": 1200
           }
