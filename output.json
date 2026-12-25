@@ -931,11 +931,82 @@
     },
     {
       "id": "grp-bóng-đá",
-      "name": "⚽ Bóng Đá (4 LIVE)",
+      "name": "⚽ Bóng Đá (5 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
+        {
+          "id": "gv-bbcf7ccdbf",
+          "name": "Al-Ittifaq vs Al Ali CSC | 22:00 25/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-bbcf7ccdbf",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-bbcf7ccdbf",
+                  "name": "Al-Ittifaq vs Al Ali CSC",
+                  "streams": [
+                    {
+                      "id": "st-bbcf7ccdbf",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-9e38f9cd19",
+                          "name": "Fin",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798194707_hd/1798194707_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG Bahrain",
+            "team_a": "Al-Ittifaq",
+            "team_b": "Al Ali CSC",
+            "logo_a": "https://images.keovip88.net/images/teams/al-ittifaq.png",
+            "logo_b": "https://images.keovip88.net/images/teams/al-ali-csc.png",
+            "time": "22:00 25/12",
+            "blv": "Fin",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477ad0cc820fc8fb39b3b_4a68ea16_20261225.png?v=4a68ea16",
+            "width": 1600,
+            "height": 1200
+          }
+        },
         {
           "id": "cc-07a5eecf31",
           "name": "Al Ittifaq Maqaba vs A'Ali | 22:00 25/12",
@@ -1284,77 +1355,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/l7oqdehgvxxer51_e269990e_20261225.png?v=e269990e",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-bbcf7ccdbf",
-          "name": "Al-Ittifaq vs Al Ali CSC | 22:00 25/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-bbcf7ccdbf",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-bbcf7ccdbf",
-                  "name": "Al-Ittifaq vs Al Ali CSC",
-                  "streams": [
-                    {
-                      "id": "st-bbcf7ccdbf",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-9e38f9cd19",
-                          "name": "Fin",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798194707_hd/1798194707_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Bahrain",
-            "team_a": "Al-Ittifaq",
-            "team_b": "Al Ali CSC",
-            "logo_a": "https://images.keovip88.net/images/teams/al-ittifaq.png",
-            "logo_b": "https://images.keovip88.net/images/teams/al-ali-csc.png",
-            "time": "22:00 25/12",
-            "blv": "Fin",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2477ad0cc820fc8fb39b3b_4a68ea16_20261225.png?v=4a68ea16",
             "width": 1600,
             "height": 1200
           }
@@ -2115,116 +2115,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102161_7217bd70_20261225.png?v=7217bd70",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "xc-8d5e46b64d",
-          "name": "Tottenham vs Bournemouth | 22:00 26/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-8d5e46b64d",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-8d5e46b64d",
-                  "name": "Tottenham vs Bournemouth",
-                  "streams": [
-                    {
-                      "id": "st-8d5e46b64d",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-245e47f94f",
-                          "name": "Khầy Lương Khô",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_f64016ed85/index.m3u8?token=2zFHBLZ7ZQ-fbhTLWfwNITX5zZlxj49JwHBeBRcyALM&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "src-1a8f4fe864",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-1a8f4fe864",
-                  "name": "Tottenham vs AFC Bournemouth",
-                  "streams": [
-                    {
-                      "id": "st-1a8f4fe864",
-                      "name": "Phalang - LÝ LONG",
-                      "stream_links": [
-                        {
-                          "id": "lnk-9355d7a7d8",
-                          "name": "LÝ LONG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/d5b924b74fb748a1bd5f352c93341df9/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Premier League",
-            "team_a": "Tottenham",
-            "team_b": "Bournemouth",
-            "logo_a": "https://apiv3.apifootball.com/badges/164_tottenham-hotspur.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/3071_afc-bournemouth.jpg",
-            "time": "22:00",
-            "date": "26/12",
-            "blv": "Khầy Lương Khô",
-            "is_live": false,
-            "cate_type": "football",
-            "status": "scheduled",
-            "home_score": 0,
-            "away_score": 0
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102335_c28a5b1b_20261225.png?v=c28a5b1b",
             "width": 1600,
             "height": 1200
           }
