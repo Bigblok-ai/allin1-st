@@ -931,14 +931,14 @@
     },
     {
       "id": "grp-bóng-đá",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
         {
-          "id": "gv-1744bb72cf",
-          "name": "Newcastle United vs Manchester City | 03:00 27/12",
+          "id": "xc-4f15956a09",
+          "name": "Newcastle vs Manchester City | 03:00 27/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -952,58 +952,6 @@
           ],
           "sources": [
             {
-              "id": "src-1744bb72cf",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-1744bb72cf",
-                  "name": "Newcastle United vs Manchester City",
-                  "streams": [
-                    {
-                      "id": "st-1744bb72cf",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-c21581356e",
-                          "name": "Ben",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798299992_hd/1798299992_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-bbbbc2b899",
-                          "name": "Súp",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798300019_hd/1798300019_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
               "id": "src-4f15956a09",
               "name": "XoiChe TV",
               "contents": [
@@ -1013,7 +961,7 @@
                   "streams": [
                     {
                       "id": "st-4f15956a09",
-                      "name": "PhaoHoa - BLV Khô Cóc",
+                      "name": "XoiChe TV",
                       "stream_links": [
                         {
                           "id": "lnk-484b46424a",
@@ -1040,92 +988,25 @@
             }
           ],
           "org_metadata": {
-            "league": "Ngoại hạng Anh",
-            "team_a": "Newcastle United",
-            "team_b": "Manchester City",
-            "logo_a": "https://images.keovip88.net/images/teams/newcastle-united.png",
-            "logo_b": "https://images.keovip88.net/images/teams/manchester-city.png",
-            "time": "03:00 27/12",
-            "blv": "Ben, Súp",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2db20c13378499934716d9_ae922b9f_20261227.png?v=ae922b9f",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "pl-9f147c6f64",
-          "name": "Newcastle vs Man City | 03:00 27/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-9f147c6f64",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-9f147c6f64",
-                  "name": "Newcastle vs Man City",
-                  "streams": [
-                    {
-                      "id": "st-9f147c6f64",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-e4111bcf0d",
-                          "name": "LÝ LONG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/8266728676364044ac9bb288b2f0a76a/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "English Premier League",
+            "league": "Premier League",
             "team_a": "Newcastle",
-            "team_b": "Man City",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/8y39mp1h8dpmojx/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/p4jwq2ghd57m0ve/image/small",
-            "time": "03:00 27/12",
-            "blv": "LÝ LONG",
+            "team_b": "Manchester City",
+            "logo_a": "https://apiv3.apifootball.com/badges/3100_newcastle-united.jpg",
+            "logo_b": "https://xoiche.live/media/teams/logos/manchester-city-80.png",
+            "time": "03:00",
+            "date": "27/12",
+            "blv": "BLV Khô Cóc",
             "is_live": true,
-            "cate_type": "football"
+            "cate_type": "football",
+            "status": "live",
+            "home_score": 1,
+            "away_score": 2
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/k82rekhgd4xjrep_653fcefa_20261227.png?v=653fcefa",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102514_6bac58cf_20261227.png?v=6bac58cf",
             "width": 1600,
             "height": 1200
           }
