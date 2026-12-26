@@ -4257,7 +4257,7 @@
     },
     {
       "id": "grp-tennis",
-      "name": "🎾 Tennis",
+      "name": "🎾 Tennis (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -4270,10 +4270,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -4321,7 +4321,7 @@
             "logo_b": "https://static.flashscore.com/res/image/data/xhwEtyEa-I9HZAz1R.png",
             "time": "12:00 26/12",
             "blv": "Ben",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "tennis"
           },
           "image": {
@@ -5571,7 +5571,7 @@
     },
     {
       "id": "grp-bóng-chuyền",
-      "name": "🏐 Bóng Chuyền (4 LIVE)",
+      "name": "🏐 Bóng Chuyền (5 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -5719,6 +5719,77 @@
           }
         },
         {
+          "id": "gv-3048bc2021",
+          "name": "Tokyo Great Bears vs Osaka Bluteon | 12:05 26/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-3048bc2021",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-3048bc2021",
+                  "name": "Tokyo Great Bears vs Osaka Bluteon",
+                  "streams": [
+                    {
+                      "id": "st-3048bc2021",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-a0bc6c6ca4",
+                          "name": "Cận",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798184842_hd/1798184842_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Nhật Bản SV. League",
+            "team_a": "Tokyo Great Bears",
+            "team_b": "Osaka Bluteon",
+            "logo_a": "https://static.flashscore.com/res/image/data/nPIjMRDa-ClfDFeGt.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/4Iy0qY9r-00cxMtCc.png",
+            "time": "12:05 26/12",
+            "blv": "Cận",
+            "is_live": true,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/hj2xmfol98pn_442a5bd5_20261226.png?v=442a5bd5",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "pl-8154986026",
           "name": "Gunma Green Wings (CLB của Thanh Thúy) vs NEC Red Rockets Women | 11:05 26/12",
           "type": "single",
@@ -5856,77 +5927,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/6593bfd393934d44ba99baf22112d41e_bf318358_20261226.png?v=bf318358",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-3048bc2021",
-          "name": "Tokyo Great Bears vs Osaka Bluteon | 12:05 26/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-3048bc2021",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-3048bc2021",
-                  "name": "Tokyo Great Bears vs Osaka Bluteon",
-                  "streams": [
-                    {
-                      "id": "st-3048bc2021",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-a0bc6c6ca4",
-                          "name": "Cận",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798184842_hd/1798184842_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Nhật Bản SV. League",
-            "team_a": "Tokyo Great Bears",
-            "team_b": "Osaka Bluteon",
-            "logo_a": "https://static.flashscore.com/res/image/data/nPIjMRDa-ClfDFeGt.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/4Iy0qY9r-00cxMtCc.png",
-            "time": "12:05 26/12",
-            "blv": "Cận",
-            "is_live": false,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/hj2xmfol98pn_442a5bd5_20261226.png?v=442a5bd5",
             "width": 1600,
             "height": 1200
           }
