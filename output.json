@@ -931,7 +931,7 @@
     },
     {
       "id": "grp-bóng-đá",
-      "name": "⚽ Bóng Đá (4 LIVE)",
+      "name": "⚽ Bóng Đá (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -1309,7 +1309,7 @@
                   "streams": [
                     {
                       "id": "st-6f2df6d49f",
-                      "name": "Phalang - LÝ LONG (Anti fan MU)",
+                      "name": "Phalang - LÝ LA LÀNG (fan MU), LÝ LONG (Anti fan MU)",
                       "stream_links": [
                         {
                           "id": "lnk-d2f119265c",
@@ -1317,6 +1317,23 @@
                           "type": "hls",
                           "default": true,
                           "url": "https://pull.digitalcdn.net/live/dc3ea008795d487ebc5b415172bbe65a/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "lnk-69c5309018",
+                          "name": "LÝ LA LÀNG (fan MU)",
+                          "type": "hls",
+                          "default": false,
+                          "url": "https://pull.digitalcdn.net/live/de811b967b094c419042c825114b397e/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -1426,77 +1443,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102604_51363480_20261227.png?v=51363480",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "pl-ed6e5d619b",
-          "name": "Man Utd vs Nott'm Forest | 23:30 27/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-ed6e5d619b",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-ed6e5d619b",
-                  "name": "Man Utd vs Nott'm Forest",
-                  "streams": [
-                    {
-                      "id": "st-ed6e5d619b",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-69c5309018",
-                          "name": "LÝ LA LÀNG (fan MU)",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/de811b967b094c419042c825114b397e/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "English Premier League",
-            "team_a": "Man Utd",
-            "team_b": "Nott'm Forest",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/l965mkyh98gr1ge/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/v2y8m4zhdx6ql07/image/small",
-            "time": "23:30 27/12",
-            "blv": "LÝ LA LÀNG (fan MU)",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/ednm9whwl40wryo_985e07d5_20261227.png?v=985e07d5",
             "width": 1600,
             "height": 1200
           }
