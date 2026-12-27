@@ -1734,7 +1734,7 @@
                   "streams": [
                     {
                       "id": "st-6f2df6d49f",
-                      "name": "Phalang - LÝ LONG (Anti fan MU)",
+                      "name": "Phalang - LÝ LA LÀNG (fan MU), LÝ LONG (Anti fan MU)",
                       "stream_links": [
                         {
                           "id": "lnk-d2f119265c",
@@ -1742,6 +1742,23 @@
                           "type": "hls",
                           "default": true,
                           "url": "https://pull.digitalcdn.net/live/dc3ea008795d487ebc5b415172bbe65a/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "lnk-69c5309018",
+                          "name": "LÝ LA LÀNG (fan MU)",
+                          "type": "hls",
+                          "default": false,
+                          "url": "https://pull.digitalcdn.net/live/de811b967b094c419042c825114b397e/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -1776,77 +1793,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2db20e1337849993471941_a45c2f57_20261227.png?v=a45c2f57",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "pl-ed6e5d619b",
-          "name": "Man Utd vs Nott'm Forest | 23:30 27/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-ed6e5d619b",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-ed6e5d619b",
-                  "name": "Man Utd vs Nott'm Forest",
-                  "streams": [
-                    {
-                      "id": "st-ed6e5d619b",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-69c5309018",
-                          "name": "LÝ LA LÀNG (fan MU)",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/de811b967b094c419042c825114b397e/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "English Premier League",
-            "team_a": "Man Utd",
-            "team_b": "Nott'm Forest",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/l965mkyh98gr1ge/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/v2y8m4zhdx6ql07/image/small",
-            "time": "23:30 27/12",
-            "blv": "LÝ LA LÀNG (fan MU)",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/ednm9whwl40wryo_985e07d5_20261227.png?v=985e07d5",
             "width": 1600,
             "height": 1200
           }
@@ -4521,6 +4467,290 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "gv-947b3ed65d",
+          "name": "Guangzhou Loong Lions vs Beijing Shougang Ducks | 18:35 30/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-947b3ed65d",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-947b3ed65d",
+                  "name": "Guangzhou Loong Lions vs Beijing Shougang Ducks",
+                  "streams": [
+                    {
+                      "id": "st-947b3ed65d",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-5a37a21d97",
+                          "name": "Ngu",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798386042_hd/1798386042_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Chinese Basketball Association",
+            "team_a": "Guangzhou Loong Lions",
+            "team_b": "Beijing Shougang Ducks",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/9d93f6e7f4e54c71cd975b2be434bcf9.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/58867afcb7d9cb68ffd5338c62c7af6a.png",
+            "time": "18:35 30/12",
+            "blv": "Ngu",
+            "is_live": false,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/22183475_312d73dd_20261227.png?v=312d73dd",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-e129fd2ed4",
+          "name": "NanJing Monkey Kings vs Tianjin Pioneers | 18:35 30/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-e129fd2ed4",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-e129fd2ed4",
+                  "name": "NanJing Monkey Kings vs Tianjin Pioneers",
+                  "streams": [
+                    {
+                      "id": "st-e129fd2ed4",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-3abc1a44d9",
+                          "name": "Cú",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798386063_hd/1798386063_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Chinese Basketball Association",
+            "team_a": "NanJing Monkey Kings",
+            "team_b": "Tianjin Pioneers",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/e3bbce6525ca22d736f744cd2e31ff59.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/c95a72565d21fd4797acfbfb63c829e8.PNG",
+            "time": "18:35 30/12",
+            "blv": "Cú",
+            "is_live": false,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/24183477_18990b2a_20261227.png?v=18990b2a",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-fe2da67d13",
+          "name": "QingDao Eagles vs Shanghai Jiushi Sharks | 18:35 30/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-fe2da67d13",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-fe2da67d13",
+                  "name": "QingDao Eagles vs Shanghai Jiushi Sharks",
+                  "streams": [
+                    {
+                      "id": "st-fe2da67d13",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c3503ac462",
+                          "name": "Chồn",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798386122_hd/1798386122_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Chinese Basketball Association",
+            "team_a": "QingDao Eagles",
+            "team_b": "Shanghai Jiushi Sharks",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/cbbeaf29a9996f0500e140e33cb780ae.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/d67cd54e91fe7a46a2f9bdd646544989.png",
+            "time": "18:35 30/12",
+            "blv": "Chồn",
+            "is_live": false,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/26183479_c1079d78_20261227.png?v=c1079d78",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-3573073435",
+          "name": "SiChuan Jingqiang Blue Whales vs Shandong Hi-Speed Kirin | 18:35 30/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-3573073435",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-3573073435",
+                  "name": "SiChuan Jingqiang Blue Whales vs Shandong Hi-Speed Kirin",
+                  "streams": [
+                    {
+                      "id": "st-3573073435",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-cb68044106",
+                          "name": "Cầy",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798386148_hd/1798386148_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Chinese Basketball Association",
+            "team_a": "SiChuan Jingqiang Blue Whales",
+            "team_b": "Shandong Hi-Speed Kirin",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/1cb8d991c7b1dbf8f56adbb08619f919.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/5e5e6dd519553b0782b6ad7cda315e98.png",
+            "time": "18:35 30/12",
+            "blv": "Cầy",
+            "is_live": false,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/37183470_311df0ab_20261227.png?v=311df0ab",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
@@ -5324,6 +5554,77 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/98544defcba74adf9ec88f98e2a2baf1_de7692ca_20261227.png?v=de7692ca",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-02f7e79b20",
+          "name": "IBK Nữ vs Daejeon JKJ Nữ | 17:00 30/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-02f7e79b20",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-02f7e79b20",
+                  "name": "IBK Nữ vs Daejeon JKJ Nữ",
+                  "streams": [
+                    {
+                      "id": "st-02f7e79b20",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-2a35c31b92",
+                          "name": "Sún",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798386170_hd/1798386170_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Hàn Quốc Volleyball League Nữ",
+            "team_a": "IBK Nữ",
+            "team_b": "Daejeon JKJ Nữ",
+            "logo_a": "https://static.flashscore.com/res/image/data/GCVCfeyS-8pDUfQGg.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/C6oehGYg-YPeUstG1.png",
+            "time": "17:00 30/12",
+            "blv": "Sún",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/12xbf8dvljl8_dde94a07_20261227.png?v=dde94a07",
             "width": 1600,
             "height": 1200
           }
