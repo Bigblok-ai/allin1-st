@@ -931,117 +931,11 @@
     },
     {
       "id": "grp-bóng-đá",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-e6acf7c990",
-          "name": "Borneo FC Samarinda vs Madura United | 19:00 28/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-e6acf7c990",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-e6acf7c990",
-                  "name": "Borneo FC Samarinda vs Madura United",
-                  "streams": [
-                    {
-                      "id": "st-e6acf7c990",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-d55ef7b390",
-                          "name": "Tỵ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798347537_hd/1798347537_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "src-2639e1bf7d",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-2639e1bf7d",
-                  "name": "Borneo vs Madura United",
-                  "streams": [
-                    {
-                      "id": "st-2639e1bf7d",
-                      "name": "PhaoHoa - BLV Khô Cay",
-                      "stream_links": [
-                        {
-                          "id": "lnk-e3b4108ed2",
-                          "name": "BLV Khô Cay",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Indonesia",
-            "team_a": "Borneo FC Samarinda",
-            "team_b": "Madura United",
-            "logo_a": "https://images.keovip88.net/images/teams/borneo-fc-samarinda.png",
-            "logo_b": "https://images.keovip88.net/images/teams/madura-united.png",
-            "time": "19:00 28/12",
-            "blv": "Tỵ",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b29bd9513378499931c8584_1ca0498b_20261228.png?v=1ca0498b",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-e690af2597",
           "name": "Al Jandal vs Al Ula | 19:30 28/12",
@@ -1160,6 +1054,41 @@
                   ]
                 }
               ]
+            },
+            {
+              "id": "src-60d0e696bd",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-60d0e696bd",
+                  "name": "Al Jandal vs Al Ula FC",
+                  "streams": [
+                    {
+                      "id": "st-60d0e696bd",
+                      "name": "Phalang - LÝ LẠNH LÙNG",
+                      "stream_links": [
+                        {
+                          "id": "lnk-f8014f5684",
+                          "name": "LÝ LẠNH LÙNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/484a32da209e4093a1336c84c11e331c/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
             }
           ],
           "org_metadata": {
@@ -1249,6 +1178,187 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/mldw48qccyl9_799d88ec_20261228.png?v=799d88ec",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "xc-2639e1bf7d",
+          "name": "Borneo vs Madura United | 19:00 28/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-2639e1bf7d",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-2639e1bf7d",
+                  "name": "Borneo vs Madura United",
+                  "streams": [
+                    {
+                      "id": "st-2639e1bf7d",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e3b4108ed2",
+                          "name": "BLV Khô Cay",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "src-4d7db5ef58",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-4d7db5ef58",
+                  "name": "Borneo FC vs Madura United",
+                  "streams": [
+                    {
+                      "id": "st-4d7db5ef58",
+                      "name": "Phalang - LÝ LONG",
+                      "stream_links": [
+                        {
+                          "id": "lnk-49a868620c",
+                          "name": "LÝ LONG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/d3b17295fd5a4e2faa72f9afa0035b98/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Liga 1",
+            "team_a": "Borneo",
+            "team_b": "Madura United",
+            "logo_a": "https://apiv3.apifootball.com/badges/4716_borneo.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/4720_madura-united.jpg",
+            "time": "19:00",
+            "date": "28/12",
+            "blv": "BLV Khô Cay",
+            "is_live": true,
+            "cate_type": "football",
+            "status": "live",
+            "home_score": 2,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102690_89dc4e88_20261228.png?v=89dc4e88",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-7009d9ad77",
+          "name": "Olympic Azzaweya vs Al-Madina | 20:30 28/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-7009d9ad77",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-7009d9ad77",
+                  "name": "Olympic Azzaweya vs Al-Madina",
+                  "streams": [
+                    {
+                      "id": "st-7009d9ad77",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-6167cf4529",
+                          "name": "LÃM LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/d429b97d18d84aadbc4255824c2cc169/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Libyan Premier League",
+            "team_a": "Olympic Azzaweya",
+            "team_b": "Al-Madina",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/2y8m4zhj52pql07/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/pxwrxlhgzv8ryk0/image/small",
+            "time": "20:30 28/12",
+            "blv": "LÃM LÀNG",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/dn1m1gh94zowmoe_f17a2bef_20261228.png?v=f17a2bef",
             "width": 1600,
             "height": 1200
           }
@@ -1359,6 +1469,41 @@
                             {
                               "key": "Referer",
                               "value": "https://fhd-01.cctvsignal.xyz/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "src-c53d505b2b",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-c53d505b2b",
+                  "name": "Al-Anwar Club vs Al Raed",
+                  "streams": [
+                    {
+                      "id": "st-c53d505b2b",
+                      "name": "Phalang - LÝ LÈO",
+                      "stream_links": [
+                        {
+                          "id": "lnk-bdfe08d64b",
+                          "name": "LÝ LÈO",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/ca0430cd306046c0ae0653794eb8fffe/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
                             },
                             {
                               "key": "User-Agent",
@@ -2197,6 +2342,41 @@
                   ]
                 }
               ]
+            },
+            {
+              "id": "src-2a49a3e524",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-2a49a3e524",
+                  "name": "Melbourne Victory vs Wellington Phoenix",
+                  "streams": [
+                    {
+                      "id": "st-2a49a3e524",
+                      "name": "Phalang - LÝ LẠNH LÙNG",
+                      "stream_links": [
+                        {
+                          "id": "lnk-8f2bbd9a2b",
+                          "name": "LÝ LẠNH LÙNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/3410e62638af4a43a3bf97a18c1788ce/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
             }
           ],
           "org_metadata": {
@@ -2215,6 +2395,77 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2db2121337849993471d1b_91c4edf4_20261228.png?v=91c4edf4",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-9554d5faf5",
+          "name": "Nữ Trung Quốc U20 vs Vietnam U23(w) | 16:00 29/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-9554d5faf5",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-9554d5faf5",
+                  "name": "Nữ Trung Quốc U20 vs Vietnam U23(w)",
+                  "streams": [
+                    {
+                      "id": "st-9554d5faf5",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-971cda46d2",
+                          "name": "LÝ LA LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/6d725923ef3749a08547698a208e229e/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "International Friendly",
+            "team_a": "Nữ Trung Quốc U20",
+            "team_b": "Vietnam U23(w)",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/4jwq2gh4095m0ve/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/y0or5jhlzpwqwzv/image/small",
+            "time": "16:00 29/12",
+            "blv": "LÝ LA LÀNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/318q66h80en3qo9_20d15449_20261228.png?v=20d15449",
             "width": 1600,
             "height": 1200
           }
@@ -2325,6 +2576,41 @@
                             {
                               "key": "Referer",
                               "value": "https://fhd-01.cctvsignal.xyz/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "src-44c580c614",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-44c580c614",
+                  "name": "Maritimo vs Sporting Braga",
+                  "streams": [
+                    {
+                      "id": "st-44c580c614",
+                      "name": "Phalang - LÝ LONG",
+                      "stream_links": [
+                        {
+                          "id": "lnk-a159e2216b",
+                          "name": "LÝ LONG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/f9df48243e9548bc852fe1691e82bdde/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
                             },
                             {
                               "key": "User-Agent",
@@ -3224,6 +3510,41 @@
                             {
                               "key": "Referer",
                               "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "src-1148689a9e",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-1148689a9e",
+                  "name": "El Gounah vs Ghazl El Mahallah",
+                  "streams": [
+                    {
+                      "id": "st-1148689a9e",
+                      "name": "Phalang - LÝ LONG",
+                      "stream_links": [
+                        {
+                          "id": "lnk-fe5d54c35b",
+                          "name": "LÝ LONG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/14972a42d8004dc8b9c4b9ffc3c74e0c/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
                             },
                             {
                               "key": "User-Agent",
@@ -5183,6 +5504,77 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6aixwn7jalaq_fa3dc280_20261228.png?v=fa3dc280",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-68fb342ecd",
+          "name": "GS Caltex Women vs Hungkuk Women | 17:00 29/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-68fb342ecd",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-68fb342ecd",
+                  "name": "GS Caltex Women vs Hungkuk Women",
+                  "streams": [
+                    {
+                      "id": "st-68fb342ecd",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-5189bf778f",
+                          "name": "LÃM LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/33c854f99aad48518ad84d1f905a5d35/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Volleyball League Women",
+            "team_a": "GS Caltex Women",
+            "team_b": "Hungkuk Women",
+            "logo_a": "https://static.flashscore.com/res/image/data/EXtx7sXg-EL2iNWK6.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/8bAPfUCa-SfuGhwLE.png",
+            "time": "17:00 29/12",
+            "blv": "LÃM LÀNG",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/98544defcba74adf9ec88f98e2a2baf1_de7692ca_20261228.png?v=de7692ca",
             "width": 1600,
             "height": 1200
           }
