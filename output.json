@@ -1467,7 +1467,7 @@
             "blv": "BLV Khô Cay",
             "is_live": true,
             "cate_type": "football",
-            "status": "scheduled",
+            "status": "live",
             "home_score": 0,
             "away_score": 0
           },
@@ -3339,82 +3339,11 @@
     },
     {
       "id": "grp-tennis",
-      "name": "🎾 Tennis (2 LIVE)",
+      "name": "🎾 Tennis (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-22fd21af1b",
-          "name": "Carlos Alcaraz vs Musetti Lorenzo | 23:30 28/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-22fd21af1b",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-22fd21af1b",
-                  "name": "Carlos Alcaraz vs Musetti Lorenzo",
-                  "streams": [
-                    {
-                      "id": "st-22fd21af1b",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-305fb423d3",
-                          "name": "Ben",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798443933_hd/1798443933_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Six Kings Slam",
-            "team_a": "Carlos Alcaraz",
-            "team_b": "Musetti Lorenzo",
-            "logo_a": "https://static.flashscore.com/res/image/data/OfjQEPjl-KjZlrI8i.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/beye6ugl-dO8eBuOC.png",
-            "time": "23:30 28/12",
-            "blv": "Ben",
-            "is_live": true,
-            "cate_type": "tennis"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/0j9c6w5ax6bp_b6d69290_20261229.png?v=b6d69290",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-ee67a32cdf",
           "name": "Novak Djokovic vs Zverev Alexander | 01:00 29/12",
@@ -5318,7 +5247,7 @@
     },
     {
       "id": "grp-võ-thuật",
-      "name": "🥊 Võ Thuật",
+      "name": "🥊 Võ Thuật (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -5331,10 +5260,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -5382,7 +5311,7 @@
             "logo_b": "https://hanglahangdoc.com/wp-content/uploads/2026/08/luat-phong-phi-tieu-chuan-quoc-te-1.jpg",
             "time": "02:15 29/12",
             "blv": "Nem",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "vothuat"
           },
           "image": {
