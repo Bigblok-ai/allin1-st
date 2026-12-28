@@ -931,7 +931,7 @@
     },
     {
       "id": "grp-bóng-đá",
-      "name": "⚽ Bóng Đá (9 LIVE)",
+      "name": "⚽ Bóng Đá (10 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -1501,6 +1501,185 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102768_31ebf51a_20261228.png?v=31ebf51a",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "xc-e544dc4c69",
+          "name": "Maritimo vs Braga | 01:00 29/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-e544dc4c69",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-e544dc4c69",
+                  "name": "Maritimo vs Braga",
+                  "streams": [
+                    {
+                      "id": "st-e544dc4c69",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-7c41928534",
+                          "name": "BLV Khô Bún",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_fbaad39689/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "src-3426a7343d",
+              "name": "ChuoiChienTV",
+              "contents": [
+                {
+                  "id": "ct-3426a7343d",
+                  "name": "Maritimo U23 vs SC Braga",
+                  "streams": [
+                    {
+                      "id": "st-3426a7343d",
+                      "name": "CCport - Chuối Kem",
+                      "stream_links": [
+                        {
+                          "id": "lnk-54fbd1fdde",
+                          "name": "Chuối Kem HD1",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://fhd-01.cctvsignal.xyz/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "lnk-fc824527c7",
+                          "name": "Chuối Kem HD2",
+                          "type": "hls",
+                          "default": false,
+                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoikemhd/playlist.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://fhd-01.cctvsignal.xyz/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "lnk-262f74ad58",
+                          "name": "Chuối Kem FHD",
+                          "type": "hls",
+                          "default": false,
+                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://fhd-01.cctvsignal.xyz/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "src-44c580c614",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-44c580c614",
+                  "name": "Maritimo vs Sporting Braga",
+                  "streams": [
+                    {
+                      "id": "st-44c580c614",
+                      "name": "Phalang - LÝ LONG",
+                      "stream_links": [
+                        {
+                          "id": "lnk-a159e2216b",
+                          "name": "LÝ LONG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/f9df48243e9548bc852fe1691e82bdde/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Primeira Liga",
+            "team_a": "Maritimo",
+            "team_b": "Braga",
+            "logo_a": "https://apiv3.apifootball.com/badges/5995_maritimo.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/156_sporting-braga.jpg",
+            "time": "01:00",
+            "date": "29/12",
+            "blv": "BLV Khô Bún",
+            "is_live": true,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102817_b635bddc_20261228.png?v=b635bddc",
             "width": 1600,
             "height": 1200
           }
@@ -2562,8 +2741,8 @@
           }
         },
         {
-          "id": "xc-e544dc4c69",
-          "name": "Maritimo vs Braga | 01:00 29/12",
+          "id": "gv-bf2cbf0c2b",
+          "name": "Al-Sharjah vs Al Nasr Dubai | 19:55 29/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -2577,23 +2756,58 @@
           ],
           "sources": [
             {
-              "id": "src-e544dc4c69",
+              "id": "src-bf2cbf0c2b",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-bf2cbf0c2b",
+                  "name": "Al-Sharjah vs Al Nasr Dubai",
+                  "streams": [
+                    {
+                      "id": "st-bf2cbf0c2b",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-a6f87ca511",
+                          "name": "Tỵ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798382881_hd/1798382881_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "src-f11f64946b",
               "name": "XoiChe TV",
               "contents": [
                 {
-                  "id": "ct-e544dc4c69",
-                  "name": "Maritimo vs Braga",
+                  "id": "ct-f11f64946b",
+                  "name": "Al Sharjah vs Al Nasr",
                   "streams": [
                     {
-                      "id": "st-e544dc4c69",
-                      "name": "XoiChe TV",
+                      "id": "st-f11f64946b",
+                      "name": "PhaoHoa - BLV Khô Cóc",
                       "stream_links": [
                         {
-                          "id": "lnk-7c41928534",
-                          "name": "BLV Khô Bún",
+                          "id": "lnk-484b46424a",
+                          "name": "BLV Khô Cóc",
                           "type": "hls",
                           "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_fbaad39689/index.m3u8",
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_22ba35ebaa/index.m3u8?token=rnGiAKd7Ef-B1Q39PpqAGJSIrNI8dj2Sz-3IRtLMfUs",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -2612,15 +2826,15 @@
               ]
             },
             {
-              "id": "src-3426a7343d",
+              "id": "src-f11930863e",
               "name": "ChuoiChienTV",
               "contents": [
                 {
-                  "id": "ct-3426a7343d",
-                  "name": "Maritimo U23 vs SC Braga",
+                  "id": "ct-f11930863e",
+                  "name": "Sharjah FC vs Al Nasr",
                   "streams": [
                     {
-                      "id": "st-3426a7343d",
+                      "id": "st-f11930863e",
                       "name": "CCport - Chuối Kem",
                       "stream_links": [
                         {
@@ -2681,23 +2895,23 @@
               ]
             },
             {
-              "id": "src-44c580c614",
+              "id": "src-a2b02fdbdb",
               "name": "PhaLangTV",
               "contents": [
                 {
-                  "id": "ct-44c580c614",
-                  "name": "Maritimo vs Sporting Braga",
+                  "id": "ct-a2b02fdbdb",
+                  "name": "Al Sharjah vs Al Nasr",
                   "streams": [
                     {
-                      "id": "st-44c580c614",
-                      "name": "Phalang - LÝ LONG",
+                      "id": "st-a2b02fdbdb",
+                      "name": "Phalang - LÝ LÈO",
                       "stream_links": [
                         {
-                          "id": "lnk-a159e2216b",
-                          "name": "LÝ LONG",
+                          "id": "lnk-7c04e3fe89",
+                          "name": "LÝ LÈO",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pull.digitalcdn.net/live/f9df48243e9548bc852fe1691e82bdde/index.m3u8",
+                          "url": "https://pull.digitalcdn.net/live/99aa3b01d26d4210ba717eaaf267a940/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -2717,25 +2931,92 @@
             }
           ],
           "org_metadata": {
-            "league": "Primeira Liga",
-            "team_a": "Maritimo",
-            "team_b": "Braga",
-            "logo_a": "https://apiv3.apifootball.com/badges/5995_maritimo.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/156_sporting-braga.jpg",
-            "time": "01:00",
-            "date": "29/12",
-            "blv": "BLV Khô Bún",
+            "league": "VĐQG UAE",
+            "team_a": "Al-Sharjah",
+            "team_b": "Al Nasr Dubai",
+            "logo_a": "https://images.keovip88.net/images/teams/al-sharjah.png",
+            "logo_b": "https://images.keovip88.net/images/teams/al-nasr-dubai.png",
+            "time": "19:55 29/12",
+            "blv": "Tỵ",
             "is_live": false,
-            "cate_type": "football",
-            "status": "scheduled",
-            "home_score": 0,
-            "away_score": 0
+            "cate_type": "football"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102817_b635bddc_20261228.png?v=b635bddc",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6add46ca24d46db870f8a792_b6675863_20261228.png?v=b6675863",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-b85fd642f6",
+          "name": "Dubai United vs Khor Fakkan | 19:55 29/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-b85fd642f6",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-b85fd642f6",
+                  "name": "Dubai United vs Khor Fakkan",
+                  "streams": [
+                    {
+                      "id": "st-b85fd642f6",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-265d03087c",
+                          "name": "Mason",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798382913_hd/1798382913_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG UAE",
+            "team_a": "Dubai United",
+            "team_b": "Khor Fakkan",
+            "logo_a": "https://images.keovip88.net/images/teams/dubai-united.png",
+            "logo_b": "https://images.keovip88.net/images/teams/khor-fakkan.png",
+            "time": "19:55 29/12",
+            "blv": "Mason",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6ad9525324d46db8709e449d_24f24850_20261228.png?v=24f24850",
             "width": 1600,
             "height": 1200
           }
@@ -5204,6 +5485,77 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/37183470_311df0ab_20261228.png?v=311df0ab",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-402c0ad886",
+          "name": "Efes Pilsen vs FC Barcelona | 00:30 31/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-402c0ad886",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-402c0ad886",
+                  "name": "Efes Pilsen vs FC Barcelona",
+                  "streams": [
+                    {
+                      "id": "st-402c0ad886",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-1776e025b9",
+                          "name": "Chồn",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798476714_hd/1798476714_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "EuroLeague",
+            "team_a": "Efes Pilsen",
+            "team_b": "FC Barcelona",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/39e14cf9edd095fe5daed21f75b67bd3.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/c98a3d8df4a10628be76ab5e38a4d65c.png",
+            "time": "00:30 31/12",
+            "blv": "Chồn",
+            "is_live": false,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/13013276_dabfa7c8_20261228.png?v=dabfa7c8",
             "width": 1600,
             "height": 1200
           }
