@@ -931,7 +931,7 @@
     },
     {
       "id": "grp-bóng-đá",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -1183,8 +1183,8 @@
           }
         },
         {
-          "id": "pl-7009d9ad77",
-          "name": "Olympic Azzaweya vs Al-Madina | 20:30 28/12",
+          "id": "gv-f6f69b9b37",
+          "name": "Al Anwar vs Al Raed | 21:50 28/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -1194,77 +1194,6 @@
               "position": "top-left",
               "color": "#00000080",
               "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-7009d9ad77",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-7009d9ad77",
-                  "name": "Olympic Azzaweya vs Al-Madina",
-                  "streams": [
-                    {
-                      "id": "st-7009d9ad77",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-6167cf4529",
-                          "name": "LÃM LÀNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/d429b97d18d84aadbc4255824c2cc169/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Libyan Premier League",
-            "team_a": "Olympic Azzaweya",
-            "team_b": "Al-Madina",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/2y8m4zhj52pql07/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/pxwrxlhgzv8ryk0/image/small",
-            "time": "20:30 28/12",
-            "blv": "LÃM LÀNG",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/dn1m1gh94zowmoe_f17a2bef_20261228.png?v=f17a2bef",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-f6f69b9b37",
-          "name": "Al Anwar vs Al Raed | 21:50 28/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
             }
           ],
           "sources": [
@@ -1416,7 +1345,7 @@
             "logo_b": "https://static.flashscore.com/res/image/data/4UV6u6YA-GWm8K7vb.png",
             "time": "21:50 28/12",
             "blv": "Tỵ",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -1424,6 +1353,77 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/pi7535nl7xd6_d2971229_20261228.png?v=d2971229",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-7009d9ad77",
+          "name": "Olympic Azzaweya vs Al-Madina | 20:30 28/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-7009d9ad77",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-7009d9ad77",
+                  "name": "Olympic Azzaweya vs Al-Madina",
+                  "streams": [
+                    {
+                      "id": "st-7009d9ad77",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-6167cf4529",
+                          "name": "LÃM LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/d429b97d18d84aadbc4255824c2cc169/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Libyan Premier League",
+            "team_a": "Olympic Azzaweya",
+            "team_b": "Al-Madina",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/2y8m4zhj52pql07/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/pxwrxlhgzv8ryk0/image/small",
+            "time": "20:30 28/12",
+            "blv": "LÃM LÀNG",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/dn1m1gh94zowmoe_f17a2bef_20261228.png?v=f17a2bef",
             "width": 1600,
             "height": 1200
           }
@@ -2978,6 +2978,81 @@
           }
         },
         {
+          "id": "xc-174181cc57",
+          "name": "Everton vs Manchester City | 03:15 30/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-174181cc57",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-174181cc57",
+                  "name": "Everton vs Manchester City",
+                  "streams": [
+                    {
+                      "id": "st-174181cc57",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-484b46424a",
+                          "name": "BLV Khô Cóc",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_22ba35ebaa/index.m3u8?token=rnGiAKd7Ef-B1Q39PpqAGJSIrNI8dj2Sz-3IRtLMfUs",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Premier League",
+            "team_a": "Everton",
+            "team_b": "Manchester City",
+            "logo_a": "https://apiv3.apifootball.com/badges/3073_everton.jpg",
+            "logo_b": "https://xoiche.live/media/teams/logos/manchester-city-80.png",
+            "time": "03:15",
+            "date": "30/12",
+            "blv": "BLV Khô Cóc",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102983_494a6567_20261228.png?v=494a6567",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "xc-24188e3ca3",
           "name": "FC Porto vs Nacional | 03:45 29/12",
           "type": "single",
@@ -3786,6 +3861,81 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102767_241b6b0c_20261228.png?v=241b6b0c",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "xc-850b43ed67",
+          "name": "Al Ain vs Ajman | 22:45 29/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-850b43ed67",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-850b43ed67",
+                  "name": "Al Ain vs Ajman",
+                  "streams": [
+                    {
+                      "id": "st-850b43ed67",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c8987d572f",
+                          "name": "BLV Khô Cá",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Pro League",
+            "team_a": "Al Ain",
+            "team_b": "Ajman",
+            "logo_a": "https://apiv3.apifootball.com/badges/374_al-ain.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/7833_ajman.jpg",
+            "time": "22:45",
+            "date": "29/12",
+            "blv": "BLV Khô Cá",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/55792_d98eee71_20261228.png?v=d98eee71",
             "width": 1600,
             "height": 1200
           }
