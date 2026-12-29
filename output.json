@@ -931,82 +931,11 @@
     },
     {
       "id": "grp-bóng-đá",
-      "name": "⚽ Bóng Đá (9 LIVE)",
+      "name": "⚽ Bóng Đá (8 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-4c525c7f56",
-          "name": "Kheybar Khorramabad vs Esteghlal Tehran | 19:00 29/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-4c525c7f56",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-4c525c7f56",
-                  "name": "Kheybar Khorramabad vs Esteghlal Tehran",
-                  "streams": [
-                    {
-                      "id": "st-4c525c7f56",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-df17c1d122",
-                          "name": "Bee",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798537398_hd/1798537398_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Iran",
-            "team_a": "Kheybar Khorramabad",
-            "team_b": "Esteghlal Tehran",
-            "logo_a": "https://images.keovip88.net/images/teams/kheybar-khorramabad.png",
-            "logo_b": "https://images.keovip88.net/images/teams/esteghlal-tehran.png",
-            "time": "19:00 29/12",
-            "blv": "Bee",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6af7a4a524d46db870c86c25_aca7e281_20261229.png?v=aca7e281",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-bf2cbf0c2b",
           "name": "Al-Sharjah vs Al Nasr Dubai | 19:55 29/12",
@@ -1513,7 +1442,7 @@
             "blv": "BLV Khô Cay",
             "is_live": true,
             "cate_type": "football",
-            "status": "half_time",
+            "status": "live",
             "home_score": 0,
             "away_score": 0
           },
@@ -6283,7 +6212,7 @@
     },
     {
       "id": "grp-billiards",
-      "name": "🎱 Billiards (3 LIVE)",
+      "name": "🎱 Billiards (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -6433,6 +6362,78 @@
           }
         },
         {
+          "id": "chtv-a90bf982a5",
+          "name": "duy đen vs tùng | Kèn Kèn",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-a90bf982a5",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-a90bf982a5",
+                  "name": "duy đen vs tùng",
+                  "streams": [
+                    {
+                      "id": "st-a90bf982a5",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-a90bf982a5",
+                          "name": "Kèn Kèn",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12046/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "toptop",
+            "team_a": "duy đen",
+            "team_b": "tùng",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798548246088_Screenshot%202026-11-19%20180418.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798548248028_Screenshot%202026-11-19%20180418.png",
+            "time": "20:58 29/12",
+            "blv": "Kèn Kèn",
+            "is_live": true,
+            "time_sort": 1798552680,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-a90bf982a5_21011f93_20261229.png?v=21011f93",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "chtv-ca8c9144e2",
           "name": "áo đen vs áo hồng | Đại Kê",
           "type": "single",
@@ -6505,8 +6506,8 @@
           }
         },
         {
-          "id": "chtv-a90bf982a5",
-          "name": "duy đen vs tùng | 20:58 29/12 | Kèn Kèn",
+          "id": "chtv-3724b3652b",
+          "name": "Hull City vs Leeds United | 02:30 30/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -6520,23 +6521,23 @@
           ],
           "sources": [
             {
-              "id": "src-a90bf982a5",
+              "id": "src-3724b3652b",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-a90bf982a5",
-                  "name": "duy đen vs tùng",
+                  "id": "ct-3724b3652b",
+                  "name": "Hull City vs Leeds United",
                   "streams": [
                     {
-                      "id": "st-a90bf982a5",
+                      "id": "st-3724b3652b",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-a90bf982a5",
-                          "name": "Kèn Kèn",
+                          "id": "lnk-3724b3652b",
+                          "name": "Stream",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12046/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12033/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -6556,22 +6557,22 @@
             }
           ],
           "org_metadata": {
-            "league": "toptop",
-            "team_a": "duy đen",
-            "team_b": "tùng",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798548246088_Screenshot%202026-11-19%20180418.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798548248028_Screenshot%202026-11-19%20180418.png",
-            "time": "20:58 29/12",
-            "blv": "Kèn Kèn",
+            "league": "bóng bánh",
+            "team_a": "Hull City",
+            "team_b": "Leeds United",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798537700642_Screenshot%202026-12-29%20164815.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798537714404_Screenshot%202026-12-02%20163356.png",
+            "time": "02:30 30/12",
+            "blv": "",
             "is_live": false,
-            "time_sort": 1798552680,
+            "time_sort": 1798572600,
             "cate_type": "billiards"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-a90bf982a5_21011f93_20261229.png?v=21011f93",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-3724b3652b_d1af9cf2_20261229.png?v=d1af9cf2",
             "width": 1600,
             "height": 1200
           }
@@ -6644,78 +6645,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-e7da329a9f_16d21fbf_20261229.png?v=16d21fbf",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-3724b3652b",
-          "name": "Hull City vs Leeds United | 02:30 30/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-3724b3652b",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-3724b3652b",
-                  "name": "Hull City vs Leeds United",
-                  "streams": [
-                    {
-                      "id": "st-3724b3652b",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-3724b3652b",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12033/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "bóng bánh",
-            "team_a": "Hull City",
-            "team_b": "Leeds United",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798537700642_Screenshot%202026-12-29%20164815.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798537714404_Screenshot%202026-12-02%20163356.png",
-            "time": "02:30 30/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1798572600,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-3724b3652b_d1af9cf2_20261229.png?v=d1af9cf2",
             "width": 1600,
             "height": 1200
           }
