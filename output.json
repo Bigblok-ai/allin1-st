@@ -931,7 +931,7 @@
     },
     {
       "id": "grp-bóng-đá",
-      "name": "⚽ Bóng Đá (7 LIVE)",
+      "name": "⚽ Bóng Đá (9 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -1770,6 +1770,116 @@
           }
         },
         {
+          "id": "xc-951c7dc0f4",
+          "name": "Southampton vs West Ham | 03:15 30/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-951c7dc0f4",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-951c7dc0f4",
+                  "name": "Southampton vs West Ham",
+                  "streams": [
+                    {
+                      "id": "st-951c7dc0f4",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-bf1530e1ae",
+                          "name": "BLV Tam Mao",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "src-04cdf64dd3",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-04cdf64dd3",
+                  "name": "Southampton vs West Ham",
+                  "streams": [
+                    {
+                      "id": "st-04cdf64dd3",
+                      "name": "Phalang - LÝ LẠNH LÙNG",
+                      "stream_links": [
+                        {
+                          "id": "lnk-364c7cd607",
+                          "name": "LÝ LẠNH LÙNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/9ed445dc9e4a4b63a98afd71dc2680a8/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Championship",
+            "team_a": "Southampton",
+            "team_b": "West Ham",
+            "logo_a": "https://apiv3.apifootball.com/badges/3072_southampton.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/3081_west-ham-united.jpg",
+            "time": "03:15",
+            "date": "30/12",
+            "blv": "BLV Tam Mao",
+            "is_live": true,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102982_a7a0120c_20261230.png?v=a7a0120c",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "pl-d923e5e870",
           "name": "Watford vs Wolverhampton | 02:45 30/12",
           "type": "single",
@@ -1836,6 +1946,77 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/3glrw7hn5jz2qdy_ad64b120_20261230.png?v=ad64b120",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-5298423e68",
+          "name": "Everton vs Man City | 03:15 30/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-5298423e68",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-5298423e68",
+                  "name": "Everton vs Man City",
+                  "streams": [
+                    {
+                      "id": "st-5298423e68",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-0565d2c9ea",
+                          "name": "LÝ LONG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/d679f1eb0839424a8344367806bd0d43/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "English Premier League",
+            "team_a": "Everton",
+            "team_b": "Man City",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/p3glrw7he21qdyj/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/p4jwq2ghd57m0ve/image/small",
+            "time": "03:15 30/12",
+            "blv": "LÝ LONG",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/3glrw7hne536qdy_aa746022_20261230.png?v=aa746022",
             "width": 1600,
             "height": 1200
           }
@@ -2011,77 +2192,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b29bd9913378499931c8826_b5266b9f_20261230.png?v=b5266b9f",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "pl-5298423e68",
-          "name": "Everton vs Man City | 03:15 30/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-5298423e68",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-5298423e68",
-                  "name": "Everton vs Man City",
-                  "streams": [
-                    {
-                      "id": "st-5298423e68",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-0565d2c9ea",
-                          "name": "LÝ LONG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/d679f1eb0839424a8344367806bd0d43/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "English Premier League",
-            "team_a": "Everton",
-            "team_b": "Man City",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/p3glrw7he21qdyj/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/p4jwq2ghd57m0ve/image/small",
-            "time": "03:15 30/12",
-            "blv": "LÝ LONG",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/3glrw7hne536qdy_aa746022_20261230.png?v=aa746022",
             "width": 1600,
             "height": 1200
           }
@@ -3037,6 +3147,41 @@
                   ]
                 }
               ]
+            },
+            {
+              "id": "src-0b88be0d8f",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-0b88be0d8f",
+                  "name": "Coventry City vs Brentford",
+                  "streams": [
+                    {
+                      "id": "st-0b88be0d8f",
+                      "name": "Phalang - LÝ LÈO",
+                      "stream_links": [
+                        {
+                          "id": "lnk-d30a701b2b",
+                          "name": "LÝ LÈO",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/25a1e56380ee4dbf9370f0b5d484d158/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
             }
           ],
           "org_metadata": {
@@ -3100,6 +3245,41 @@
                             {
                               "key": "Referer",
                               "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "src-3a81be8f0f",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-3a81be8f0f",
+                  "name": "Crystal Palace vs AFC Bournemouth",
+                  "streams": [
+                    {
+                      "id": "st-3a81be8f0f",
+                      "name": "Phalang - LÝ LẠNH LÙNG",
+                      "stream_links": [
+                        {
+                          "id": "lnk-5316fd7719",
+                          "name": "LÝ LẠNH LÙNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/d5724c6a8fb048edba6f5fb8db39a46c/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
                             },
                             {
                               "key": "User-Agent",
@@ -3209,116 +3389,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103110_c5c03d44_20261230.png?v=c5c03d44",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "xc-951c7dc0f4",
-          "name": "Southampton vs West Ham | 03:15 30/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-951c7dc0f4",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-951c7dc0f4",
-                  "name": "Southampton vs West Ham",
-                  "streams": [
-                    {
-                      "id": "st-951c7dc0f4",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-bf1530e1ae",
-                          "name": "BLV Tam Mao",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "src-04cdf64dd3",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-04cdf64dd3",
-                  "name": "Southampton vs West Ham",
-                  "streams": [
-                    {
-                      "id": "st-04cdf64dd3",
-                      "name": "Phalang - LÝ LẠNH LÙNG",
-                      "stream_links": [
-                        {
-                          "id": "lnk-364c7cd607",
-                          "name": "LÝ LẠNH LÙNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/9ed445dc9e4a4b63a98afd71dc2680a8/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Championship",
-            "team_a": "Southampton",
-            "team_b": "West Ham",
-            "logo_a": "https://apiv3.apifootball.com/badges/3072_southampton.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/3081_west-ham-united.jpg",
-            "time": "03:15",
-            "date": "30/12",
-            "blv": "BLV Tam Mao",
-            "is_live": false,
-            "cate_type": "football",
-            "status": "scheduled",
-            "home_score": 0,
-            "away_score": 0
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102982_a7a0120c_20261230.png?v=a7a0120c",
             "width": 1600,
             "height": 1200
           }
