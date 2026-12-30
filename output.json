@@ -931,7 +931,7 @@
     },
     {
       "id": "grp-bóng-đá",
-      "name": "⚽ Bóng Đá (4 LIVE)",
+      "name": "⚽ Bóng Đá (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -1330,10 +1330,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "● LIVE",
+              "text": "🕐 Sắp",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#ff4444"
+              "text_color": "#aaaaaa"
             }
           ],
           "sources": [
@@ -1381,7 +1381,7 @@
             "logo_b": "https://static.flashscore.com/res/image/data/SjfvgTDa-EiT1Wpdd.png",
             "time": "17:00 30/12",
             "blv": "LÃM LÀNG",
-            "is_live": true,
+            "is_live": false,
             "cate_type": "football"
           },
           "image": {
@@ -6229,82 +6229,11 @@
     },
     {
       "id": "grp-bóng-chuyền",
-      "name": "🏐 Bóng Chuyền (1 LIVE)",
+      "name": "🏐 Bóng Chuyền",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-faa3da69b2",
-          "name": "IBK Women vs Daejeon JKJ Women | 17:00 30/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-faa3da69b2",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-faa3da69b2",
-                  "name": "IBK Women vs Daejeon JKJ Women",
-                  "streams": [
-                    {
-                      "id": "st-faa3da69b2",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-a290d90ff6",
-                          "name": "LÝ LIỀU LĨNH",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/12871e178d7942c8a33341427de397aa/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Volleyball League Women",
-            "team_a": "IBK Women",
-            "team_b": "Daejeon JKJ Women",
-            "logo_a": "https://static.flashscore.com/res/image/data/GCVCfeyS-8pDUfQGg.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/C6oehGYg-YPeUstG1.png",
-            "time": "17:00 30/12",
-            "blv": "LÝ LIỀU LĨNH",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/39d6ce9ab79346acb22ff372f95472d6_c91881c6_20261230.png?v=c91881c6",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "pl-749835c319",
           "name": "GS Caltex W vs SOOP SOOPers W | 14:00 01/01",
@@ -6443,6 +6372,77 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/12xbf8dvljl8_dde94a07_20261230.png?v=dde94a07",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-faa3da69b2",
+          "name": "IBK Women vs Daejeon JKJ Women | 17:00 30/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-faa3da69b2",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-faa3da69b2",
+                  "name": "IBK Women vs Daejeon JKJ Women",
+                  "streams": [
+                    {
+                      "id": "st-faa3da69b2",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-a290d90ff6",
+                          "name": "LÝ LIỀU LĨNH",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/12871e178d7942c8a33341427de397aa/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Volleyball League Women",
+            "team_a": "IBK Women",
+            "team_b": "Daejeon JKJ Women",
+            "logo_a": "https://static.flashscore.com/res/image/data/GCVCfeyS-8pDUfQGg.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/C6oehGYg-YPeUstG1.png",
+            "time": "17:00 30/12",
+            "blv": "LÝ LIỀU LĨNH",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/39d6ce9ab79346acb22ff372f95472d6_c91881c6_20261230.png?v=c91881c6",
             "width": 1600,
             "height": 1200
           }
