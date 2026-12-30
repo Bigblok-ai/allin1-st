@@ -931,11 +931,82 @@
     },
     {
       "id": "grp-bóng-đá",
-      "name": "⚽ Bóng Đá (1 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
+        {
+          "id": "gv-c8667937a0",
+          "name": "Avotthava PK vs Ratchaburi FC | 15:00 30/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-c8667937a0",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-c8667937a0",
+                  "name": "Avotthava PK vs Ratchaburi FC",
+                  "streams": [
+                    {
+                      "id": "st-c8667937a0",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-5a54d76108",
+                          "name": "Tèo",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798578253_hd/1798578253_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Thái Lan League Cup",
+            "team_a": "Avotthava PK",
+            "team_b": "Ratchaburi FC",
+            "logo_a": "https://images.keovip88.net/images/teams/bg-pathum-united.png",
+            "logo_b": "https://images.keovip88.net/images/teams/ratchaburi-fc.png",
+            "time": "15:00 30/12",
+            "blv": "Tèo",
+            "is_live": true,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b31a6a51337849993a63f82_6e029702_20261230.png?v=6e029702",
+            "width": 1600,
+            "height": 1200
+          }
+        },
         {
           "id": "cc-585e893c69",
           "name": "Brisbane Roar FC W vs Perth Glory FC W | 12:50 30/12",
@@ -1037,77 +1108,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1632146_04ecfb76_20261230.png?v=04ecfb76",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-c8667937a0",
-          "name": "Avotthava PK vs Ratchaburi FC | 15:00 30/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-c8667937a0",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-c8667937a0",
-                  "name": "Avotthava PK vs Ratchaburi FC",
-                  "streams": [
-                    {
-                      "id": "st-c8667937a0",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-5a54d76108",
-                          "name": "Tèo",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798578253_hd/1798578253_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Thái Lan League Cup",
-            "team_a": "Avotthava PK",
-            "team_b": "Ratchaburi FC",
-            "logo_a": "https://images.keovip88.net/images/teams/bg-pathum-united.png",
-            "logo_b": "https://images.keovip88.net/images/teams/ratchaburi-fc.png",
-            "time": "15:00 30/12",
-            "blv": "Tèo",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b31a6a51337849993a63f82_6e029702_20261230.png?v=6e029702",
             "width": 1600,
             "height": 1200
           }
@@ -5715,7 +5715,7 @@
         },
         {
           "id": "gv-e129fd2ed4",
-          "name": "NanJing Monkey Kings vs Tianjin Pioneers | 18:35 30/12",
+          "name": "NanJing Monkey Kings vs Gold Lions | 18:35 30/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -5734,7 +5734,7 @@
               "contents": [
                 {
                   "id": "ct-e129fd2ed4",
-                  "name": "NanJing Monkey Kings vs Tianjin Pioneers",
+                  "name": "NanJing Monkey Kings vs Gold Lions",
                   "streams": [
                     {
                       "id": "st-e129fd2ed4",
@@ -5767,9 +5767,9 @@
           "org_metadata": {
             "league": "Chinese Basketball Association",
             "team_a": "NanJing Monkey Kings",
-            "team_b": "Tianjin Pioneers",
+            "team_b": "Gold Lions",
             "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/e3bbce6525ca22d736f744cd2e31ff59.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/c95a72565d21fd4797acfbfb63c829e8.PNG",
+            "logo_b": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTb7BSAUKNr6NdbWxPQ_BNlCKwZFgtLGuXsefI-H9pTmkPwTSe7gIgO4nQ&s=10",
             "time": "18:35 30/12",
             "blv": "Cú",
             "is_live": false,
@@ -5779,7 +5779,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/24183477_18990b2a_20261230.png?v=18990b2a",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/24183477_7f97684b_20261230.png?v=7f97684b",
             "width": 1600,
             "height": 1200
           }
@@ -6072,83 +6072,11 @@
     },
     {
       "id": "grp-billiards",
-      "name": "🎱 Billiards (2 LIVE)",
+      "name": "🎱 Billiards (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "chtv-c6d967802a",
-          "name": "BALONGNAVS vs REY2 PAGADIAN | Bỉm Sữa",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-c6d967802a",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-c6d967802a",
-                  "name": "BALONGNAVS vs REY2 PAGADIAN",
-                  "streams": [
-                    {
-                      "id": "st-c6d967802a",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-c6d967802a",
-                          "name": "Bỉm Sữa",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12057/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "meo",
-            "team_a": "BALONGNAVS",
-            "team_b": "REY2 PAGADIAN",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798611684014_M%E1%BB%B9.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798611683964_M%E1%BB%B9.png",
-            "time": "13:00 30/12",
-            "blv": "Bỉm Sữa",
-            "is_live": true,
-            "time_sort": 1798610400,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-c6d967802a_94d0c23c_20261230.png?v=94d0c23c",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "chtv-60a7a85e69",
           "name": "phương nam vs quang | SÊ KÔÔ",
