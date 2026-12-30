@@ -931,11 +931,86 @@
     },
     {
       "id": "grp-bóng-đá",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
+        {
+          "id": "xc-647a924986",
+          "name": "Al Jazira vs Bani Yas | 22:45 30/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-647a924986",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-647a924986",
+                  "name": "Al Jazira vs Bani Yas",
+                  "streams": [
+                    {
+                      "id": "st-647a924986",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c8987d572f",
+                          "name": "BLV Khô Cá",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Pro League",
+            "team_a": "Al Jazira",
+            "team_b": "Bani Yas",
+            "logo_a": "https://apiv3.apifootball.com/badges/7826_al-jazira.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/7825_bani-yas.jpg",
+            "time": "22:45",
+            "date": "30/12",
+            "blv": "BLV Khô Cá",
+            "is_live": true,
+            "cate_type": "football",
+            "status": "live",
+            "home_score": 4,
+            "away_score": 1
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/59649_b05c0650_20261231.png?v=b05c0650",
+            "width": 1600,
+            "height": 1200
+          }
+        },
         {
           "id": "cc-fc37b98f23",
           "name": "Al Faisaly vs Al Salt | 23:00 30/12",
@@ -2462,6 +2537,77 @@
           }
         },
         {
+          "id": "pl-fe16a6fea7",
+          "name": "FC Felgueiras vs Estrela Amadora | 18:00 31/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-fe16a6fea7",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-fe16a6fea7",
+                  "name": "FC Felgueiras vs Estrela Amadora",
+                  "streams": [
+                    {
+                      "id": "st-fe16a6fea7",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-3a5042c2a4",
+                          "name": "LÝ LÈO",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/575b6e53222347aeadc003e1c07b9103/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Portuguese Cup",
+            "team_a": "FC Felgueiras",
+            "team_b": "Estrela Amadora",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/v2y8m4zh928ql07/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/p4jwq2gh2ovm0ve/image/small",
+            "time": "18:00 31/12",
+            "blv": "LÝ LÈO",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/3glrw7h4wdkxqdy_6f3d40ee_20261231.png?v=6f3d40ee",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "pl-4512bfb230",
           "name": "Dogra FC vs Al-Ramtha SC | 19:00 31/12",
           "type": "single",
@@ -2675,81 +2821,6 @@
           }
         },
         {
-          "id": "xc-7668636048",
-          "name": "Al Ittihad vs Al Taawon | 00:00 01/01",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-7668636048",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-7668636048",
-                  "name": "Al Ittihad vs Al Taawon",
-                  "streams": [
-                    {
-                      "id": "st-7668636048",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-c8987d572f",
-                          "name": "BLV Khô Cá",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Saudi League",
-            "team_a": "Al Ittihad",
-            "team_b": "Al Taawon",
-            "logo_a": "https://apiv3.apifootball.com/badges/6328_al-ittihad.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/368_al-taawoun.jpg",
-            "time": "00:00",
-            "date": "01/01",
-            "blv": "BLV Khô Cá",
-            "is_live": false,
-            "cate_type": "football",
-            "status": "scheduled",
-            "home_score": 0,
-            "away_score": 0
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103243_2f82c9c7_20261231.png?v=2f82c9c7",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "xc-51882a972e",
           "name": "Manchester Utd vs Sunderland | 02:30 31/12",
           "type": "single",
@@ -2930,116 +3001,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103135_ca1a0154_20261231.png?v=ca1a0154",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "xc-1b68a4d77d",
-          "name": "Felgueiras vs Estrela | 18:00 31/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-1b68a4d77d",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-1b68a4d77d",
-                  "name": "Felgueiras vs Estrela",
-                  "streams": [
-                    {
-                      "id": "st-1b68a4d77d",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-c8987d572f",
-                          "name": "BLV Khô Cá",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "src-fe16a6fea7",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-fe16a6fea7",
-                  "name": "FC Felgueiras vs Estrela Amadora",
-                  "streams": [
-                    {
-                      "id": "st-fe16a6fea7",
-                      "name": "Phalang - LÝ LÈO",
-                      "stream_links": [
-                        {
-                          "id": "lnk-3a5042c2a4",
-                          "name": "LÝ LÈO",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/575b6e53222347aeadc003e1c07b9103/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Taça de Portugal",
-            "team_a": "Felgueiras",
-            "team_b": "Estrela",
-            "logo_a": "https://apiv3.apifootball.com/badges/5973_felgueiras-1932.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/5946_estrela.jpg",
-            "time": "18:00",
-            "date": "31/12",
-            "blv": "BLV Khô Cá",
-            "is_live": false,
-            "cate_type": "football",
-            "status": "scheduled",
-            "home_score": 0,
-            "away_score": 0
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103137_952349a9_20261231.png?v=952349a9",
             "width": 1600,
             "height": 1200
           }
@@ -3990,7 +3951,7 @@
     },
     {
       "id": "grp-billiards",
-      "name": "🎱 Billiards (5 LIVE)",
+      "name": "🎱 Billiards (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -4140,78 +4101,6 @@
           }
         },
         {
-          "id": "chtv-97c82df5b7",
-          "name": "JESON vs WANING 9 10 | Xinh Yeu",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-97c82df5b7",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-97c82df5b7",
-                  "name": "JESON vs WANING 9 10",
-                  "streams": [
-                    {
-                      "id": "st-97c82df5b7",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-97c82df5b7",
-                          "name": "Xinh Yeu",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12088/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "phi bịp",
-            "team_a": "JESON",
-            "team_b": "WANING 9 10",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798649912427_Screenshot%202026-11-24%20165734.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798649914166_Screenshot%202026-11-24%20165734.png",
-            "time": "00:00 31/12",
-            "blv": "Xinh Yeu",
-            "is_live": true,
-            "time_sort": 1798650000,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-97c82df5b7_916e4f40_20261231.png?v=916e4f40",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "chtv-500b2d678f",
           "name": "JERICO BANARES vs DE LUNA | BÚN CHÓ",
           "type": "single",
@@ -4284,8 +4173,8 @@
           }
         },
         {
-          "id": "chtv-d3c3724864",
-          "name": "Burger vs Mais 7/10 Under | GIÀNG A PHỌ",
+          "id": "chtv-97c82df5b7",
+          "name": "JESON vs WANING 9 10 | Xinh Yeu",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -4299,23 +4188,23 @@
           ],
           "sources": [
             {
-              "id": "src-d3c3724864",
+              "id": "src-97c82df5b7",
               "name": "ChoangTV",
               "contents": [
                 {
-                  "id": "ct-d3c3724864",
-                  "name": "Burger vs Mais 7/10 Under",
+                  "id": "ct-97c82df5b7",
+                  "name": "JESON vs WANING 9 10",
                   "streams": [
                     {
-                      "id": "st-d3c3724864",
+                      "id": "st-97c82df5b7",
                       "name": "CHTV",
                       "stream_links": [
                         {
-                          "id": "lnk-d3c3724864",
-                          "name": "GIÀNG A PHỌ",
+                          "id": "lnk-97c82df5b7",
+                          "name": "Xinh Yeu",
                           "type": "hls",
                           "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12090/index.m3u8",
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12088/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -4335,22 +4224,94 @@
             }
           ],
           "org_metadata": {
-            "league": "3Cushion Sports Bar",
-            "team_a": "Burger",
-            "team_b": "Mais 7/10 Under",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798649255295_Screenshot%202026-11-24%20165734.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798649257678_Screenshot%202026-11-24%20165734.png",
-            "time": "00:56 31/12",
-            "blv": "GIÀNG A PHỌ",
+            "league": "phi bịp",
+            "team_a": "JESON",
+            "team_b": "WANING 9 10",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798649912427_Screenshot%202026-11-24%20165734.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798649914166_Screenshot%202026-11-24%20165734.png",
+            "time": "00:00 31/12",
+            "blv": "Xinh Yeu",
             "is_live": true,
-            "time_sort": 1798653360,
+            "time_sort": 1798650000,
             "cate_type": "billiards"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-d3c3724864_284889c3_20261231.png?v=284889c3",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-97c82df5b7_916e4f40_20261231.png?v=916e4f40",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-b3eda1c425",
+          "name": "Crystal Palace vs Bournemouth | 02:30 31/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-b3eda1c425",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-b3eda1c425",
+                  "name": "Crystal Palace vs Bournemouth",
+                  "streams": [
+                    {
+                      "id": "st-b3eda1c425",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-b3eda1c425",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12068/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "bóng bánh",
+            "team_a": "Crystal Palace",
+            "team_b": "Bournemouth",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798623073063_Screenshot%202026-12-02%20163025.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798623094088_Screenshot%202026-12-30%20163127.png",
+            "time": "02:30 31/12",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1798659000,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-b3eda1c425_8be9c994_20261231.png?v=8be9c994",
             "width": 1600,
             "height": 1200
           }
@@ -4639,78 +4600,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-8a1c579b3d_c36cfe36_20261231.png?v=c36cfe36",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-b3eda1c425",
-          "name": "Crystal Palace vs Bournemouth | 02:30 31/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-b3eda1c425",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-b3eda1c425",
-                  "name": "Crystal Palace vs Bournemouth",
-                  "streams": [
-                    {
-                      "id": "st-b3eda1c425",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-b3eda1c425",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12068/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "bóng bánh",
-            "team_a": "Crystal Palace",
-            "team_b": "Bournemouth",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798623073063_Screenshot%202026-12-02%20163025.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798623094088_Screenshot%202026-12-30%20163127.png",
-            "time": "02:30 31/12",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1798659000,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-b3eda1c425_8be9c994_20261231.png?v=8be9c994",
             "width": 1600,
             "height": 1200
           }
