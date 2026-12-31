@@ -931,82 +931,11 @@
     },
     {
       "id": "grp-bóng-đá",
-      "name": "⚽ Bóng Đá",
+      "name": "⚽ Bóng Đá (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "pl-67cfe63c8c",
-          "name": "Al Ittihad(KSA) vs Al Taawoun | 00:00 01/01",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-67cfe63c8c",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-67cfe63c8c",
-                  "name": "Al Ittihad(KSA) vs Al Taawoun",
-                  "streams": [
-                    {
-                      "id": "st-67cfe63c8c",
-                      "name": "PL",
-                      "stream_links": [
-                        {
-                          "id": "lnk-3344b1766c",
-                          "name": "LÝ LẠNH LÙNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/90280e6e04a946e0a29bc07d33e7702c/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Saudi Professional League",
-            "team_a": "Al Ittihad(KSA)",
-            "team_b": "Al Taawoun",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/9vjxm8ghyv3r6od/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/zp5rzghj93nq82w/image/small",
-            "time": "00:00 01/01",
-            "blv": "LÝ LẠNH LÙNG",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/6ypq3nhv9dvpmd7_8f2c8473_20261231.png?v=8f2c8473",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "cc-26ebb1d922",
           "name": "Central Coast Mariners W vs Melbourne City W | 12:15 31/12",
@@ -1015,10 +944,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -1100,7 +1029,7 @@
             "logo_b": "https://media.chuoichientv.net/media/uploads/20250623_133802_858d0eac.png",
             "time": "12:15 31/12",
             "blv": "Chuối Chao",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -1108,6 +1037,77 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1632147_17ee063d_20261231.png?v=17ee063d",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "pl-67cfe63c8c",
+          "name": "Al Ittihad(KSA) vs Al Taawoun | 00:00 01/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-67cfe63c8c",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-67cfe63c8c",
+                  "name": "Al Ittihad(KSA) vs Al Taawoun",
+                  "streams": [
+                    {
+                      "id": "st-67cfe63c8c",
+                      "name": "PL",
+                      "stream_links": [
+                        {
+                          "id": "lnk-3344b1766c",
+                          "name": "LÝ LẠNH LÙNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/90280e6e04a946e0a29bc07d33e7702c/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Saudi Professional League",
+            "team_a": "Al Ittihad(KSA)",
+            "team_b": "Al Taawoun",
+            "logo_a": "https://imgts.sportpulseapiz.com/football/team/9vjxm8ghyv3r6od/image/small",
+            "logo_b": "https://imgts.sportpulseapiz.com/football/team/zp5rzghj93nq82w/image/small",
+            "time": "00:00 01/01",
+            "blv": "LÝ LẠNH LÙNG",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/6ypq3nhv9dvpmd7_8f2c8473_20261231.png?v=8f2c8473",
             "width": 1600,
             "height": 1200
           }
