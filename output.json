@@ -937,8 +937,8 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "pl-9530516c66",
-          "name": "Central Coast Mariners vs Melbourne City | 15:00 31/12",
+          "id": "gv-5e06169271",
+          "name": "Felgueiras vs Estrela | 18:00 31/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -952,23 +952,93 @@
           ],
           "sources": [
             {
-              "id": "src-9530516c66",
+              "id": "src-5e06169271",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-5e06169271",
+                  "name": "Felgueiras vs Estrela",
+                  "streams": [
+                    {
+                      "id": "st-5e06169271",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-0cf26d2c46",
+                          "name": "Trĩ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798690608_hd/1798690608_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "src-1b68a4d77d",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-1b68a4d77d",
+                  "name": "Felgueiras vs Estrela",
+                  "streams": [
+                    {
+                      "id": "st-1b68a4d77d",
+                      "name": "PhaoHoa - BLV Khô Cá",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c8987d572f",
+                          "name": "BLV Khô Cá",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "src-fe16a6fea7",
               "name": "PhaLangTV",
               "contents": [
                 {
-                  "id": "ct-9530516c66",
-                  "name": "Central Coast Mariners vs Melbourne City",
+                  "id": "ct-fe16a6fea7",
+                  "name": "FC Felgueiras vs Estrela Amadora",
                   "streams": [
                     {
-                      "id": "st-9530516c66",
-                      "name": "PL",
+                      "id": "st-fe16a6fea7",
+                      "name": "Phalang - LÃM LÀNG",
                       "stream_links": [
                         {
-                          "id": "lnk-fc292eab33",
-                          "name": "LÝ LẠNH LÙNG",
+                          "id": "lnk-d9b5ea0d87",
+                          "name": "LÃM LÀNG",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pull.digitalcdn.net/live/bbcd9bbc18a34117bda884cf362faeab/index.m3u8",
+                          "url": "https://pull.digitalcdn.net/live/575b6e53222347aeadc003e1c07b9103/index.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -988,13 +1058,13 @@
             }
           ],
           "org_metadata": {
-            "league": "Australia A-League",
-            "team_a": "Central Coast Mariners",
-            "team_b": "Melbourne City",
-            "logo_a": "https://imgts.sportpulseapiz.com/football/team/8yomo4h7vvzq0j6/image/small",
-            "logo_b": "https://imgts.sportpulseapiz.com/football/team/3glrw7hw29eqdyj/image/small",
-            "time": "15:00 31/12",
-            "blv": "LÝ LẠNH LÙNG",
+            "league": "Portugal - Taça de Portugal",
+            "team_a": "Felgueiras",
+            "team_b": "Estrela",
+            "logo_a": "https://static.flashscore.com/res/image/data/xGblpBh5-vk3KAD9k.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/GGgeTGwS-OtN6V8lD.png",
+            "time": "18:00 31/12",
+            "blv": "Trĩ",
             "is_live": true,
             "cate_type": "football"
           },
@@ -1002,7 +1072,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/pl-port/refs/heads/main/thumbs/l7oqdehgpn8dr51_7c911c39_20261231.png?v=7c911c39",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/ddhe2qbb4hpj_62b24c33_20261231.png?v=62b24c33",
             "width": 1600,
             "height": 1200
           }
@@ -1284,147 +1354,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1667380_bd74c945_20261231.png?v=bd74c945",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-5e06169271",
-          "name": "Felgueiras vs Estrela | 18:00 31/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-5e06169271",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-5e06169271",
-                  "name": "Felgueiras vs Estrela",
-                  "streams": [
-                    {
-                      "id": "st-5e06169271",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-0cf26d2c46",
-                          "name": "Trĩ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798690608_hd/1798690608_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "src-1b68a4d77d",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-1b68a4d77d",
-                  "name": "Felgueiras vs Estrela",
-                  "streams": [
-                    {
-                      "id": "st-1b68a4d77d",
-                      "name": "PhaoHoa - BLV Khô Cá",
-                      "stream_links": [
-                        {
-                          "id": "lnk-c8987d572f",
-                          "name": "BLV Khô Cá",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "src-fe16a6fea7",
-              "name": "PhaLangTV",
-              "contents": [
-                {
-                  "id": "ct-fe16a6fea7",
-                  "name": "FC Felgueiras vs Estrela Amadora",
-                  "streams": [
-                    {
-                      "id": "st-fe16a6fea7",
-                      "name": "Phalang - LÃM LÀNG",
-                      "stream_links": [
-                        {
-                          "id": "lnk-d9b5ea0d87",
-                          "name": "LÃM LÀNG",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pull.digitalcdn.net/live/575b6e53222347aeadc003e1c07b9103/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://phalang.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Portugal - Taça de Portugal",
-            "team_a": "Felgueiras",
-            "team_b": "Estrela",
-            "logo_a": "https://static.flashscore.com/res/image/data/xGblpBh5-vk3KAD9k.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/GGgeTGwS-OtN6V8lD.png",
-            "time": "18:00 31/12",
-            "blv": "Trĩ",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/ddhe2qbb4hpj_62b24c33_20261231.png?v=62b24c33",
             "width": 1600,
             "height": 1200
           }
@@ -3922,83 +3851,11 @@
     },
     {
       "id": "grp-billiards",
-      "name": "🎱 Billiards (3 LIVE)",
+      "name": "🎱 Billiards (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "chtv-c26b250bc4",
-          "name": "Khải tony vs dũng quốc oai | SÊ KÔÔ",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-c26b250bc4",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-c26b250bc4",
-                  "name": "Khải tony vs dũng quốc oai",
-                  "streams": [
-                    {
-                      "id": "st-c26b250bc4",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-c26b250bc4",
-                          "name": "SÊ KÔÔ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12105/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "top top",
-            "team_a": "Khải tony",
-            "team_b": "dũng quốc oai",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798704382906_Screenshot%202026-11-19%20180418.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798704385503_Screenshot%202026-11-19%20180418.png",
-            "time": "16:07 31/12",
-            "blv": "SÊ KÔÔ",
-            "is_live": true,
-            "time_sort": 1798708027,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-c26b250bc4_43ee08e8_20261231.png?v=43ee08e8",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "chtv-bba0d8cc82",
           "name": "Guard vs Jeje Lowest | GIÀNG A PHỌ",
