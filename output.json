@@ -1563,6 +1563,41 @@
                   ]
                 }
               ]
+            },
+            {
+              "id": "src-685d10b21d",
+              "name": "PhaLangTV",
+              "contents": [
+                {
+                  "id": "ct-685d10b21d",
+                  "name": "Bristol City vs West Ham",
+                  "streams": [
+                    {
+                      "id": "st-685d10b21d",
+                      "name": "Phalang - LÃM LÀNG",
+                      "stream_links": [
+                        {
+                          "id": "lnk-94bcc5ebe5",
+                          "name": "LÃM LÀNG",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pull.digitalcdn.net/live/ae43e85b6701438e8e2221aa3f1c8298/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://phalang.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
             }
           ],
           "org_metadata": {
@@ -1856,14 +1891,14 @@
                   "streams": [
                     {
                       "id": "st-f704d444ce",
-                      "name": "CCport - Chuối Nhỏ",
+                      "name": "CCport - Chuối Lá",
                       "stream_links": [
                         {
-                          "id": "lnk-96219b047b",
-                          "name": "Chuối Nhỏ HD1",
+                          "id": "lnk-15d5e70700",
+                          "name": "Chuối Lá HD1",
                           "type": "hls",
                           "default": true,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8",
+                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -1876,11 +1911,11 @@
                           ]
                         },
                         {
-                          "id": "lnk-706932a60e",
-                          "name": "Chuối Nhỏ HD2",
+                          "id": "lnk-0001f270a8",
+                          "name": "Chuối Lá HD2",
                           "type": "hls",
                           "default": false,
-                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8",
+                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilahd/playlist.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -1893,11 +1928,11 @@
                           ]
                         },
                         {
-                          "id": "lnk-ceeb11f873",
-                          "name": "Chuối Nhỏ FHD",
+                          "id": "lnk-e91447f6ff",
+                          "name": "Chuối Lá FHD",
                           "type": "hls",
                           "default": false,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8",
+                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoilahd/playlist.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -2471,14 +2506,14 @@
                   "streams": [
                     {
                       "id": "st-703231006f",
-                      "name": "CCport - Chuối Lá",
+                      "name": "CCport - Chuối Nhỏ",
                       "stream_links": [
                         {
-                          "id": "lnk-15d5e70700",
-                          "name": "Chuối Lá HD1",
+                          "id": "lnk-96219b047b",
+                          "name": "Chuối Nhỏ HD1",
                           "type": "hls",
                           "default": true,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8",
+                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -2491,11 +2526,11 @@
                           ]
                         },
                         {
-                          "id": "lnk-0001f270a8",
-                          "name": "Chuối Lá HD2",
+                          "id": "lnk-706932a60e",
+                          "name": "Chuối Nhỏ HD2",
                           "type": "hls",
                           "default": false,
-                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilahd/playlist.m3u8",
+                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -2508,11 +2543,11 @@
                           ]
                         },
                         {
-                          "id": "lnk-e91447f6ff",
-                          "name": "Chuối Lá FHD",
+                          "id": "lnk-ceeb11f873",
+                          "name": "Chuối Nhỏ FHD",
                           "type": "hls",
                           "default": false,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoilahd/playlist.m3u8",
+                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -4229,83 +4264,11 @@
     },
     {
       "id": "grp-billiards",
-      "name": "🎱 Billiards (3 LIVE)",
+      "name": "🎱 Billiards (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "chtv-28fd05208b",
-          "name": "WANING SURIGAO vs BOSS TORYAW 5 7 10 + 1 WIN | BÚN CHÓ",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-28fd05208b",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-28fd05208b",
-                  "name": "WANING SURIGAO vs BOSS TORYAW 5 7 10 + 1 WIN",
-                  "streams": [
-                    {
-                      "id": "st-28fd05208b",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-28fd05208b",
-                          "name": "BÚN CHÓ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12128/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "phi quá bịp",
-            "team_a": "WANING SURIGAO",
-            "team_b": "BOSS TORYAW 5 7 10 + 1 WIN",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798802881082_Screenshot%202027-01-01%20182754.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798802959197_Screenshot%202027-01-01%20182821.png",
-            "time": "19:00 01/01",
-            "blv": "BÚN CHÓ",
-            "is_live": true,
-            "time_sort": 1798804800,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-28fd05208b_a264967d_20270101.png?v=a264967d",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "chtv-9119d4225b",
           "name": "Jonas Magpantay vs Kyle Amoroto | Đại Kê",
