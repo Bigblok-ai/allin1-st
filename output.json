@@ -3090,7 +3090,7 @@
     },
     {
       "id": "grp-bóng-rổ",
-      "name": "🏀 Bóng Rổ",
+      "name": "🏀 Bóng Rổ (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -3103,10 +3103,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -3154,7 +3154,7 @@
             "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/d1c8a0f21d4d300f8ddce93f11b79c70.png",
             "time": "18:35 01/01",
             "blv": "Ngu",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "basketball"
           },
           "image": {
@@ -3174,10 +3174,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -3225,7 +3225,7 @@
             "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/1cb8d991c7b1dbf8f56adbb08619f919.png",
             "time": "18:35 01/01",
             "blv": "Mickey",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "basketball"
           },
           "image": {
@@ -4339,6 +4339,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-9119d4225b_a7c71b8a_20270101.png?v=a7c71b8a",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-2ef0571c92",
+          "name": "Al Nassr vs Al Hilal | 23:30 01/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-2ef0571c92",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-2ef0571c92",
+                  "name": "Al Nassr vs Al Hilal",
+                  "streams": [
+                    {
+                      "id": "st-2ef0571c92",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-2ef0571c92",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12127/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "bóng bánh",
+            "team_a": "Al Nassr",
+            "team_b": "Al Hilal",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798801626405_Screenshot%202026-12-04%20163319.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798801645044_Screenshot%202027-01-01%20180718.png",
+            "time": "23:30 01/01",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1798821000,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-2ef0571c92_4de86afe_20270101.png?v=4de86afe",
             "width": 1600,
             "height": 1200
           }
