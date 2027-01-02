@@ -931,14 +931,14 @@
     },
     {
       "id": "grp-bóng-đá",
-      "name": "⚽ Bóng Đá (4 LIVE)",
+      "name": "⚽ Bóng Đá (5 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
         {
-          "id": "gv-38d0fd29b1",
-          "name": "Sydney FC vs Brisbane Roar FC | 15:40 02/01",
+          "id": "xc-1a50fb75fc",
+          "name": "Sydney FC vs Brisbane Roar | 15:40 02/01",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -952,41 +952,6 @@
           ],
           "sources": [
             {
-              "id": "src-38d0fd29b1",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-38d0fd29b1",
-                  "name": "Sydney FC vs Brisbane Roar FC",
-                  "streams": [
-                    {
-                      "id": "st-38d0fd29b1",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-e1c361c14e",
-                          "name": "Tỵ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798635280_hd/1798635280_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
               "id": "src-1a50fb75fc",
               "name": "XoiChe TV",
               "contents": [
@@ -996,7 +961,7 @@
                   "streams": [
                     {
                       "id": "st-1a50fb75fc",
-                      "name": "PhaoHoa - BLV Khô Cá",
+                      "name": "XoiChe TV",
                       "stream_links": [
                         {
                           "id": "lnk-c8987d572f",
@@ -1023,21 +988,169 @@
             }
           ],
           "org_metadata": {
-            "league": "VĐQG Úc",
+            "league": "A-League Men",
             "team_a": "Sydney FC",
-            "team_b": "Brisbane Roar FC",
-            "logo_a": "https://images.keovip88.net/images/teams/sydney-fc.png",
-            "logo_b": "https://images.keovip88.net/images/teams/brisbane-roar.png",
-            "time": "15:40 02/01",
-            "blv": "Tỵ",
+            "team_b": "Brisbane Roar",
+            "logo_a": "https://apiv3.apifootball.com/badges/390_sydney.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/399_brisbane-roar-fc.jpg",
+            "time": "15:40",
+            "date": "02/01",
+            "blv": "BLV Khô Cá",
             "is_live": true,
-            "cate_type": "football"
+            "cate_type": "football",
+            "status": "live",
+            "home_score": 1,
+            "away_score": 1
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/gv-port/refs/heads/main/thumbs/6b2db21c133784999347261b_2e574bfe_20270102.png?v=2e574bfe",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103413_c202a9e1_20270102.png?v=c202a9e1",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "xc-9c7c5b7a2b",
+          "name": "Nam Dinh vs Xuan Thien Phu Tho | 18:00 02/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-9c7c5b7a2b",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-9c7c5b7a2b",
+                  "name": "Nam Dinh vs Xuan Thien Phu Tho",
+                  "streams": [
+                    {
+                      "id": "st-9c7c5b7a2b",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e3b4108ed2",
+                          "name": "BLV Khô Cay",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "src-d936acd60f",
+              "name": "ChuoiChienTV",
+              "contents": [
+                {
+                  "id": "ct-d936acd60f",
+                  "name": "Nam Dinh vs Xuan Thien Phu Tho",
+                  "streams": [
+                    {
+                      "id": "st-d936acd60f",
+                      "name": "CCport - Chuối Kem",
+                      "stream_links": [
+                        {
+                          "id": "lnk-54fbd1fdde",
+                          "name": "Chuối Kem HD1",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://fhd-01.cctvsignal.xyz/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "lnk-fc824527c7",
+                          "name": "Chuối Kem HD2",
+                          "type": "hls",
+                          "default": false,
+                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoikemhd/playlist.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://fhd-01.cctvsignal.xyz/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "lnk-262f74ad58",
+                          "name": "Chuối Kem FHD",
+                          "type": "hls",
+                          "default": false,
+                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://fhd-01.cctvsignal.xyz/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Cup",
+            "team_a": "Nam Dinh",
+            "team_b": "Xuan Thien Phu Tho",
+            "logo_a": "https://apiv3.apifootball.com/badges/8060_nam-nh.jpg",
+            "logo_b": "",
+            "time": "18:00",
+            "date": "02/01",
+            "blv": "BLV Khô Cay",
+            "is_live": true,
+            "cate_type": "football",
+            "status": "live",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103422_666f73e7_20270102.png?v=666f73e7",
             "width": 1600,
             "height": 1200
           }
@@ -4808,150 +4921,6 @@
           }
         },
         {
-          "id": "xc-9c7c5b7a2b",
-          "name": "Nam Dinh vs Xuan Thien Phu Tho | 18:00 02/01",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-9c7c5b7a2b",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-9c7c5b7a2b",
-                  "name": "Nam Dinh vs Xuan Thien Phu Tho",
-                  "streams": [
-                    {
-                      "id": "st-9c7c5b7a2b",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-e3b4108ed2",
-                          "name": "BLV Khô Cay",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "src-d936acd60f",
-              "name": "ChuoiChienTV",
-              "contents": [
-                {
-                  "id": "ct-d936acd60f",
-                  "name": "Nam Dinh vs Xuan Thien Phu Tho",
-                  "streams": [
-                    {
-                      "id": "st-d936acd60f",
-                      "name": "CCport - Chuối Kem",
-                      "stream_links": [
-                        {
-                          "id": "lnk-54fbd1fdde",
-                          "name": "Chuối Kem HD1",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-fc824527c7",
-                          "name": "Chuối Kem HD2",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoikemhd/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-262f74ad58",
-                          "name": "Chuối Kem FHD",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Cup",
-            "team_a": "Nam Dinh",
-            "team_b": "Xuan Thien Phu Tho",
-            "logo_a": "https://apiv3.apifootball.com/badges/8060_nam-nh.jpg",
-            "logo_b": "",
-            "time": "18:00",
-            "date": "02/01",
-            "blv": "BLV Khô Cay",
-            "is_live": false,
-            "cate_type": "football",
-            "status": "scheduled",
-            "home_score": 0,
-            "away_score": 0
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103422_666f73e7_20270102.png?v=666f73e7",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "xc-de34e238d8",
           "name": "Phu Dong Ninh Binh vs Hung Yen | 18:00 03/01",
           "type": "single",
@@ -6926,78 +6895,6 @@
           }
         },
         {
-          "id": "chtv-540a82d210",
-          "name": "Vallecano vs Atletico | 20:00 02/01",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-540a82d210",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-540a82d210",
-                  "name": "Vallecano vs Atletico",
-                  "streams": [
-                    {
-                      "id": "st-540a82d210",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-540a82d210",
-                          "name": "Stream",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12126/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "bóng bánh",
-            "team_a": "Vallecano",
-            "team_b": "Atletico",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798801541625_Screenshot%202027-01-01%20180534.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798801573439_Screenshot%202026-12-02%20164133.png",
-            "time": "20:00 02/01",
-            "blv": "",
-            "is_live": false,
-            "time_sort": 1798894800,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-540a82d210_29234554_20270102.png?v=29234554",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "chtv-4f9c6b9db6",
           "name": "Carlo Biado vs Kenneth Arpilleda | 20:00 02/01 | BÚN CHÓ",
           "type": "single",
@@ -7065,6 +6962,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-4f9c6b9db6_8cfcd0d6_20270102.png?v=8cfcd0d6",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "chtv-540a82d210",
+          "name": "Vallecano vs Atletico | 20:00 02/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-540a82d210",
+              "name": "ChoangTV",
+              "contents": [
+                {
+                  "id": "ct-540a82d210",
+                  "name": "Vallecano vs Atletico",
+                  "streams": [
+                    {
+                      "id": "st-540a82d210",
+                      "name": "CHTV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-540a82d210",
+                          "name": "Stream",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12126/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://choangtv25.com/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "bóng bánh",
+            "team_a": "Vallecano",
+            "team_b": "Atletico",
+            "logo_a": "https://cdn-choangtv.com/img/logo/1798801541625_Screenshot%202027-01-01%20180534.png",
+            "logo_b": "https://cdn-choangtv.com/img/logo/1798801573439_Screenshot%202026-12-02%20164133.png",
+            "time": "20:00 02/01",
+            "blv": "",
+            "is_live": false,
+            "time_sort": 1798894800,
+            "cate_type": "billiards"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-540a82d210_29234554_20270102.png?v=29234554",
             "width": 1600,
             "height": 1200
           }
