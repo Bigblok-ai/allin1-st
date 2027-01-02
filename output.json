@@ -931,7 +931,7 @@
     },
     {
       "id": "grp-bóng-đá",
-      "name": "⚽ Bóng Đá (8 LIVE)",
+      "name": "⚽ Bóng Đá (9 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -1632,7 +1632,7 @@
             "blv": "BLV Khô Bún",
             "is_live": true,
             "cate_type": "football",
-            "status": "half_time",
+            "status": "live",
             "home_score": 1,
             "away_score": 1
           },
@@ -1641,6 +1641,81 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103423_9c054538_20270102.png?v=9c054538",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "xc-6461c7284a",
+          "name": "Brighton vs Manchester Utd | 19:30 02/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-6461c7284a",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-6461c7284a",
+                  "name": "Brighton vs Manchester Utd",
+                  "streams": [
+                    {
+                      "id": "st-6461c7284a",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-484b46424a",
+                          "name": "BLV Khô Cóc",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_22ba35ebaa/index.m3u8?token=rnGiAKd7Ef-B1Q39PpqAGJSIrNI8dj2Sz-3IRtLMfUs",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Premier League",
+            "team_a": "Brighton",
+            "team_b": "Manchester Utd",
+            "logo_a": "https://apiv3.apifootball.com/badges/3079_brighton--hove-albion.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/102_manchester-united.jpg",
+            "time": "19:30",
+            "date": "02/01",
+            "blv": "BLV Khô Cóc",
+            "is_live": true,
+            "cate_type": "football",
+            "status": "live",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103437_bc0dfc30_20270102.png?v=bc0dfc30",
             "width": 1600,
             "height": 1200
           }
@@ -4932,81 +5007,6 @@
           }
         },
         {
-          "id": "xc-6461c7284a",
-          "name": "Brighton vs Manchester Utd | 19:30 02/01",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-6461c7284a",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-6461c7284a",
-                  "name": "Brighton vs Manchester Utd",
-                  "streams": [
-                    {
-                      "id": "st-6461c7284a",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-484b46424a",
-                          "name": "BLV Khô Cóc",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_22ba35ebaa/index.m3u8?token=rnGiAKd7Ef-B1Q39PpqAGJSIrNI8dj2Sz-3IRtLMfUs",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Premier League",
-            "team_a": "Brighton",
-            "team_b": "Manchester Utd",
-            "logo_a": "https://apiv3.apifootball.com/badges/3079_brighton--hove-albion.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/102_manchester-united.jpg",
-            "time": "19:30",
-            "date": "02/01",
-            "blv": "BLV Khô Cóc",
-            "is_live": false,
-            "cate_type": "football",
-            "status": "scheduled",
-            "home_score": 0,
-            "away_score": 0
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103437_bc0dfc30_20270102.png?v=bc0dfc30",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "xc-b7fb6ab806",
           "name": "Rayo Vallecano vs Atl. Madrid | 20:00 02/01",
           "type": "single",
@@ -6468,7 +6468,7 @@
     },
     {
       "id": "grp-billiards",
-      "name": "🎱 Billiards (2 LIVE)",
+      "name": "🎱 Billiards (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -6541,78 +6541,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-b17cd3a3e5_e658d4e8_20270102.png?v=e658d4e8",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "chtv-57fa2b5db5",
-          "name": "NAM HOÀNG vs LONG TỄU | SÊ KÔÔ",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-57fa2b5db5",
-              "name": "ChoangTV",
-              "contents": [
-                {
-                  "id": "ct-57fa2b5db5",
-                  "name": "NAM HOÀNG vs LONG TỄU",
-                  "streams": [
-                    {
-                      "id": "st-57fa2b5db5",
-                      "name": "CHTV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-57fa2b5db5",
-                          "name": "SÊ KÔÔ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://cdn.sports-cas889abxfileposo.site/live/live12173/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://choangtv25.com/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "V11 - TITANIUM X CPBA TITAN TOURNAMENT",
-            "team_a": "NAM HOÀNG",
-            "team_b": "LONG TỄU",
-            "logo_a": "https://cdn-choangtv.com/img/logo/1798884986276_Screenshot%202026-11-19%20180418.png",
-            "logo_b": "https://cdn-choangtv.com/img/logo/1798884989058_Screenshot%202026-11-19%20180418.png",
-            "time": "18:00 02/01",
-            "blv": "SÊ KÔÔ",
-            "is_live": true,
-            "time_sort": 1798887600,
-            "cate_type": "billiards"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ch-port/refs/heads/main/thumbs/chtv-57fa2b5db5_8b8af3ab_20270102.png?v=8b8af3ab",
             "width": 1600,
             "height": 1200
           }
